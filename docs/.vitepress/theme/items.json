@@ -101,31 +101,36 @@
      "cs": "Kolimátor",
      "en": "Red dot",
      "pl": "Kolimator",
-     "de": "Leuchtpunktvisier"
+     "de": "Leuchtpunktvisier",
+     "id": "dot"
     },
     {
      "cs": "Holografický zaměřovač",
      "en": "Holographic sight",
      "pl": "Celownik holograficzny",
-     "de": "Holovisier"
+     "de": "Holovisier",
+     "id": "holo"
     },
     {
      "cs": "Puškohled 1–4×",
      "en": "1–4× scope",
      "pl": "Luneta 1–4×",
-     "de": "Zielfernrohr 1–4×"
+     "de": "Zielfernrohr 1–4×",
+     "id": "scope_4"
     },
     {
      "cs": "Puškohled 3–10×",
      "en": "3–10× scope",
      "pl": "Luneta 3–10×",
-     "de": "Zielfernrohr 3–10×"
+     "de": "Zielfernrohr 3–10×",
+     "id": "scope_10"
     },
     {
      "cs": "Termovizní zaměřovač",
      "en": "Thermal sight",
      "pl": "Celownik termowizyjny",
-     "de": "Wärmebildvisier"
+     "de": "Wärmebildvisier",
+     "id": "thermal"
     }
    ],
    "pl": "Optyka",
@@ -139,7 +144,8 @@
      "cs": "Sklopná záložní mířidla",
      "en": "Folding backup sights",
      "pl": "Składane zapasowe przyrządy",
-     "de": "Klappbare Notvisierung"
+     "de": "Klappbare Notvisierung",
+     "id": "irons"
     }
    ],
    "pl": "Składane przyrządy celownicze",
@@ -153,7 +159,8 @@
      "cs": "Malý kolimátor na šikmé liště",
      "en": "Small red dot on an angled rail",
      "pl": "Mały kolimator na skośnej szynie",
-     "de": "Kleines Leuchtpunktvisier, seitlich"
+     "de": "Kleines Leuchtpunktvisier, seitlich",
+     "id": "canted_dot"
     }
    ],
    "pl": "Celownik boczny",
@@ -167,55 +174,64 @@
      "cs": "Tlumič 5,56",
      "en": "5.56 suppressor",
      "pl": "Tłumik 5,56",
-     "de": "Schalldämpfer 5,56"
+     "de": "Schalldämpfer 5,56",
+     "id": "can_556"
     },
     {
      "cs": "Tlumič 9 mm",
      "en": "9 mm suppressor",
      "pl": "Tłumik 9 mm",
-     "de": "Schalldämpfer 9 mm"
+     "de": "Schalldämpfer 9 mm",
+     "id": "can_9"
     },
     {
      "cs": "Tlumič .308",
      "en": ".308 suppressor",
      "pl": "Tłumik .308",
-     "de": "Schalldämpfer .308"
+     "de": "Schalldämpfer .308",
+     "id": "can_308"
     },
     {
      "cs": "Úsťová brzda",
      "en": "Muzzle brake",
      "pl": "Hamulec wylotowy",
-     "de": "Mündungsbremse"
+     "de": "Mündungsbremse",
+     "id": "brake"
     },
     {
      "cs": "Tlumič plamene",
      "en": "Flash hider",
      "pl": "Tłumik płomieni",
-     "de": "Mündungsfeuerdämpfer"
+     "de": "Mündungsfeuerdämpfer",
+     "id": "hider"
     },
     {
      "cs": "Zahrdlení hlavně",
      "en": "Choke",
      "pl": "Czok",
-     "de": "Choke"
+     "de": "Choke",
+     "id": "choke"
     },
     {
      "cs": "Šikmá ústní brzda",
      "en": "Slant brake",
      "pl": "Skośny hamulec",
-     "de": "Schräge Mündungsbremse"
+     "de": "Schräge Mündungsbremse",
+     "id": "brake_slant"
     },
     {
      "cs": "Starý tlumič PT-1",
      "en": "Old silencer PT-1",
      "pl": "Stary tłumik PT-1",
-     "de": "Alter Schalldämpfer PT-1"
+     "de": "Alter Schalldämpfer PT-1",
+     "id": "can_pbs"
     },
     {
      "cs": "Krátký tlumič PT-4",
      "en": "Short silencer PT-4",
      "pl": "Krótki tłumik PT-4",
-     "de": "Kurzer Schalldämpfer PT-4"
+     "de": "Kurzer Schalldämpfer PT-4",
+     "id": "can_pbs4"
     }
    ],
    "pl": "Wylot lufy",
@@ -229,19 +245,22 @@
      "cs": "Svislá rukojeť",
      "en": "Vertical grip",
      "pl": "Chwyt pionowy",
-     "de": "Senkrechter Griff"
+     "de": "Senkrechter Griff",
+     "id": "grip_vertical"
     },
     {
      "cs": "Šikmá rukojeť",
      "en": "Angled grip",
      "pl": "Chwyt skośny",
-     "de": "Schräger Griff"
+     "de": "Schräger Griff",
+     "id": "grip_angled"
     },
     {
      "cs": "Zarážka ruky",
      "en": "Hand stop",
      "pl": "Ogranicznik dłoni",
-     "de": "Handstopp"
+     "de": "Handstopp",
+     "id": "grip_stop"
     }
    ],
    "pl": "Przedni chwyt",
@@ -255,19 +274,22 @@
      "cs": "Baterka na zbraň",
      "en": "Weapon light",
      "pl": "Latarka na broń",
-     "de": "Waffenlampe"
+     "de": "Waffenlampe",
+     "id": "torch"
     },
     {
      "cs": "Laser",
      "en": "Laser",
      "pl": "Laser",
-     "de": "Laser"
+     "de": "Laser",
+     "id": "laser"
     },
     {
      "cs": "Laser s infra režimem",
      "en": "Laser with IR mode",
      "pl": "Laser z trybem IR",
-     "de": "Laser mit IR-Modus"
+     "de": "Laser mit IR-Modus",
+     "id": "laser_ir"
     }
    ],
    "pl": "Latarka lub laser",
@@ -281,7 +303,8 @@
      "cs": "Dvojnožka",
      "en": "Bipod",
      "pl": "Dwójnóg",
-     "de": "Zweibein"
+     "de": "Zweibein",
+     "id": "bipod"
     }
    ],
    "pl": "Dwójnóg",
@@ -295,31 +318,36 @@
      "cs": "Lehká sklopná pažba",
      "en": "Light folding stock",
      "pl": "Lekka kolba składana",
-     "de": "Leichter Klappschaft"
+     "de": "Leichter Klappschaft",
+     "id": "stock_light"
     },
     {
      "cs": "Vysoká sklopná pažba",
      "en": "High folding stock",
      "pl": "Wysoka kolba składana",
-     "de": "Hoher Klappschaft"
+     "de": "Hoher Klappschaft",
+     "id": "stock_fold"
     },
     {
      "cs": "Vojenská teleskopická pažba",
      "en": "Service telescopic stock",
      "pl": "Wojskowa kolba teleskopowa",
-     "de": "Dienst-Teleskopschaft"
+     "de": "Dienst-Teleskopschaft",
+     "id": "stock_heavy"
     },
     {
      "cs": "Přesná pažba s lícnicí",
      "en": "Precision stock with cheek rest",
      "pl": "Kolba precyzyjna z poduszką policzkową",
-     "de": "Präzisionsschaft mit Wangenauflage"
+     "de": "Präzisionsschaft mit Wangenauflage",
+     "id": "stock_precision"
     },
     {
      "cs": "Dřevěná pažba",
      "en": "Wooden stock",
      "pl": "Kolba drewniana",
-     "de": "Holzschaft"
+     "de": "Holzschaft",
+     "id": "stock_wood"
     }
    ],
    "pl": "Kolba",
@@ -333,31 +361,36 @@
      "cs": "Vojenská rukojeť",
      "en": "Service pistol grip",
      "pl": "Wojskowy chwyt pistoletowy",
-     "de": "Dienstgriff"
+     "de": "Dienstgriff",
+     "id": "handle_service"
     },
     {
      "cs": "Rukojeť s prsty",
      "en": "Contoured pistol grip",
      "pl": "Chwyt profilowany",
-     "de": "Konturierter Griff"
+     "de": "Konturierter Griff",
+     "id": "handle_ergo"
     },
     {
      "cs": "Štíhlá žebrovaná rukojeť",
      "en": "Slim ribbed pistol grip",
      "pl": "Smukły chwyt żebrowany",
-     "de": "Schlanker Rippengriff"
+     "de": "Schlanker Rippengriff",
+     "id": "handle_ribbed"
     },
     {
      "cs": "Svislá přesná rukojeť",
      "en": "Upright precision grip",
      "pl": "Pionowy chwyt precyzyjny",
-     "de": "Steiler Präzisionsgriff"
+     "de": "Steiler Präzisionsgriff",
+     "id": "handle_upright"
     },
     {
      "cs": "Bakelitová rukojeť",
      "en": "Bakelite pistol grip",
      "pl": "Chwyt bakelitowy",
-     "de": "Bakelitgriff"
+     "de": "Bakelitgriff",
+     "id": "handle_wood"
     }
    ],
    "pl": "Chwyt pistoletowy",
@@ -371,55 +404,64 @@
      "cs": "Zásobník 5,56 na 30",
      "en": "5.56 magazine, 30",
      "pl": "Magazynek 5,56 na 30",
-     "de": "Magazin 5,56, 30"
+     "de": "Magazin 5,56, 30",
+     "id": "mag_556_30"
     },
     {
      "cs": "Zásobník 5,56 na 20",
      "en": "5.56 magazine, 20",
      "pl": "Magazynek 5,56 na 20",
-     "de": "Magazin 5,56, 20"
+     "de": "Magazin 5,56, 20",
+     "id": "mag_556_20"
     },
     {
      "cs": "Zásobník 5,56 na 45",
      "en": "5.56 magazine, 45",
      "pl": "Magazynek 5,56 na 45",
-     "de": "Magazin 5,56, 45"
+     "de": "Magazin 5,56, 45",
+     "id": "mag_556_45"
     },
     {
      "cs": "Zásobník 9 mm na 25",
      "en": "9 mm magazine, 25",
      "pl": "Magazynek 9 mm na 25",
-     "de": "Magazin 9 mm, 25"
+     "de": "Magazin 9 mm, 25",
+     "id": "mag_9_25"
     },
     {
      "cs": "Zásobník 9 mm na 40",
      "en": "9 mm magazine, 40",
      "pl": "Magazynek 9 mm na 40",
-     "de": "Magazin 9 mm, 40"
+     "de": "Magazin 9 mm, 40",
+     "id": "mag_9_40"
     },
     {
      "cs": "Pistolový zásobník na 10",
      "en": "Pistol magazine, 10",
      "pl": "Magazynek pistoletowy na 10",
-     "de": "Pistolenmagazin, 10"
+     "de": "Pistolenmagazin, 10",
+     "id": "mag_9_10"
     },
     {
      "cs": "Zásobník .308 na 10",
      "en": ".308 magazine, 10",
      "pl": "Magazynek .308 na 10",
-     "de": "Magazin .308, 10"
+     "de": "Magazin .308, 10",
+     "id": "mag_308_10"
     },
     {
      "cs": "Zásobník .308 na 5",
      "en": ".308 magazine, 5",
      "pl": "Magazynek .308 na 5",
-     "de": "Magazin .308, 5"
+     "de": "Magazin .308, 5",
+     "id": "mag_308_5"
     },
     {
      "cs": "Zásobník 7,62×39 na 30",
      "en": "7.62×39 magazine, 30",
      "pl": "Magazynek 7,62×39 na 30",
-     "de": "Magazin 7,62×39, 30"
+     "de": "Magazin 7,62×39, 30",
+     "id": "mag_762_30"
     }
    ],
    "pl": "Magazynek",
@@ -438,70 +480,80 @@
      "en": "Bag of coffee",
      "rarity": 0,
      "pl": "Paczka kawy",
-     "de": "Beutel Kaffee"
+     "de": "Beutel Kaffee",
+     "id": "coffee"
     },
     {
      "cs": "Karton cigaret",
      "en": "Carton of cigarettes",
      "rarity": 0,
      "pl": "Karton papierosów",
-     "de": "Stange Zigaretten"
+     "de": "Stange Zigaretten",
+     "id": "cigarettes"
     },
     {
      "cs": "Textilní páska",
      "en": "Duct tape",
      "rarity": 0,
      "pl": "Taśma naprawcza",
-     "de": "Gewebeband"
+     "de": "Gewebeband",
+     "id": "tape"
     },
     {
      "cs": "Krabička šroubů",
      "en": "Box of bolts",
      "rarity": 0,
      "pl": "Pudełko śrub",
-     "de": "Schachtel Schrauben"
+     "de": "Schachtel Schrauben",
+     "id": "bolts"
     },
     {
      "cs": "Autobaterie",
      "en": "Car battery",
      "rarity": 0,
      "pl": "Akumulator",
-     "de": "Autobatterie"
+     "de": "Autobatterie",
+     "id": "battery"
     },
     {
      "cs": "Měděný kabel",
      "en": "Copper cable",
      "rarity": 0,
      "pl": "Kabel miedziany",
-     "de": "Kupferkabel"
+     "de": "Kupferkabel",
+     "id": "wire"
     },
     {
      "cs": "Kanystr nafty",
      "en": "Jerrycan of diesel",
      "rarity": 0,
      "pl": "Kanister ropy",
-     "de": "Dieselkanister"
+     "de": "Dieselkanister",
+     "id": "fuel"
     },
     {
      "cs": "Námořní světlice",
      "en": "Marine flare",
      "rarity": 1,
      "pl": "Flara morska",
-     "de": "Seenotfackel"
+     "de": "Seenotfackel",
+     "id": "flare"
     },
     {
      "cs": "Sada nářadí",
      "en": "Tool set",
      "rarity": 1,
      "pl": "Zestaw narzędzi",
-     "de": "Werkzeugsatz"
+     "de": "Werkzeugsatz",
+     "id": "tools"
     },
     {
      "cs": "Klíč od archivu",
      "en": "Archive key",
      "rarity": 1,
      "pl": "Klucz do archiwum",
-     "de": "Archivschlüssel"
+     "de": "Archivschlüssel",
+     "id": "key_office"
     }
    ],
    "pl": "Kontenery na nabrzeżu",
@@ -518,84 +570,96 @@
      "en": "Bag of coffee",
      "rarity": 0,
      "pl": "Paczka kawy",
-     "de": "Beutel Kaffee"
+     "de": "Beutel Kaffee",
+     "id": "coffee"
     },
     {
      "cs": "Karton cigaret",
      "en": "Carton of cigarettes",
      "rarity": 0,
      "pl": "Karton papierosów",
-     "de": "Stange Zigaretten"
+     "de": "Stange Zigaretten",
+     "id": "cigarettes"
     },
     {
      "cs": "Ruční vysílačka",
      "en": "Handheld radio",
      "rarity": 1,
      "pl": "Radio ręczne",
-     "de": "Handfunkgerät"
+     "de": "Handfunkgerät",
+     "id": "radio"
     },
     {
      "cs": "Pracovní tablet",
      "en": "Rugged tablet",
      "rarity": 1,
      "pl": "Tablet roboczy",
-     "de": "Industrietablet"
+     "de": "Industrietablet",
+     "id": "tablet"
     },
     {
      "cs": "Svazek bankovek",
      "en": "Bundle of cash",
      "rarity": 1,
      "pl": "Plik banknotów",
-     "de": "Geldbündel"
+     "de": "Geldbündel",
+     "id": "cash"
     },
     {
      "cs": "Celní razítka",
      "en": "Customs stamps",
      "rarity": 1,
      "pl": "Pieczęcie celne",
-     "de": "Zollstempel"
+     "de": "Zollstempel",
+     "id": "stamps"
     },
     {
      "cs": "Kapitánovy hodinky",
      "en": "Captain's watch",
      "rarity": 2,
      "pl": "Zegarek kapitana",
-     "de": "Uhr des Kapitäns"
+     "de": "Uhr des Kapitäns",
+     "id": "watch"
     },
     {
      "cs": "Účetní kniha Skarvenu",
      "en": "Skarven ledger",
      "rarity": 3,
      "pl": "Księga rachunkowa Skarvena",
-     "de": "Rechnungsbuch der Skarven"
+     "de": "Rechnungsbuch der Skarven",
+     "id": "ledger"
     },
     {
      "cs": "Zlatý slitek",
      "en": "Gold bar",
      "rarity": 3,
      "pl": "Sztabka złota",
-     "de": "Goldbarren"
+     "de": "Goldbarren",
+     "id": "gold"
     },
     {
      "cs": "Nosič dat",
      "en": "Data drive",
      "rarity": 2,
      "pl": "Nośnik danych",
-     "de": "Datenträger"
+     "de": "Datenträger",
+     "id": "data"
     },
     {
      "cs": "Klíč od archivu",
      "en": "Archive key",
      "rarity": 1,
      "pl": "Klucz do archiwum",
-     "de": "Archivschlüssel"
+     "de": "Archivschlüssel",
+     "id": "key_office"
     },
     {
      "cs": "Karta na můstek",
      "en": "Bridge key card",
      "rarity": 1,
      "pl": "Karta na mostek",
-     "de": "Brückenkarte"
+     "de": "Brückenkarte",
+     "id": "key_bridge"
     }
    ],
    "pl": "Urząd celny",
@@ -612,84 +676,96 @@
      "en": "Carton of cigarettes",
      "rarity": 0,
      "pl": "Karton papierosów",
-     "de": "Stange Zigaretten"
+     "de": "Stange Zigaretten",
+     "id": "cigarettes"
     },
     {
      "cs": "Textilní páska",
      "en": "Duct tape",
      "rarity": 0,
      "pl": "Taśma naprawcza",
-     "de": "Gewebeband"
+     "de": "Gewebeband",
+     "id": "tape"
     },
     {
      "cs": "Krabička šroubů",
      "en": "Box of bolts",
      "rarity": 0,
      "pl": "Pudełko śrub",
-     "de": "Schachtel Schrauben"
+     "de": "Schachtel Schrauben",
+     "id": "bolts"
     },
     {
      "cs": "Autobaterie",
      "en": "Car battery",
      "rarity": 0,
      "pl": "Akumulator",
-     "de": "Autobatterie"
+     "de": "Autobatterie",
+     "id": "battery"
     },
     {
      "cs": "Měděný kabel",
      "en": "Copper cable",
      "rarity": 0,
      "pl": "Kabel miedziany",
-     "de": "Kupferkabel"
+     "de": "Kupferkabel",
+     "id": "wire"
     },
     {
      "cs": "Kanystr nafty",
      "en": "Jerrycan of diesel",
      "rarity": 0,
      "pl": "Kanister ropy",
-     "de": "Dieselkanister"
+     "de": "Dieselkanister",
+     "id": "fuel"
     },
     {
      "cs": "Námořní světlice",
      "en": "Marine flare",
      "rarity": 1,
      "pl": "Flara morska",
-     "de": "Seenotfackel"
+     "de": "Seenotfackel",
+     "id": "flare"
     },
     {
      "cs": "Sada nářadí",
      "en": "Tool set",
      "rarity": 1,
      "pl": "Zestaw narzędzi",
-     "de": "Werkzeugsatz"
+     "de": "Werkzeugsatz",
+     "id": "tools"
     },
     {
      "cs": "Díly zbraní",
      "en": "Weapon parts",
      "rarity": 2,
      "pl": "Części broni",
-     "de": "Waffenteile"
+     "de": "Waffenteile",
+     "id": "parts"
     },
     {
      "cs": "Zapečetěné pouzdro",
      "en": "Sealed case",
      "rarity": 3,
      "pl": "Zapieczętowany futerał",
-     "de": "Versiegelter Koffer"
+     "de": "Versiegelter Koffer",
+     "id": "prototype"
     },
     {
      "cs": "Zlatý slitek",
      "en": "Gold bar",
      "rarity": 3,
      "pl": "Sztabka złota",
-     "de": "Goldbarren"
+     "de": "Goldbarren",
+     "id": "gold"
     },
     {
      "cs": "Karta na můstek",
      "en": "Bridge key card",
      "rarity": 1,
      "pl": "Karta na mostek",
-     "de": "Brückenkarte"
+     "de": "Brückenkarte",
+     "id": "key_bridge"
     }
    ],
    "pl": "Ładownia i maszynownia",
@@ -706,63 +782,72 @@
      "en": "Bag of coffee",
      "rarity": 0,
      "pl": "Paczka kawy",
-     "de": "Beutel Kaffee"
+     "de": "Beutel Kaffee",
+     "id": "coffee"
     },
     {
      "cs": "Ruční vysílačka",
      "en": "Handheld radio",
      "rarity": 1,
      "pl": "Radio ręczne",
-     "de": "Handfunkgerät"
+     "de": "Handfunkgerät",
+     "id": "radio"
     },
     {
      "cs": "Námořní světlice",
      "en": "Marine flare",
      "rarity": 1,
      "pl": "Flara morska",
-     "de": "Seenotfackel"
+     "de": "Seenotfackel",
+     "id": "flare"
     },
     {
      "cs": "Pracovní tablet",
      "en": "Rugged tablet",
      "rarity": 1,
      "pl": "Tablet roboczy",
-     "de": "Industrietablet"
+     "de": "Industrietablet",
+     "id": "tablet"
     },
     {
      "cs": "Svazek bankovek",
      "en": "Bundle of cash",
      "rarity": 1,
      "pl": "Plik banknotów",
-     "de": "Geldbündel"
+     "de": "Geldbündel",
+     "id": "cash"
     },
     {
      "cs": "Lodní GPS",
      "en": "Marine GPS",
      "rarity": 2,
      "pl": "GPS morski",
-     "de": "Schiffs-GPS"
+     "de": "Schiffs-GPS",
+     "id": "gps"
     },
     {
      "cs": "Kapitánovy hodinky",
      "en": "Captain's watch",
      "rarity": 2,
      "pl": "Zegarek kapitana",
-     "de": "Uhr des Kapitäns"
+     "de": "Uhr des Kapitäns",
+     "id": "watch"
     },
     {
      "cs": "Termokamera",
      "en": "Thermal camera",
      "rarity": 2,
      "pl": "Kamera termowizyjna",
-     "de": "Wärmebildkamera"
+     "de": "Wärmebildkamera",
+     "id": "camera"
     },
     {
      "cs": "Účetní kniha Skarvenu",
      "en": "Skarven ledger",
      "rarity": 3,
      "pl": "Księga rachunkowa Skarvena",
-     "de": "Rechnungsbuch der Skarven"
+     "de": "Rechnungsbuch der Skarven",
+     "id": "ledger"
     }
    ],
    "pl": "Mostek",
@@ -779,56 +864,64 @@
      "en": "Duct tape",
      "rarity": 0,
      "pl": "Taśma naprawcza",
-     "de": "Gewebeband"
+     "de": "Gewebeband",
+     "id": "tape"
     },
     {
      "cs": "Krabička šroubů",
      "en": "Box of bolts",
      "rarity": 0,
      "pl": "Pudełko śrub",
-     "de": "Schachtel Schrauben"
+     "de": "Schachtel Schrauben",
+     "id": "bolts"
     },
     {
      "cs": "Měděný kabel",
      "en": "Copper cable",
      "rarity": 0,
      "pl": "Kabel miedziany",
-     "de": "Kupferkabel"
+     "de": "Kupferkabel",
+     "id": "wire"
     },
     {
      "cs": "Ruční vysílačka",
      "en": "Handheld radio",
      "rarity": 1,
      "pl": "Radio ręczne",
-     "de": "Handfunkgerät"
+     "de": "Handfunkgerät",
+     "id": "radio"
     },
     {
      "cs": "Sada nářadí",
      "en": "Tool set",
      "rarity": 1,
      "pl": "Zestaw narzędzi",
-     "de": "Werkzeugsatz"
+     "de": "Werkzeugsatz",
+     "id": "tools"
     },
     {
      "cs": "Řídicí deska jeřábu",
      "en": "Crane control board",
      "rarity": 2,
      "pl": "Płyta sterująca suwnicy",
-     "de": "Steuerplatine des Krans"
+     "de": "Steuerplatine des Krans",
+     "id": "chip"
     },
     {
      "cs": "Termokamera",
      "en": "Thermal camera",
      "rarity": 2,
      "pl": "Kamera termowizyjna",
-     "de": "Wärmebildkamera"
+     "de": "Wärmebildkamera",
+     "id": "camera"
     },
     {
      "cs": "Zapečetěné pouzdro",
      "en": "Sealed case",
      "rarity": 3,
      "pl": "Zapieczętowany futerał",
-     "de": "Versiegelter Koffer"
+     "de": "Versiegelter Koffer",
+     "id": "prototype"
     }
    ],
    "pl": "Suwnica",
@@ -852,7 +945,8 @@
    },
    "en": "5.56 FMJ",
    "pl": "5,56 FMJ",
-   "de": "5,56 VM"
+   "de": "5,56 VM",
+   "id": "556_fmj"
   },
   {
    "cs": "5,56 ocelové jádro",
@@ -870,7 +964,8 @@
    },
    "en": "5.56 steel core",
    "pl": "5,56 z rdzeniem stalowym",
-   "de": "5,56 Stahlkern"
+   "de": "5,56 Stahlkern",
+   "id": "556_m855"
   },
   {
    "cs": "5,56 těžká přesná",
@@ -888,7 +983,8 @@
    },
    "en": "5.56 heavy match",
    "pl": "5,56 ciężki precyzyjny",
-   "de": "5,56 schwer, Match"
+   "de": "5,56 schwer, Match",
+   "id": "556_heavy"
   },
   {
    "cs": "5,56 průbojná",
@@ -906,7 +1002,8 @@
    },
    "en": "5.56 armour piercing",
    "pl": "5,56 przeciwpancerny",
-   "de": "5,56 Hartkern"
+   "de": "5,56 Hartkern",
+   "id": "556_ap"
   },
   {
    "cs": "7,62×39 FMJ",
@@ -924,7 +1021,8 @@
    },
    "en": "7.62×39 FMJ",
    "pl": "7,62×39 FMJ",
-   "de": "7,62×39 VM"
+   "de": "7,62×39 VM",
+   "id": "762_fmj"
   },
   {
    "cs": "7,62×39 měkká špička",
@@ -942,7 +1040,8 @@
    },
    "en": "7.62×39 soft point",
    "pl": "7,62×39 miękki czubek",
-   "de": "7,62×39 Teilmantel"
+   "de": "7,62×39 Teilmantel",
+   "id": "762_sp"
   },
   {
    "cs": "7,62×39 podzvuková",
@@ -960,7 +1059,8 @@
    },
    "en": "7.62×39 subsonic",
    "pl": "7,62×39 poddźwiękowy",
-   "de": "7,62×39 Unterschall"
+   "de": "7,62×39 Unterschall",
+   "id": "762_sub"
   },
   {
    "cs": "7,62×39 průbojná",
@@ -978,7 +1078,8 @@
    },
    "en": "7.62×39 armour piercing",
    "pl": "7,62×39 przeciwpancerny",
-   "de": "7,62×39 Hartkern"
+   "de": "7,62×39 Hartkern",
+   "id": "762_ap"
   },
   {
    "cs": "9 mm FMJ",
@@ -996,7 +1097,8 @@
    },
    "en": "9 mm FMJ",
    "pl": "9 mm FMJ",
-   "de": "9 mm VM"
+   "de": "9 mm VM",
+   "id": "9_fmj"
   },
   {
    "cs": "9 mm podzvuková",
@@ -1014,7 +1116,8 @@
    },
    "en": "9 mm subsonic",
    "pl": "9 mm poddźwiękowy",
-   "de": "9 mm Unterschall"
+   "de": "9 mm Unterschall",
+   "id": "9_sub"
   },
   {
    "cs": "9 mm dutá špička",
@@ -1032,7 +1135,8 @@
    },
    "en": "9 mm hollow point",
    "pl": "9 mm z wgłębieniem",
-   "de": "9 mm Hohlspitz"
+   "de": "9 mm Hohlspitz",
+   "id": "9_hp"
   },
   {
    "cs": "9 mm průbojná",
@@ -1050,7 +1154,8 @@
    },
    "en": "9 mm armour piercing",
    "pl": "9 mm przeciwpancerny",
-   "de": "9 mm Hartkern"
+   "de": "9 mm Hartkern",
+   "id": "9_ap"
   },
   {
    "cs": ".308 FMJ",
@@ -1068,7 +1173,8 @@
    },
    "en": ".308 FMJ",
    "pl": ".308 FMJ",
-   "de": ".308 VM"
+   "de": ".308 VM",
+   "id": "308_fmj"
   },
   {
    "cs": ".308 přesná",
@@ -1086,7 +1192,8 @@
    },
    "en": ".308 match",
    "pl": ".308 precyzyjny",
-   "de": ".308 Match"
+   "de": ".308 Match",
+   "id": "308_match"
   },
   {
    "cs": ".308 průbojná",
@@ -1104,7 +1211,8 @@
    },
    "en": ".308 armour piercing",
    "pl": ".308 przeciwpancerny",
-   "de": ".308 Hartkern"
+   "de": ".308 Hartkern",
+   "id": "308_ap"
   },
   {
    "cs": "12/70 broky",
@@ -1122,7 +1230,8 @@
    },
    "en": "12/70 buckshot",
    "pl": "12/70 śrut",
-   "de": "12/70 Schrot"
+   "de": "12/70 Schrot",
+   "id": "12_buck"
   },
   {
    "cs": "12/70 magnum",
@@ -1140,7 +1249,8 @@
    },
    "en": "12/70 magnum",
    "pl": "12/70 magnum",
-   "de": "12/70 Magnum"
+   "de": "12/70 Magnum",
+   "id": "12_magnum"
   },
   {
    "cs": "12/70 šipky",
@@ -1158,7 +1268,8 @@
    },
    "en": "12/70 flechettes",
    "pl": "12/70 strzałki",
-   "de": "12/70 Flechettes"
+   "de": "12/70 Flechettes",
+   "id": "12_dart"
   },
   {
    "cs": "12/70 jednotná",
@@ -1176,7 +1287,130 @@
    },
    "en": "12/70 slug",
    "pl": "12/70 breneka",
-   "de": "12/70 Flintenlaufgeschoss"
+   "de": "12/70 Flintenlaufgeschoss",
+   "id": "12_slug"
+  }
+ ],
+ "meds": [
+  {
+   "id": "bandage",
+   "cs": "Obvaz",
+   "en": "Bandage",
+   "de": "Verband",
+   "pl": "Bandaż",
+   "seconds": 3.5,
+   "price": 25,
+   "use": {
+    "en": "light bleeding",
+    "cs": "slabé krvácení",
+    "pl": "słabe krwawienie",
+    "de": "leichte Blutung"
+   }
+  },
+  {
+   "id": "tourniquet",
+   "cs": "Škrtidlo",
+   "en": "Tourniquet",
+   "de": "Tourniquet",
+   "pl": "Opaska uciskowa",
+   "seconds": 3,
+   "price": 60,
+   "use": {
+    "en": "heavy bleeding of an arm or a leg, which stays weaker",
+    "cs": "silné krvácení z paže nebo nohy, končetina zůstane slabší",
+    "pl": "silne krwawienie z ręki lub nogi, kończyna pozostaje słabsza",
+    "de": "starke Blutung an Arm oder Bein, das Glied bleibt schwächer"
+   }
+  },
+  {
+   "id": "gauze",
+   "cs": "Hemostatická gáza",
+   "en": "Haemostatic gauze",
+   "de": "Hämostatische Gaze",
+   "pl": "Gaza hemostatyczna",
+   "seconds": 6,
+   "price": 95,
+   "use": {
+    "en": "any bleeding, chest and head too",
+    "cs": "jakékoli krvácení, i hruď a hlava",
+    "pl": "każde krwawienie, także klatka i głowa",
+    "de": "jede Blutung, auch Brust und Kopf"
+   }
+  },
+  {
+   "id": "medkit",
+   "cs": "Lékárnička",
+   "en": "First aid kit",
+   "de": "Erste-Hilfe-Set",
+   "pl": "Apteczka",
+   "seconds": 5,
+   "price": 190,
+   "use": {
+    "en": "health and light bleeding",
+    "cs": "zdraví a slabé krvácení",
+    "pl": "zdrowie i słabe krwawienie",
+    "de": "Gesundheit und leichte Blutung"
+   }
+  },
+  {
+   "id": "splint",
+   "cs": "Dlaha",
+   "en": "Splint",
+   "de": "Schiene",
+   "pl": "Szyna",
+   "seconds": 8,
+   "price": 70,
+   "use": {
+    "en": "a broken bone",
+    "cs": "zlomenina",
+    "pl": "złamanie",
+    "de": "Knochenbruch"
+   }
+  },
+  {
+   "id": "surgery",
+   "cs": "Chirurgická sada",
+   "en": "Surgical kit",
+   "de": "Chirurgisches Set",
+   "pl": "Zestaw chirurgiczny",
+   "seconds": 16,
+   "price": 420,
+   "use": {
+    "en": "splinters out, a destroyed limb back to 60%",
+    "cs": "vyndá střepiny, zničenou končetinu vrátí na 60 %",
+    "pl": "usuwa odłamki, zniszczona kończyna wraca do 60%",
+    "de": "Splitter heraus, ein zerstörtes Glied zurück auf 60 %"
+   }
+  },
+  {
+   "id": "painkiller",
+   "cs": "Léky proti bolesti",
+   "en": "Painkillers",
+   "de": "Schmerzmittel",
+   "pl": "Leki przeciwbólowe",
+   "seconds": 3,
+   "price": 80,
+   "use": {
+    "en": "three minutes without pain, heals nothing",
+    "cs": "tři minuty bez bolesti, nic neléčí",
+    "pl": "trzy minuty bez bólu, niczego nie leczy",
+    "de": "drei Minuten ohne Schmerz, heilt nichts"
+   }
+  },
+  {
+   "id": "adrenaline",
+   "cs": "Injekce adrenalinu",
+   "en": "Adrenaline injector",
+   "de": "Adrenalinspritze",
+   "pl": "Zastrzyk adrenaliny",
+   "seconds": 2,
+   "price": 380,
+   "use": {
+    "en": "one minute without pain and more breath",
+    "cs": "minuta bez bolesti a víc dechu",
+    "pl": "minuta bez bólu i więcej tchu",
+    "de": "eine Minute ohne Schmerz und mehr Atem"
+   }
   }
  ]
 }

@@ -57,6 +57,44 @@ Verblichenes Arbeitshemd, geflickte Hose, Tuch, Brustgeschirr aus Segeltuch, ein
 
 </div></section>
 
+<section class="band "><div class="in">
+
+## Was dir deine Fraktion gibt
+
+<p class="lead">Die Fraktion ändert, wie du spielst und womit du verdienst. Niemand hat mehr Gesundheit oder stärkere Geschosse.</p>
+
+<div class="cards">
+
+<div>
+
+### Black Ops: der Hubschrauber
+
+Er überwacht Terminal und Schiff und lässt die eigenen Leute in Ruhe. Wer von den anderen 50 Sekunden unter freiem Himmel an einer Stelle bleibt, steht 14 Sekunden in seinem Licht. Ein Dach hilft, oder weiterzugehen.
+
+</div>
+
+<div>
+
+### PMC: der Vertrag
+
+Der Auftraggeber zahlt für jede Landung einen Vorschuss, erstattet einen Teil verlorener Ausrüstung und die halbe Behandlung. Im Kampf wissen PMC 20 Sekunden früher, wo eine Lieferung landet.
+
+</div>
+
+<div>
+
+### Piraten: Glück und Schwarzmarkt
+
+In Kisten finden sie öfter seltene Dinge. Auf See gestohlene Ausrüstung bekommen sie ein Viertel billiger und früher als andere, nur sind die Platten nicht mehr neu.
+
+</div>
+
+</div>
+
+<p class="key dim">Entworfen und per Simulation abgestimmt: Ein durchschnittlicher Spieler verdient mit jeder Fraktion etwa gleich viel. Beim Spielen noch nicht erprobt.</p>
+
+</div></section>
+
 <section class="band fog"><div class="in">
 
 <div class="two"><div>

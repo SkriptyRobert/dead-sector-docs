@@ -57,6 +57,44 @@ Wyblakła koszula robocza, łatane spodnie, chusta, płócienny chest rig, zuży
 
 </div></section>
 
+<section class="band "><div class="in">
+
+## Co daje ci strona
+
+<p class="lead">Strona zmienia to, jak grasz i na czym zarabiasz. Nikt nie ma więcej zdrowia ani silniejszych pocisków.</p>
+
+<div class="cards">
+
+<div>
+
+### Black ops: śmigłowiec
+
+Patroluje terminal i statek, a swoich nie zaczepia. Kto z pozostałych zostanie pod gołym niebem w jednym miejscu przez 50 sekund, tego na 14 sekund oświetli reflektor. Pomoże dach albo zmiana miejsca.
+
+</div>
+
+<div>
+
+### PMC: kontrakt
+
+Klient płaci zaliczkę za każdy Desant, zwraca część ceny utraconego sprzętu i połowę kosztów leczenia. W walce PMC wiedzą 20 sekund wcześniej, gdzie spadnie zrzut.
+
+</div>
+
+<div>
+
+### Piraci: szczęście i czarny rynek
+
+W skrzyniach częściej znajdują rzadkie rzeczy. Sprzęt skradziony na morzu mają o jedną czwartą taniej i wcześniej niż inni, tylko jego płyty nie są już nowe.
+
+</div>
+
+</div>
+
+<p class="key dim">Zaprojektowane i zrównoważone symulacją: przeciętny gracz zarabia z każdą stroną mniej więcej tyle samo. Jeszcze niesprawdzone w grze.</p>
+
+</div></section>
+
 <section class="band fog"><div class="in">
 
 <div class="two"><div>

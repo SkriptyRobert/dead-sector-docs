@@ -57,6 +57,44 @@ Vybledlá pracovní košile, záplatované kalhoty, šátek, plátěný chest ri
 
 </div></section>
 
+<section class="band "><div class="in">
+
+## Co ti strana dá
+
+<p class="lead">Strana mění, jak hraješ a na čem vyděláváš. Nikdo nemá víc zdraví ani silnější střely.</p>
+
+<div class="cards">
+
+<div>
+
+### Black ops: vrtulník
+
+Hlídkuje nad terminálem a lodí a vlastních si nevšímá. Kdo z ostatních zůstane pod otevřeným nebem 50 vteřin na jednom místě, na toho na 14 vteřin namíří světlo. Schová tě střecha, nebo když se pohneš.
+
+</div>
+
+<div>
+
+### PMC: smlouva
+
+Klient platí zálohu na každý Výsadek, vrátí část ceny ztracené výstroje a polovinu léčení. V boji vědí PMC o 20 vteřin dřív, kam dopadne zásilka.
+
+</div>
+
+<div>
+
+### Piráti: štěstí a černý trh
+
+V bednách nacházejí vzácné věci častěji. Výstroj ukradenou na moři mají o čtvrtinu levněji a dřív než ostatní, jen její pláty už nejsou nové.
+
+</div>
+
+</div>
+
+<p class="key dim">Navrženo a vyváženo simulací: běžný hráč vydělá s každou stranou zhruba stejně. Hraním zatím neověřeno.</p>
+
+</div></section>
+
 <section class="band fog"><div class="in">
 
 <div class="two"><div>

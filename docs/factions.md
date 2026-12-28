@@ -57,6 +57,44 @@ Faded work shirt, patched trousers, scarf, canvas chest rig, a worn weapon.
 
 </div></section>
 
+<section class="band "><div class="in">
+
+## What your side gives you
+
+<p class="lead">A side changes how you play and what you earn on. Nobody gets more health or stronger bullets.</p>
+
+<div class="cards">
+
+<div>
+
+### Black ops: the helicopter
+
+It patrols the terminal and the ship and does not care about its own. Whoever of the others stays in one spot under the open sky for 50 seconds gets its light for 14 seconds. A roof hides you, and so does moving on.
+
+</div>
+
+<div>
+
+### PMC: the contract
+
+The client pays an advance for every Landing, returns part of the price of lost gear and half of the treatment. In a fight PMC know 20 seconds ahead where a supply crate will land.
+
+</div>
+
+<div>
+
+### Pirates: luck and the black market
+
+Crates give them rare things more often. Gear stolen at sea is a quarter cheaper for them and sold to them earlier, only its plates are no longer new.
+
+</div>
+
+</div>
+
+<p class="key dim">Designed and balanced by simulation: an average player earns about the same with every side. Not tried by playing yet.</p>
+
+</div></section>
+
 <section class="band fog"><div class="in">
 
 <div class="two"><div>

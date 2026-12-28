@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 const pages: Record<string, string[]> = {
-  story: ['Story', 'Příběh', 'Historia', 'Geschichte'], factions: ['Factions', 'Strany', 'Strony', 'Fraktionen'], arsenal: ['Arsenal', 'Arzenál', 'Arsenał', 'Arsenal'], loot: ['Loot', 'Kořist', 'Łupy', 'Beute'],
+  story: ['Story', 'Příběh', 'Historia', 'Geschichte'], factions: ['Factions', 'Strany', 'Strony', 'Fraktionen'], arsenal: ['Arsenal', 'Arzenál', 'Arsenał', 'Arsenal'], loot: ['Loot', 'Kořist', 'Łupy', 'Beute'], wounds: ['Wounds', 'Zranění', 'Rany', 'Wunden'],
   map: ['Harbour', 'Přístav', 'Port', 'Hafen'], roadmap: ['Roadmap', 'Plán', 'Plan', 'Plan'], devlog: ['Devlog', 'Deník vývoje', 'Dziennik prac', 'Tagebuch']
 }
 const nav = (i: number, dir: string) => Object.entries(pages).map(([k, names]) => ({ text: names[i], link: dir + k }))
