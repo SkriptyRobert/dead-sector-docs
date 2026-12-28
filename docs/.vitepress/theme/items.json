@@ -1,0 +1,1182 @@
+{
+ "weapons": [
+  {
+   "id": "carbine",
+   "cs": "Karabina Skarv K5",
+   "en": "Skarv K5 carbine",
+   "calibre": "5.56x45",
+   "rpm": 780,
+   "moa": 1.9,
+   "sound": 420,
+   "kg": 2.6,
+   "level": 1,
+   "pl": "Karabinek Skarv K5",
+   "de": "Karabiner Skarv K5"
+  },
+  {
+   "id": "smg",
+   "cs": "Samopal Skarv V9",
+   "en": "Skarv V9 SMG",
+   "calibre": "9x19",
+   "rpm": 1100,
+   "moa": 3.2,
+   "sound": 260,
+   "kg": 2.6,
+   "level": 1,
+   "pl": "Pistolet maszynowy Skarv V9",
+   "de": "Maschinenpistole Skarv V9"
+  },
+  {
+   "id": "ak",
+   "cs": "Ošoupaná puška 7,62",
+   "en": "Worn 7.62 rifle",
+   "calibre": "7.62x39",
+   "rpm": 600,
+   "moa": 3.3,
+   "sound": 470,
+   "kg": 3.1,
+   "level": 1,
+   "pl": "Zużyty karabin 7,62",
+   "de": "Abgenutztes Gewehr 7,62"
+  },
+  {
+   "id": "pistol",
+   "cs": "Pistole 1911 9 mm",
+   "en": "1911 9 mm pistol",
+   "calibre": "9x19",
+   "rpm": 420,
+   "moa": 4.2,
+   "sound": 230,
+   "kg": 1.0,
+   "level": 1,
+   "pl": "Pistolet 1911 9 mm",
+   "de": "Pistole 1911 9 mm"
+  },
+  {
+   "id": "shotgun",
+   "cs": "Brokovnice Skarv 12",
+   "en": "Skarv 12 pump shotgun",
+   "calibre": "12/70",
+   "rpm": 75,
+   "moa": 3.0,
+   "sound": 460,
+   "kg": 3.4,
+   "level": 1,
+   "pl": "Strzelba Skarv 12",
+   "de": "Vorderschaftflinte Skarv 12"
+  },
+  {
+   "id": "sniper",
+   "cs": "Odstřelovačka Ulv 308",
+   "en": "Ulv 308 bolt-action rifle",
+   "calibre": "7.62x51",
+   "rpm": 45,
+   "moa": 0.8,
+   "sound": 620,
+   "kg": 5.1,
+   "level": 12,
+   "pl": "Karabin powtarzalny Ulv 308",
+   "de": "Repetierbüchse Ulv 308"
+  },
+  {
+   "id": "rpg",
+   "cs": "Raketomet RT-40",
+   "en": "RT-40 rocket launcher",
+   "calibre": "40mm",
+   "rpm": 12,
+   "moa": 14,
+   "sound": 900,
+   "kg": 6.3,
+   "level": 12,
+   "pl": "Granatnik rakietowy RT-40",
+   "de": "Raketenwerfer RT-40"
+  }
+ ],
+ "slots": [
+  {
+   "cs": "Optika",
+   "en": "Optic",
+   "parts": [
+    {
+     "cs": "Kolimátor",
+     "en": "Red dot",
+     "pl": "Kolimator",
+     "de": "Leuchtpunktvisier"
+    },
+    {
+     "cs": "Holografický zaměřovač",
+     "en": "Holographic sight",
+     "pl": "Celownik holograficzny",
+     "de": "Holovisier"
+    },
+    {
+     "cs": "Puškohled 1–4×",
+     "en": "1–4× scope",
+     "pl": "Luneta 1–4×",
+     "de": "Zielfernrohr 1–4×"
+    },
+    {
+     "cs": "Puškohled 3–10×",
+     "en": "3–10× scope",
+     "pl": "Luneta 3–10×",
+     "de": "Zielfernrohr 3–10×"
+    },
+    {
+     "cs": "Termovizní zaměřovač",
+     "en": "Thermal sight",
+     "pl": "Celownik termowizyjny",
+     "de": "Wärmebildvisier"
+    }
+   ],
+   "pl": "Optyka",
+   "de": "Optik"
+  },
+  {
+   "cs": "Sklopná mířidla",
+   "en": "Folding sights",
+   "parts": [
+    {
+     "cs": "Sklopná záložní mířidla",
+     "en": "Folding backup sights",
+     "pl": "Składane zapasowe przyrządy",
+     "de": "Klappbare Notvisierung"
+    }
+   ],
+   "pl": "Składane przyrządy celownicze",
+   "de": "Klappvisier"
+  },
+  {
+   "cs": "Šikmý kolimátor",
+   "en": "Canted sight",
+   "parts": [
+    {
+     "cs": "Malý kolimátor na šikmé liště",
+     "en": "Small red dot on an angled rail",
+     "pl": "Mały kolimator na skośnej szynie",
+     "de": "Kleines Leuchtpunktvisier, seitlich"
+    }
+   ],
+   "pl": "Celownik boczny",
+   "de": "Schräges Visier"
+  },
+  {
+   "cs": "Ústí hlavně",
+   "en": "Muzzle",
+   "parts": [
+    {
+     "cs": "Tlumič 5,56",
+     "en": "5.56 suppressor",
+     "pl": "Tłumik 5,56",
+     "de": "Schalldämpfer 5,56"
+    },
+    {
+     "cs": "Tlumič 9 mm",
+     "en": "9 mm suppressor",
+     "pl": "Tłumik 9 mm",
+     "de": "Schalldämpfer 9 mm"
+    },
+    {
+     "cs": "Tlumič .308",
+     "en": ".308 suppressor",
+     "pl": "Tłumik .308",
+     "de": "Schalldämpfer .308"
+    },
+    {
+     "cs": "Úsťová brzda",
+     "en": "Muzzle brake",
+     "pl": "Hamulec wylotowy",
+     "de": "Mündungsbremse"
+    },
+    {
+     "cs": "Tlumič plamene",
+     "en": "Flash hider",
+     "pl": "Tłumik płomieni",
+     "de": "Mündungsfeuerdämpfer"
+    },
+    {
+     "cs": "Zahrdlení hlavně",
+     "en": "Choke",
+     "pl": "Czok",
+     "de": "Choke"
+    },
+    {
+     "cs": "Šikmá ústní brzda",
+     "en": "Slant brake",
+     "pl": "Skośny hamulec",
+     "de": "Schräge Mündungsbremse"
+    },
+    {
+     "cs": "Starý tlumič PT-1",
+     "en": "Old silencer PT-1",
+     "pl": "Stary tłumik PT-1",
+     "de": "Alter Schalldämpfer PT-1"
+    },
+    {
+     "cs": "Krátký tlumič PT-4",
+     "en": "Short silencer PT-4",
+     "pl": "Krótki tłumik PT-4",
+     "de": "Kurzer Schalldämpfer PT-4"
+    }
+   ],
+   "pl": "Wylot lufy",
+   "de": "Mündung"
+  },
+  {
+   "cs": "Přední rukojeť",
+   "en": "Foregrip",
+   "parts": [
+    {
+     "cs": "Svislá rukojeť",
+     "en": "Vertical grip",
+     "pl": "Chwyt pionowy",
+     "de": "Senkrechter Griff"
+    },
+    {
+     "cs": "Šikmá rukojeť",
+     "en": "Angled grip",
+     "pl": "Chwyt skośny",
+     "de": "Schräger Griff"
+    },
+    {
+     "cs": "Zarážka ruky",
+     "en": "Hand stop",
+     "pl": "Ogranicznik dłoni",
+     "de": "Handstopp"
+    }
+   ],
+   "pl": "Przedni chwyt",
+   "de": "Vordergriff"
+  },
+  {
+   "cs": "Svítilna nebo laser",
+   "en": "Light or laser",
+   "parts": [
+    {
+     "cs": "Baterka na zbraň",
+     "en": "Weapon light",
+     "pl": "Latarka na broń",
+     "de": "Waffenlampe"
+    },
+    {
+     "cs": "Laser",
+     "en": "Laser",
+     "pl": "Laser",
+     "de": "Laser"
+    },
+    {
+     "cs": "Laser s infra režimem",
+     "en": "Laser with IR mode",
+     "pl": "Laser z trybem IR",
+     "de": "Laser mit IR-Modus"
+    }
+   ],
+   "pl": "Latarka lub laser",
+   "de": "Licht oder Laser"
+  },
+  {
+   "cs": "Dvojnožka",
+   "en": "Bipod",
+   "parts": [
+    {
+     "cs": "Dvojnožka",
+     "en": "Bipod",
+     "pl": "Dwójnóg",
+     "de": "Zweibein"
+    }
+   ],
+   "pl": "Dwójnóg",
+   "de": "Zweibein"
+  },
+  {
+   "cs": "Pažba",
+   "en": "Stock",
+   "parts": [
+    {
+     "cs": "Lehká sklopná pažba",
+     "en": "Light folding stock",
+     "pl": "Lekka kolba składana",
+     "de": "Leichter Klappschaft"
+    },
+    {
+     "cs": "Vysoká sklopná pažba",
+     "en": "High folding stock",
+     "pl": "Wysoka kolba składana",
+     "de": "Hoher Klappschaft"
+    },
+    {
+     "cs": "Vojenská teleskopická pažba",
+     "en": "Service telescopic stock",
+     "pl": "Wojskowa kolba teleskopowa",
+     "de": "Dienst-Teleskopschaft"
+    },
+    {
+     "cs": "Přesná pažba s lícnicí",
+     "en": "Precision stock with cheek rest",
+     "pl": "Kolba precyzyjna z poduszką policzkową",
+     "de": "Präzisionsschaft mit Wangenauflage"
+    },
+    {
+     "cs": "Dřevěná pažba",
+     "en": "Wooden stock",
+     "pl": "Kolba drewniana",
+     "de": "Holzschaft"
+    }
+   ],
+   "pl": "Kolba",
+   "de": "Schaft"
+  },
+  {
+   "cs": "Rukojeť",
+   "en": "Pistol grip",
+   "parts": [
+    {
+     "cs": "Vojenská rukojeť",
+     "en": "Service pistol grip",
+     "pl": "Wojskowy chwyt pistoletowy",
+     "de": "Dienstgriff"
+    },
+    {
+     "cs": "Rukojeť s prsty",
+     "en": "Contoured pistol grip",
+     "pl": "Chwyt profilowany",
+     "de": "Konturierter Griff"
+    },
+    {
+     "cs": "Štíhlá žebrovaná rukojeť",
+     "en": "Slim ribbed pistol grip",
+     "pl": "Smukły chwyt żebrowany",
+     "de": "Schlanker Rippengriff"
+    },
+    {
+     "cs": "Svislá přesná rukojeť",
+     "en": "Upright precision grip",
+     "pl": "Pionowy chwyt precyzyjny",
+     "de": "Steiler Präzisionsgriff"
+    },
+    {
+     "cs": "Bakelitová rukojeť",
+     "en": "Bakelite pistol grip",
+     "pl": "Chwyt bakelitowy",
+     "de": "Bakelitgriff"
+    }
+   ],
+   "pl": "Chwyt pistoletowy",
+   "de": "Griff"
+  },
+  {
+   "cs": "Zásobník",
+   "en": "Magazine",
+   "parts": [
+    {
+     "cs": "Zásobník 5,56 na 30",
+     "en": "5.56 magazine, 30",
+     "pl": "Magazynek 5,56 na 30",
+     "de": "Magazin 5,56, 30"
+    },
+    {
+     "cs": "Zásobník 5,56 na 20",
+     "en": "5.56 magazine, 20",
+     "pl": "Magazynek 5,56 na 20",
+     "de": "Magazin 5,56, 20"
+    },
+    {
+     "cs": "Zásobník 5,56 na 45",
+     "en": "5.56 magazine, 45",
+     "pl": "Magazynek 5,56 na 45",
+     "de": "Magazin 5,56, 45"
+    },
+    {
+     "cs": "Zásobník 9 mm na 25",
+     "en": "9 mm magazine, 25",
+     "pl": "Magazynek 9 mm na 25",
+     "de": "Magazin 9 mm, 25"
+    },
+    {
+     "cs": "Zásobník 9 mm na 40",
+     "en": "9 mm magazine, 40",
+     "pl": "Magazynek 9 mm na 40",
+     "de": "Magazin 9 mm, 40"
+    },
+    {
+     "cs": "Pistolový zásobník na 10",
+     "en": "Pistol magazine, 10",
+     "pl": "Magazynek pistoletowy na 10",
+     "de": "Pistolenmagazin, 10"
+    },
+    {
+     "cs": "Zásobník .308 na 10",
+     "en": ".308 magazine, 10",
+     "pl": "Magazynek .308 na 10",
+     "de": "Magazin .308, 10"
+    },
+    {
+     "cs": "Zásobník .308 na 5",
+     "en": ".308 magazine, 5",
+     "pl": "Magazynek .308 na 5",
+     "de": "Magazin .308, 5"
+    },
+    {
+     "cs": "Zásobník 7,62×39 na 30",
+     "en": "7.62×39 magazine, 30",
+     "pl": "Magazynek 7,62×39 na 30",
+     "de": "Magazin 7,62×39, 30"
+    }
+   ],
+   "pl": "Magazynek",
+   "de": "Magazin"
+  }
+ ],
+ "places": [
+  {
+   "id": "quay",
+   "cs": "Kontejnery na molu",
+   "en": "Quay containers",
+   "share": 0.3,
+   "loot": [
+    {
+     "cs": "Pytlík kávy",
+     "en": "Bag of coffee",
+     "rarity": 0,
+     "pl": "Paczka kawy",
+     "de": "Beutel Kaffee"
+    },
+    {
+     "cs": "Karton cigaret",
+     "en": "Carton of cigarettes",
+     "rarity": 0,
+     "pl": "Karton papierosów",
+     "de": "Stange Zigaretten"
+    },
+    {
+     "cs": "Textilní páska",
+     "en": "Duct tape",
+     "rarity": 0,
+     "pl": "Taśma naprawcza",
+     "de": "Gewebeband"
+    },
+    {
+     "cs": "Krabička šroubů",
+     "en": "Box of bolts",
+     "rarity": 0,
+     "pl": "Pudełko śrub",
+     "de": "Schachtel Schrauben"
+    },
+    {
+     "cs": "Autobaterie",
+     "en": "Car battery",
+     "rarity": 0,
+     "pl": "Akumulator",
+     "de": "Autobatterie"
+    },
+    {
+     "cs": "Měděný kabel",
+     "en": "Copper cable",
+     "rarity": 0,
+     "pl": "Kabel miedziany",
+     "de": "Kupferkabel"
+    },
+    {
+     "cs": "Kanystr nafty",
+     "en": "Jerrycan of diesel",
+     "rarity": 0,
+     "pl": "Kanister ropy",
+     "de": "Dieselkanister"
+    },
+    {
+     "cs": "Námořní světlice",
+     "en": "Marine flare",
+     "rarity": 1,
+     "pl": "Flara morska",
+     "de": "Seenotfackel"
+    },
+    {
+     "cs": "Sada nářadí",
+     "en": "Tool set",
+     "rarity": 1,
+     "pl": "Zestaw narzędzi",
+     "de": "Werkzeugsatz"
+    },
+    {
+     "cs": "Klíč od archivu",
+     "en": "Archive key",
+     "rarity": 1,
+     "pl": "Klucz do archiwum",
+     "de": "Archivschlüssel"
+    }
+   ],
+   "pl": "Kontenery na nabrzeżu",
+   "de": "Kaicontainer"
+  },
+  {
+   "id": "customs",
+   "cs": "Celnice",
+   "en": "Customs house",
+   "share": 0.2,
+   "loot": [
+    {
+     "cs": "Pytlík kávy",
+     "en": "Bag of coffee",
+     "rarity": 0,
+     "pl": "Paczka kawy",
+     "de": "Beutel Kaffee"
+    },
+    {
+     "cs": "Karton cigaret",
+     "en": "Carton of cigarettes",
+     "rarity": 0,
+     "pl": "Karton papierosów",
+     "de": "Stange Zigaretten"
+    },
+    {
+     "cs": "Ruční vysílačka",
+     "en": "Handheld radio",
+     "rarity": 1,
+     "pl": "Radio ręczne",
+     "de": "Handfunkgerät"
+    },
+    {
+     "cs": "Pracovní tablet",
+     "en": "Rugged tablet",
+     "rarity": 1,
+     "pl": "Tablet roboczy",
+     "de": "Industrietablet"
+    },
+    {
+     "cs": "Svazek bankovek",
+     "en": "Bundle of cash",
+     "rarity": 1,
+     "pl": "Plik banknotów",
+     "de": "Geldbündel"
+    },
+    {
+     "cs": "Celní razítka",
+     "en": "Customs stamps",
+     "rarity": 1,
+     "pl": "Pieczęcie celne",
+     "de": "Zollstempel"
+    },
+    {
+     "cs": "Kapitánovy hodinky",
+     "en": "Captain's watch",
+     "rarity": 2,
+     "pl": "Zegarek kapitana",
+     "de": "Uhr des Kapitäns"
+    },
+    {
+     "cs": "Účetní kniha Skarvenu",
+     "en": "Skarven ledger",
+     "rarity": 3,
+     "pl": "Księga rachunkowa Skarvena",
+     "de": "Rechnungsbuch der Skarven"
+    },
+    {
+     "cs": "Zlatý slitek",
+     "en": "Gold bar",
+     "rarity": 3,
+     "pl": "Sztabka złota",
+     "de": "Goldbarren"
+    },
+    {
+     "cs": "Nosič dat",
+     "en": "Data drive",
+     "rarity": 2,
+     "pl": "Nośnik danych",
+     "de": "Datenträger"
+    },
+    {
+     "cs": "Klíč od archivu",
+     "en": "Archive key",
+     "rarity": 1,
+     "pl": "Klucz do archiwum",
+     "de": "Archivschlüssel"
+    },
+    {
+     "cs": "Karta na můstek",
+     "en": "Bridge key card",
+     "rarity": 1,
+     "pl": "Karta na mostek",
+     "de": "Brückenkarte"
+    }
+   ],
+   "pl": "Urząd celny",
+   "de": "Zollhaus"
+  },
+  {
+   "id": "hold",
+   "cs": "Podpalubí a strojovna",
+   "en": "Hold and engine room",
+   "share": 0.25,
+   "loot": [
+    {
+     "cs": "Karton cigaret",
+     "en": "Carton of cigarettes",
+     "rarity": 0,
+     "pl": "Karton papierosów",
+     "de": "Stange Zigaretten"
+    },
+    {
+     "cs": "Textilní páska",
+     "en": "Duct tape",
+     "rarity": 0,
+     "pl": "Taśma naprawcza",
+     "de": "Gewebeband"
+    },
+    {
+     "cs": "Krabička šroubů",
+     "en": "Box of bolts",
+     "rarity": 0,
+     "pl": "Pudełko śrub",
+     "de": "Schachtel Schrauben"
+    },
+    {
+     "cs": "Autobaterie",
+     "en": "Car battery",
+     "rarity": 0,
+     "pl": "Akumulator",
+     "de": "Autobatterie"
+    },
+    {
+     "cs": "Měděný kabel",
+     "en": "Copper cable",
+     "rarity": 0,
+     "pl": "Kabel miedziany",
+     "de": "Kupferkabel"
+    },
+    {
+     "cs": "Kanystr nafty",
+     "en": "Jerrycan of diesel",
+     "rarity": 0,
+     "pl": "Kanister ropy",
+     "de": "Dieselkanister"
+    },
+    {
+     "cs": "Námořní světlice",
+     "en": "Marine flare",
+     "rarity": 1,
+     "pl": "Flara morska",
+     "de": "Seenotfackel"
+    },
+    {
+     "cs": "Sada nářadí",
+     "en": "Tool set",
+     "rarity": 1,
+     "pl": "Zestaw narzędzi",
+     "de": "Werkzeugsatz"
+    },
+    {
+     "cs": "Díly zbraní",
+     "en": "Weapon parts",
+     "rarity": 2,
+     "pl": "Części broni",
+     "de": "Waffenteile"
+    },
+    {
+     "cs": "Zapečetěné pouzdro",
+     "en": "Sealed case",
+     "rarity": 3,
+     "pl": "Zapieczętowany futerał",
+     "de": "Versiegelter Koffer"
+    },
+    {
+     "cs": "Zlatý slitek",
+     "en": "Gold bar",
+     "rarity": 3,
+     "pl": "Sztabka złota",
+     "de": "Goldbarren"
+    },
+    {
+     "cs": "Karta na můstek",
+     "en": "Bridge key card",
+     "rarity": 1,
+     "pl": "Karta na mostek",
+     "de": "Brückenkarte"
+    }
+   ],
+   "pl": "Ładownia i maszynownia",
+   "de": "Laderaum und Maschinenraum"
+  },
+  {
+   "id": "bridge",
+   "cs": "Můstek",
+   "en": "Bridge",
+   "share": 0.15,
+   "loot": [
+    {
+     "cs": "Pytlík kávy",
+     "en": "Bag of coffee",
+     "rarity": 0,
+     "pl": "Paczka kawy",
+     "de": "Beutel Kaffee"
+    },
+    {
+     "cs": "Ruční vysílačka",
+     "en": "Handheld radio",
+     "rarity": 1,
+     "pl": "Radio ręczne",
+     "de": "Handfunkgerät"
+    },
+    {
+     "cs": "Námořní světlice",
+     "en": "Marine flare",
+     "rarity": 1,
+     "pl": "Flara morska",
+     "de": "Seenotfackel"
+    },
+    {
+     "cs": "Pracovní tablet",
+     "en": "Rugged tablet",
+     "rarity": 1,
+     "pl": "Tablet roboczy",
+     "de": "Industrietablet"
+    },
+    {
+     "cs": "Svazek bankovek",
+     "en": "Bundle of cash",
+     "rarity": 1,
+     "pl": "Plik banknotów",
+     "de": "Geldbündel"
+    },
+    {
+     "cs": "Lodní GPS",
+     "en": "Marine GPS",
+     "rarity": 2,
+     "pl": "GPS morski",
+     "de": "Schiffs-GPS"
+    },
+    {
+     "cs": "Kapitánovy hodinky",
+     "en": "Captain's watch",
+     "rarity": 2,
+     "pl": "Zegarek kapitana",
+     "de": "Uhr des Kapitäns"
+    },
+    {
+     "cs": "Termokamera",
+     "en": "Thermal camera",
+     "rarity": 2,
+     "pl": "Kamera termowizyjna",
+     "de": "Wärmebildkamera"
+    },
+    {
+     "cs": "Účetní kniha Skarvenu",
+     "en": "Skarven ledger",
+     "rarity": 3,
+     "pl": "Księga rachunkowa Skarvena",
+     "de": "Rechnungsbuch der Skarven"
+    }
+   ],
+   "pl": "Mostek",
+   "de": "Brücke"
+  },
+  {
+   "id": "crane",
+   "cs": "Jeřáb",
+   "en": "Crane",
+   "share": 0.1,
+   "loot": [
+    {
+     "cs": "Textilní páska",
+     "en": "Duct tape",
+     "rarity": 0,
+     "pl": "Taśma naprawcza",
+     "de": "Gewebeband"
+    },
+    {
+     "cs": "Krabička šroubů",
+     "en": "Box of bolts",
+     "rarity": 0,
+     "pl": "Pudełko śrub",
+     "de": "Schachtel Schrauben"
+    },
+    {
+     "cs": "Měděný kabel",
+     "en": "Copper cable",
+     "rarity": 0,
+     "pl": "Kabel miedziany",
+     "de": "Kupferkabel"
+    },
+    {
+     "cs": "Ruční vysílačka",
+     "en": "Handheld radio",
+     "rarity": 1,
+     "pl": "Radio ręczne",
+     "de": "Handfunkgerät"
+    },
+    {
+     "cs": "Sada nářadí",
+     "en": "Tool set",
+     "rarity": 1,
+     "pl": "Zestaw narzędzi",
+     "de": "Werkzeugsatz"
+    },
+    {
+     "cs": "Řídicí deska jeřábu",
+     "en": "Crane control board",
+     "rarity": 2,
+     "pl": "Płyta sterująca suwnicy",
+     "de": "Steuerplatine des Krans"
+    },
+    {
+     "cs": "Termokamera",
+     "en": "Thermal camera",
+     "rarity": 2,
+     "pl": "Kamera termowizyjna",
+     "de": "Wärmebildkamera"
+    },
+    {
+     "cs": "Zapečetěné pouzdro",
+     "en": "Sealed case",
+     "rarity": 3,
+     "pl": "Zapieczętowany futerał",
+     "de": "Versiegelter Koffer"
+    }
+   ],
+   "pl": "Suwnica",
+   "de": "Kran"
+  }
+ ],
+ "ammo": [
+  {
+   "cs": "5,56 FMJ",
+   "hits": [
+    "2,0",
+    "2,6",
+    "5,8",
+    "6,0"
+   ],
+   "use": {
+    "cs": "základ zdarma",
+    "en": "free basic round",
+    "pl": "darmowy podstawowy",
+    "de": "kostenlose Grundpatrone"
+   },
+   "en": "5.56 FMJ",
+   "pl": "5,56 FMJ",
+   "de": "5,56 VM"
+  },
+  {
+   "cs": "5,56 ocelové jádro",
+   "hits": [
+    "2,0",
+    "2,5",
+    "4,1",
+    "5,7"
+   ],
+   "use": {
+    "cs": "proti helmám",
+    "en": "against helmets",
+    "pl": "przeciw hełmom",
+    "de": "gegen Helme"
+   },
+   "en": "5.56 steel core",
+   "pl": "5,56 z rdzeniem stalowym",
+   "de": "5,56 Stahlkern"
+  },
+  {
+   "cs": "5,56 těžká přesná",
+   "hits": [
+    "2,0",
+    "2,2",
+    "4,6",
+    "5,0"
+   ],
+   "use": {
+    "cs": "na dálku",
+    "en": "at a distance",
+    "pl": "na dystans",
+    "de": "auf Distanz"
+   },
+   "en": "5.56 heavy match",
+   "pl": "5,56 ciężki precyzyjny",
+   "de": "5,56 schwer, Match"
+  },
+  {
+   "cs": "5,56 průbojná",
+   "hits": [
+    "2,8",
+    "3,0",
+    "3,2",
+    "3,9"
+   ],
+   "use": {
+    "cs": "proti plátům",
+    "en": "against plates",
+    "pl": "przeciw płytom",
+    "de": "gegen Platten"
+   },
+   "en": "5.56 armour piercing",
+   "pl": "5,56 przeciwpancerny",
+   "de": "5,56 Hartkern"
+  },
+  {
+   "cs": "7,62×39 FMJ",
+   "hits": [
+    "1,9",
+    "2,1",
+    "3,8",
+    "5,0"
+   ],
+   "use": {
+    "cs": "základ pirátů",
+    "en": "basic round of the pirates",
+    "pl": "podstawowy piratów",
+    "de": "Grundpatrone der Piraten"
+   },
+   "en": "7.62×39 FMJ",
+   "pl": "7,62×39 FMJ",
+   "de": "7,62×39 VM"
+  },
+  {
+   "cs": "7,62×39 měkká špička",
+   "hits": [
+    "1,7",
+    "3,0",
+    "4,0",
+    "4,0"
+   ],
+   "use": {
+    "cs": "na nekryté cíle",
+    "en": "unprotected targets",
+    "pl": "nieosłonięte cele",
+    "de": "ungeschützte Ziele"
+   },
+   "en": "7.62×39 soft point",
+   "pl": "7,62×39 miękki czubek",
+   "de": "7,62×39 Teilmantel"
+  },
+  {
+   "cs": "7,62×39 podzvuková",
+   "hits": [
+    "2,0",
+    "3,2",
+    "5,0",
+    "5,0"
+   ],
+   "use": {
+    "cs": "tichá s tlumičem PBS",
+    "en": "quiet with its silencer",
+    "pl": "cichy z tłumikiem PT",
+    "de": "leise mit PT-Dämpfer"
+   },
+   "en": "7.62×39 subsonic",
+   "pl": "7,62×39 poddźwiękowy",
+   "de": "7,62×39 Unterschall"
+  },
+  {
+   "cs": "7,62×39 průbojná",
+   "hits": [
+    "2,0",
+    "2,0",
+    "2,4",
+    "3,7"
+   ],
+   "use": {
+    "cs": "proti plátům",
+    "en": "against plates",
+    "pl": "przeciw płytom",
+    "de": "gegen Platten"
+   },
+   "en": "7.62×39 armour piercing",
+   "pl": "7,62×39 przeciwpancerny",
+   "de": "7,62×39 Hartkern"
+  },
+  {
+   "cs": "9 mm FMJ",
+   "hits": [
+    "2,0",
+    "4,5",
+    "6,0",
+    "6,0"
+   ],
+   "use": {
+    "cs": "základ",
+    "en": "basic round",
+    "pl": "podstawowy",
+    "de": "Grundpatrone"
+   },
+   "en": "9 mm FMJ",
+   "pl": "9 mm FMJ",
+   "de": "9 mm VM"
+  },
+  {
+   "cs": "9 mm podzvuková",
+   "hits": [
+    "2,0",
+    "5,1",
+    "6,0",
+    "6,0"
+   ],
+   "use": {
+    "cs": "tichá s tlumičem",
+    "en": "quiet with a silencer",
+    "pl": "cichy z tłumikiem",
+    "de": "leise mit Schalldämpfer"
+   },
+   "en": "9 mm subsonic",
+   "pl": "9 mm poddźwiękowy",
+   "de": "9 mm Unterschall"
+  },
+  {
+   "cs": "9 mm dutá špička",
+   "hits": [
+    "2,0",
+    "4,9",
+    "5,0",
+    "5,0"
+   ],
+   "use": {
+    "cs": "nohy a nekryté cíle",
+    "en": "legs and unprotected targets",
+    "pl": "nogi i nieosłonięte cele",
+    "de": "Beine und ungeschützte Ziele"
+   },
+   "en": "9 mm hollow point",
+   "pl": "9 mm z wgłębieniem",
+   "de": "9 mm Hohlspitz"
+  },
+  {
+   "cs": "9 mm průbojná",
+   "hits": [
+    "2,0",
+    "3,0",
+    "4,9",
+    "6,8"
+   ],
+   "use": {
+    "cs": "proti měkkým vestám",
+    "en": "against soft vests",
+    "pl": "przeciw miękkim kamizelkom",
+    "de": "gegen Weichwesten"
+   },
+   "en": "9 mm armour piercing",
+   "pl": "9 mm przeciwpancerny",
+   "de": "9 mm Hartkern"
+  },
+  {
+   "cs": ".308 FMJ",
+   "hits": [
+    "1,8",
+    "1,8",
+    "2,0",
+    "3,2"
+   ],
+   "use": {
+    "cs": "odstřelovačka",
+    "en": "the bolt action rifle",
+    "pl": "karabin powtarzalny",
+    "de": "Repetiergewehr"
+   },
+   "en": ".308 FMJ",
+   "pl": ".308 FMJ",
+   "de": ".308 VM"
+  },
+  {
+   "cs": ".308 přesná",
+   "hits": [
+    "1,8",
+    "1,8",
+    "1,9",
+    "2,8"
+   ],
+   "use": {
+    "cs": "na dálku",
+    "en": "at a distance",
+    "pl": "na dystans",
+    "de": "auf Distanz"
+   },
+   "en": ".308 match",
+   "pl": ".308 precyzyjny",
+   "de": ".308 Match"
+  },
+  {
+   "cs": ".308 průbojná",
+   "hits": [
+    "2,0",
+    "2,0",
+    "2,0",
+    "2,1"
+   ],
+   "use": {
+    "cs": "jediná rychle přes plát 5",
+    "en": "the only quick way through plate IV",
+    "pl": "jedyny szybki przez płytę IV",
+    "de": "als einzige schnell durch Platte IV"
+   },
+   "en": ".308 armour piercing",
+   "pl": ".308 przeciwpancerny",
+   "de": ".308 Hartkern"
+  },
+  {
+   "cs": "12/70 broky",
+   "hits": [
+    "1,0",
+    "2,0",
+    "2,0",
+    "2,0"
+   ],
+   "use": {
+    "cs": "zblízka",
+    "en": "up close",
+    "pl": "z bliska",
+    "de": "aus der Nähe"
+   },
+   "en": "12/70 buckshot",
+   "pl": "12/70 śrut",
+   "de": "12/70 Schrot"
+  },
+  {
+   "cs": "12/70 magnum",
+   "hits": [
+    "1,0",
+    "1,6",
+    "2,0",
+    "2,0"
+   ],
+   "use": {
+    "cs": "zblízka, velký ráz",
+    "en": "up close, hard kick",
+    "pl": "z bliska, mocny odrzut",
+    "de": "aus der Nähe, harter Rückstoß"
+   },
+   "en": "12/70 magnum",
+   "pl": "12/70 magnum",
+   "de": "12/70 Magnum"
+  },
+  {
+   "cs": "12/70 šipky",
+   "hits": [
+    "1,0",
+    "1,0",
+    "2,0",
+    "2,9"
+   ],
+   "use": {
+    "cs": "přes měkké vesty",
+    "en": "through soft vests",
+    "pl": "przez miękkie kamizelki",
+    "de": "durch Weichwesten"
+   },
+   "en": "12/70 flechettes",
+   "pl": "12/70 strzałki",
+   "de": "12/70 Flechettes"
+  },
+  {
+   "cs": "12/70 jednotná",
+   "hits": [
+    "1,0",
+    "1,6",
+    "2,0",
+    "2,0"
+   ],
+   "use": {
+    "cs": "brokovnice na 50 m",
+    "en": "a shotgun at 50 m",
+    "pl": "strzelba na 50 m",
+    "de": "Flinte auf 50 m"
+   },
+   "en": "12/70 slug",
+   "pl": "12/70 breneka",
+   "de": "12/70 Flintenlaufgeschoss"
+  }
+ ]
+}
