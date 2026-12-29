@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.1.0...v1.1.1) (2026-12-29)
+
+### Fixed
+
+* plain captions on every page, side grip shown as a rare find ([f704696](https://github.com/SkriptyRobert/dead-sector-docs/commit/f704696952bf3c8fb9bbf95f95b97f840617442f))
+
 ## [1.1.0](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.0.0...v1.1.0) (2026-12-29)
 
 ### New
