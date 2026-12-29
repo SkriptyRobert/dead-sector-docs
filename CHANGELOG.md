@@ -1,0 +1,8 @@
+## 1.0.0 (2026-12-29)
+
+### New
+
+* add item icons, wounds and grenades, and what each side gives you ([4e94cb8](https://github.com/SkriptyRobert/dead-sector-docs/commit/4e94cb8bb47cf376a4cbc5196b7492c395a1c396))
+* darker pictures of the harbour, paper map of the piers ([1808e38](https://github.com/SkriptyRobert/dead-sector-docs/commit/1808e3838294cd249068a6a820c06a917aa6662d))
+* gameplay film, locks and hideout, tactical pictures, help and support page ([2660b7d](https://github.com/SkriptyRobert/dead-sector-docs/commit/2660b7da88994a812065c1c4dc56cc87f6e0fcbe))
+* website of Dead Sector in English, Czech, Polish and German ([4fc0932](https://github.com/SkriptyRobert/dead-sector-docs/commit/4fc0932ff7ee7b13bc98132dbaf33bb1690bf647))
