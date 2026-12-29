@@ -69,7 +69,7 @@ Baterka a laser pomáhají mířit a zároveň prozradí. Blesk oslepí toho, kd
 
 </div></section>
 
-<div class="go"><a href="/cs/factions"><img src="/img/go_factions.jpg" alt=""><span>Strany</span></a><a href="/cs/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arzenál</span></a><a href="/cs/map"><img src="/img/POST_customs.jpg" alt=""><span>Přístav</span></a><a href="/cs/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Deník vývoje</span></a></div>
+<div class="go"><a href="/cs/factions"><img src="/img/go_factions.jpg" alt=""><span>Strany</span></a><a href="/cs/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arzenál</span></a><a href="/cs/map"><img src="/img/customs.jpg" alt=""><span>Přístav</span></a><a href="/cs/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Deník vývoje</span></a></div>
 
 <section class="band deep"><div class="in">
 

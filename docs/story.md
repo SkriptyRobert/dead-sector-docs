@@ -54,7 +54,7 @@ Pirates took her while she was still at sea and hold her now because they cannot
 
 </div></section>
 
-<div class="wide"><img src="/img/wide_story.jpg" alt="The whole harbour from above in the storm"></div>
+<div class="wide"><img src="/img/wide_story.jpg" alt="The Skarven at the quay, seen from the water"></div>
 
 <section class="band fog"><div class="in">
 

@@ -12,7 +12,21 @@ description: Trzy równoległe drogi, trzy poziomy statku i dach z dziurą.
 
 </div></section>
 
-<div class="plan"><img src="/img/plan.jpg" alt="Port widziany z góry"><span style="left:20.7%;top:31.7%">Urząd celny</span><span style="left:50.8%;top:26.7%">Brama północna</span><span style="left:69.4%;top:32.8%">Warsztat</span><span style="left:81.4%;top:51.7%">Biuro portu</span><span style="left:31.9%;top:39.6%">Suwnica</span><span style="left:22.7%;top:72.8%">Mostek</span><span style="left:43.8%;top:72.2%">Ładownia</span><span style="left:82.5%;top:73.6%">Pirs pilotów</span></div>
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Mapa jest z papieru
+
+</div><div>
+
+Bez radaru i bez strzałki nad kolegą z drużyny. Żołnierze mają tę mapę przy sobie, pirat bierze ją z tablicy albo z biurka. Do rozłożenia potrzebne są obie ręce, więc broń jest odłożona, a w ciemności bez światła nic nie widać. Służy tylko do orientacji: nie ma skali, nie pokazuje, gdzie jesteś, a tego, co się od tamtej pory przesunęło, nikt nie dorysował. Najlepsza mapa to ta, którą zrobisz sam.
+
+</div></div>
+
+</div></section>
+
+<div class="wide"><img src="/img/map_paper.jpg" alt="Papierowa mapa stanowisk 12 i 13"></div>
 
 <section class="band "><div class="in">
 
@@ -26,7 +40,7 @@ Pokład, ładownia, maszynownia i mostek. Do środka prowadzą dwa trapy, boczne
 
 </div>
 
-<div><img src="/img/POST_customs.jpg" alt="Urząd celny">
+<div><img src="/img/customs.jpg" alt="Urząd celny">
 
 ### Urząd celny
 
@@ -58,7 +72,7 @@ Stąd wychodzą piraci. Światło awaryjne, barierki wokół silnika i dwie klat
 
 </div>
 
-<div><img src="/img/helm.jpg" alt="Mostek">
+<div><img src="/img/bridge.jpg" alt="Mostek">
 
 ### Mostek
 

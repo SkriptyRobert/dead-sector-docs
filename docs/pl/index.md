@@ -69,7 +69,7 @@ Latarka i laser pomagają celować i zarazem cię zdradzają. Błyskawica oślep
 
 </div></section>
 
-<div class="go"><a href="/pl/factions"><img src="/img/go_factions.jpg" alt=""><span>Strony</span></a><a href="/pl/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arsenał</span></a><a href="/pl/map"><img src="/img/POST_customs.jpg" alt=""><span>Port</span></a><a href="/pl/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Dziennik prac</span></a></div>
+<div class="go"><a href="/pl/factions"><img src="/img/go_factions.jpg" alt=""><span>Strony</span></a><a href="/pl/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arsenał</span></a><a href="/pl/map"><img src="/img/customs.jpg" alt=""><span>Port</span></a><a href="/pl/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Dziennik prac</span></a></div>
 
 <section class="band deep"><div class="in">
 

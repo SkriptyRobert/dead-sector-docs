@@ -12,7 +12,21 @@ description: Drei parallele Wege, drei Decks eines Schiffs und ein Dach mit eine
 
 </div></section>
 
-<div class="plan"><img src="/img/plan.jpg" alt="Der Hafen von oben"><span style="left:20.7%;top:31.7%">Zoll</span><span style="left:50.8%;top:26.7%">Nordtor</span><span style="left:69.4%;top:32.8%">Werkstatt</span><span style="left:81.4%;top:51.7%">Hafenbüro</span><span style="left:31.9%;top:39.6%">Kran</span><span style="left:22.7%;top:72.8%">Brücke</span><span style="left:43.8%;top:72.2%">Laderaum</span><span style="left:82.5%;top:73.6%">Lotsenpier</span></div>
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Die Karte ist aus Papier
+
+</div><div>
+
+Kein Radar und kein Pfeil über den Mitspielern. Soldaten bringen diese Karte mit, ein Pirat nimmt sie von einer Pinnwand oder vom Tisch. Zum Auffalten braucht man beide Hände, die Waffe ist so lange weg, und im Dunkeln liest man sie nur mit Licht. Sie dient nur der Orientierung: kein Maßstab, kein Standort, und was sich seitdem verschoben hat, hat niemand eingezeichnet. Die beste Karte ist die, die du selbst machst.
+
+</div></div>
+
+</div></section>
+
+<div class="wide"><img src="/img/map_paper.jpg" alt="Papierkarte der Liegeplätze 12 und 13"></div>
 
 <section class="band "><div class="in">
 
@@ -26,7 +40,7 @@ Deck, Laderaum, Maschinenraum und Brücke. Hinein führen zwei Gangways, ein Sei
 
 </div>
 
-<div><img src="/img/POST_customs.jpg" alt="Zollhaus">
+<div><img src="/img/customs.jpg" alt="Zollhaus">
 
 ### Zollhaus
 
@@ -58,7 +72,7 @@ Von hier kommen die Piraten. Notlicht, Geländer um den Motor und zwei Treppen.
 
 </div>
 
-<div><img src="/img/helm.jpg" alt="Brücke">
+<div><img src="/img/bridge.jpg" alt="Brücke">
 
 ### Brücke
 

@@ -54,7 +54,7 @@ Piráti ji přepadli ještě na vodě a teď ji drží, protože neumějí odplo
 
 </div></section>
 
-<div class="wide"><img src="/img/wide_story.jpg" alt="Celý přístav z výšky za bouře"></div>
+<div class="wide"><img src="/img/wide_story.jpg" alt="Skarven u mola, pohled od vody"></div>
 
 <section class="band fog"><div class="in">
 

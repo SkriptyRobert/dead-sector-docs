@@ -145,23 +145,3 @@ Aufnahmen von Regen, Donner und Meer von Joseph Sardin (CC0).
 </div>
 
 </div></section>
-
-<section class="band deep"><div class="in">
-
-<div class="two"><div>
-
-## Fremde Modelle im Spiel
-
-</div><div>
-
-Bis unsere eigenen sie ersetzen, nutzt das Spiel diese Modelle unter CC BY 4.0. Wir haben sie verändert: in Teile zerlegt und mit Skelett versehen, beim Gabelstapler die Texturen zusammengefasst und neu getönt.
-
-- [AR-15](https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3), IVA (@dxmhl)
-- [SMG Kriss V](https://sketchfab.com/3d-models/smg-kriss-v-5d2a5e8bff1445a78aea42c8da7485d8), NanouJune
-- [Forklift](https://sketchfab.com/3d-models/forklift-bdb03db7036e436286f4e2fd34c02a89), Arsen Ismailov
-
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-</div></div>
-
-</div></section>

@@ -54,7 +54,7 @@ Piraten überfielen das Schiff noch auf See und halten es, weil sie nicht ablege
 
 </div></section>
 
-<div class="wide"><img src="/img/wide_story.jpg" alt="Der ganze Hafen von oben im Sturm"></div>
+<div class="wide"><img src="/img/wide_story.jpg" alt="Die Skarven am Kai, vom Wasser aus gesehen"></div>
 
 <section class="band fog"><div class="in">
 

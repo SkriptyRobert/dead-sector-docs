@@ -69,7 +69,7 @@ Lampe und Laser helfen beim Zielen und verraten dich. Ein Blitz blendet jeden, d
 
 </div></section>
 
-<div class="go"><a href="/de/factions"><img src="/img/go_factions.jpg" alt=""><span>Fraktionen</span></a><a href="/de/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arsenal</span></a><a href="/de/map"><img src="/img/POST_customs.jpg" alt=""><span>Hafen</span></a><a href="/de/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Entwicklertagebuch</span></a></div>
+<div class="go"><a href="/de/factions"><img src="/img/go_factions.jpg" alt=""><span>Fraktionen</span></a><a href="/de/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arsenal</span></a><a href="/de/map"><img src="/img/customs.jpg" alt=""><span>Hafen</span></a><a href="/de/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Entwicklertagebuch</span></a></div>
 
 <section class="band deep"><div class="in">
 

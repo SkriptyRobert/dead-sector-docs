@@ -145,23 +145,3 @@ Recordings of rain, thunder and sea by Joseph Sardin (CC0).
 </div>
 
 </div></section>
-
-<section class="band deep"><div class="in">
-
-<div class="two"><div>
-
-## Models by others in the game
-
-</div><div>
-
-Until our own replace them, the game uses these models under CC BY 4.0. We changed them: cut into parts and rigged, the forklift with merged textures and a new tint.
-
-- [AR-15](https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3), IVA (@dxmhl)
-- [SMG Kriss V](https://sketchfab.com/3d-models/smg-kriss-v-5d2a5e8bff1445a78aea42c8da7485d8), NanouJune
-- [Forklift](https://sketchfab.com/3d-models/forklift-bdb03db7036e436286f4e2fd34c02a89), Arsen Ismailov
-
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-</div></div>
-
-</div></section>

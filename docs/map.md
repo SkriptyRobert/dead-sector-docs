@@ -12,7 +12,21 @@ description: Three parallel lanes, three decks of a ship and a roof with a hole 
 
 </div></section>
 
-<div class="plan"><img src="/img/plan.jpg" alt="The harbour from above"><span style="left:20.7%;top:31.7%">Customs</span><span style="left:50.8%;top:26.7%">North gate</span><span style="left:69.4%;top:32.8%">Repair shop</span><span style="left:81.4%;top:51.7%">Port office</span><span style="left:31.9%;top:39.6%">Crane</span><span style="left:22.7%;top:72.8%">Bridge</span><span style="left:43.8%;top:72.2%">Cargo hold</span><span style="left:82.5%;top:73.6%">Pilots' pier</span></div>
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## The map is made of paper
+
+</div><div>
+
+There is no radar and no arrow over a teammate. Soldiers bring this map with them, a pirate takes one from a notice board or a desk. Unfolding it needs both hands, so the weapon is away, and in the dark it has to be lit to be read. It only gives a rough idea: no scale, no position, and nobody has drawn in what has moved since. The best map is the one you make yourself.
+
+</div></div>
+
+</div></section>
+
+<div class="wide"><img src="/img/map_paper.jpg" alt="Paper map of berths 12 and 13"></div>
 
 <section class="band "><div class="in">
 
@@ -26,7 +40,7 @@ Deck, cargo hold, engine room and bridge. Two gangways, a side door and a walkwa
 
 </div>
 
-<div><img src="/img/POST_customs.jpg" alt="Customs house">
+<div><img src="/img/customs.jpg" alt="Customs house">
 
 ### Customs house
 
@@ -58,7 +72,7 @@ This is where the pirates come from. Emergency light, railings around the engine
 
 </div>
 
-<div><img src="/img/helm.jpg" alt="Bridge">
+<div><img src="/img/bridge.jpg" alt="Bridge">
 
 ### Bridge
 

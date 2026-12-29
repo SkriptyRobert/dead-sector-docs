@@ -12,7 +12,21 @@ description: Tři souběžné cesty, tři patra lodi a střecha s dírou.
 
 </div></section>
 
-<div class="plan"><img src="/img/plan.jpg" alt="Pohled na přístav shora"><span style="left:20.7%;top:31.7%">Celnice</span><span style="left:50.8%;top:26.7%">Severní brána</span><span style="left:69.4%;top:32.8%">Dílna</span><span style="left:81.4%;top:51.7%">Kancelář</span><span style="left:31.9%;top:39.6%">Jeřáb</span><span style="left:22.7%;top:72.8%">Můstek</span><span style="left:43.8%;top:72.2%">Nákladový prostor</span><span style="left:82.5%;top:73.6%">Molo pilotů</span></div>
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Mapa je z papíru
+
+</div><div>
+
+Žádný radar ani šipka nad spoluhráčem. Vojáci si tuhle mapu nesou s sebou, pirát si ji vezme z nástěnky nebo ze stolu. Na rozložení jsou potřeba obě ruce, zbraň jde mezitím stranou, a ve tmě se neobejde bez světla. Je jen orientační: nemá měřítko, neukazuje, kde stojíš, a co se od té doby posunulo, do ní nikdo nedokreslil. Nejlepší mapa bude ta, kterou si uděláš.
+
+</div></div>
+
+</div></section>
+
+<div class="wide"><img src="/img/map_paper.jpg" alt="Papírová mapa míst 12 a 13"></div>
 
 <section class="band "><div class="in">
 
@@ -26,7 +40,7 @@ Paluba, nákladový prostor, strojovna a můstek. Dovnitř vedou dvě lávky, bo
 
 </div>
 
-<div><img src="/img/POST_customs.jpg" alt="Celnice">
+<div><img src="/img/customs.jpg" alt="Celnice">
 
 ### Celnice
 
@@ -58,7 +72,7 @@ Odsud vycházejí piráti. Nouzové světlo, zábradlí kolem motoru a dvě scho
 
 </div>
 
-<div><img src="/img/helm.jpg" alt="Můstek">
+<div><img src="/img/bridge.jpg" alt="Můstek">
 
 ### Můstek
 

@@ -69,7 +69,7 @@ Torch and laser help you aim and give you away. Lightning blinds whoever wears n
 
 </div></section>
 
-<div class="go"><a href="/factions"><img src="/img/go_factions.jpg" alt=""><span>Factions</span></a><a href="/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arsenal</span></a><a href="/map"><img src="/img/POST_customs.jpg" alt=""><span>Harbour</span></a><a href="/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Devlog</span></a></div>
+<div class="go"><a href="/factions"><img src="/img/go_factions.jpg" alt=""><span>Factions</span></a><a href="/arsenal"><img src="/img/go_arsenal.jpg" alt=""><span>Arsenal</span></a><a href="/map"><img src="/img/customs.jpg" alt=""><span>Harbour</span></a><a href="/devlog"><img src="/img/go_devlog.jpg" alt=""><span>Devlog</span></a></div>
 
 <section class="band deep"><div class="in">
 

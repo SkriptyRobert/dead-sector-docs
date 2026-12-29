@@ -54,7 +54,7 @@ Piraci napadli na statek jeszcze na morzu i trzymają go, bo nie potrafią odpł
 
 </div></section>
 
-<div class="wide"><img src="/img/wide_story.jpg" alt="Cały port z góry podczas sztormu"></div>
+<div class="wide"><img src="/img/wide_story.jpg" alt="Skarven przy nabrzeżu, widok od strony wody"></div>
 
 <section class="band fog"><div class="in">
 
