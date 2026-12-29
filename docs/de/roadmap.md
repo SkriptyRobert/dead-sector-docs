@@ -28,8 +28,10 @@ description: Keine Termine.
 - Figuren der drei Seiten aus austauschbaren Teilen
 - Vier Modi im Spiel, mit Bots, die Deckung suchen, umgehen und lauschen
 - Beute, Lager, Laden und Teilewechsel mitten im Match
-- 23 Aufträge für jede Seite, Tages- und Wochenaufträge, ein Versteck, das wächst
-- Verschlossene Schränke und Container, für Schlüssel oder Werkzeug
+- 23 Aufträge für jede Seite, Aufträge zu jeder Waffe, Tages- und Wochenaufträge
+- Versteck mit fünf Räumen, die du ausbaust
+- Schlösser, Schlüssel und zwei versteckte Container, die dir keine Karte zeigt
+- Eigener Server mit Konten, im Lasttest bis zu 24 Partien gleichzeitig
 
 </section>
 
@@ -37,10 +39,10 @@ description: Keine Termine.
 
 ## In Arbeit
 
-- Netzwerk und eigener Server: er läuft, jetzt braucht er Matches mit echten Menschen
+- Online-Partien mit echten Menschen, bisher haben nur wir und unsere Testprogramme gespielt
 - Balance von Preisen, Aufträgen und Waffen
 - Leistung auf schwächeren Rechnern
-- Stimmen der Figuren
+- Geräusche und Stimmen der Figuren
 
 </section>
 
@@ -48,10 +50,144 @@ description: Keine Termine.
 
 ## Danach
 
+- Öffentlicher Alphatest und das Formular für Fehler
+- Korrekturen aus den ersten Partien
 - Szenarien der Landungen und Ereignisse des Sturms
-- Uhr, Kompass, Tätowierungen und andere Zeichen der Erfahrung
-- Ebbe: der Hafen nach dem Sturm, dann die Werft Sever-11
+- Uhr, Kompass, Tattoos und andere Zeichen der Erfahrung
+- Zweites Kapitel: Ebbe
 
 </section>
 
 </div>
+
+<section class="band "><div class="in">
+
+## Kapitel und Karten {#chapters}
+
+<p class="lead">Jedes Kapitel verändert zuerst einen Ort, den du kennst, dann kommt ein neuer. Auf jeder Karte ist das Wetter eine Spielregel. Die Reihenfolge steht, Termine und Spielerzahlen versprechen wir nicht.</p>
+
+<div class="cards">
+
+<div>
+
+### 1. Sturm
+
+<p class="key">Jetzt</p>
+
+Sever-17 bei Nacht. Der Blitz zeigt dich, der Donner übertönt deine Schritte.
+
+</div>
+
+<div>
+
+### 2. Ebbe
+
+<p class="key">Als Nächstes</p>
+
+Derselbe Hafen im Morgengrauen. Das Schiff liegt schief, Schlamm bremst und behält Spuren, die tiefe Sonne blendet.
+
+</div>
+
+<div>
+
+### 3. Werft Sever-11
+
+<p class="key">Neue Karte</p>
+
+Nebel: Du siehst 25 Meter weit, hörst aber weiter. Ein Trockendock mit einem halben Schiff und Kampf auf vier Ebenen.
+
+</div>
+
+<div>
+
+### 4. Plattform
+
+<p class="key">Neue Karte</p>
+
+Alle vierzig Sekunden spült eine Welle über das untere Deck, und der Wind trägt Kugeln davon. Ein einziger Ausgang.
+
+</div>
+
+<div>
+
+### 5. Umschlagbahnhof
+
+<p class="key">Neue Karte</p>
+
+Schnee: Deine Spuren führen zu dir. Ein durchfahrender Zug ist Deckung, die sich bewegt.
+
+</div>
+
+<div>
+
+### 6. Solna, Fischerdorf
+
+<p class="key">Neue Karte</p>
+
+Mittagshitze, kein Nachtsichtgerät. Enge Gassen und Dächer in der Heimat der Piraten.
+
+</div>
+
+</div>
+
+</div></section>
+
+<section class="band deep"><div class="in">
+
+## Nicht nur Karten {#beyond}
+
+<p class="lead">Was das Spiel außer neuen Orten können soll.</p>
+
+<div class="cards">
+
+<div>
+
+### Partie mit Freunden
+
+Ein eigener Raum mit eigenen Regeln.
+
+</div>
+
+<div>
+
+### Schießstand
+
+Probier eine Waffe und ihre Teile ohne Partie aus.
+
+</div>
+
+<div>
+
+### Ein Versteck zum Durchgehen
+
+Räume und Trophäen, die du siehst, nicht nur eine Liste.
+
+</div>
+
+<div>
+
+### Verträge für eine ganze Seite
+
+Eine Woche lang arbeiten alle an einem Ziel. Der Sieger hält das Tor auf der nächsten Karte, besser schießt er deshalb nicht.
+
+</div>
+
+<div>
+
+### Aufzeichnung der Partie
+
+Sieh dein Ende mit den Augen des anderen.
+
+</div>
+
+<div>
+
+### Neue Leute
+
+Die Besatzung der Skarven und die Küstenwache. Spielen wirst du weiter für eine von drei Seiten.
+
+</div>
+
+</div>
+
+</div></section>
