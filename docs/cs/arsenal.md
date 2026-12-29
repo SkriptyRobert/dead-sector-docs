@@ -96,6 +96,8 @@ Pět vroubkovaných polí a drážky pro prsty. Víčko na konci se dá odšroub
 
 </div></section>
 
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Ruka v rukavici na boční rukojeti karabiny"></div>
+
 <section class="band fog"><div class="in">
 
 ## Doplňky

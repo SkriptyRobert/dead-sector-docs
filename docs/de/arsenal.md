@@ -96,6 +96,8 @@ Fünf geriffelte Felder mit Fingerrillen. Die Endkappe lässt sich abschrauben.
 
 </div></section>
 
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Hand im Handschuh am Seitengriff des Karabiners"></div>
+
 <section class="band fog"><div class="in">
 
 ## Anbauteile

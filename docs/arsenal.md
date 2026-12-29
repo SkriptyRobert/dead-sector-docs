@@ -96,6 +96,8 @@ Five checkered fields with finger grooves. The end cap screws off.
 
 </div></section>
 
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Gloved hand on the side grip of the carbine"></div>
+
 <section class="band fog"><div class="in">
 
 ## Parts

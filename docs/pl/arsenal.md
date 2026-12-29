@@ -96,6 +96,8 @@ Pięć radełkowanych pól i rowki na palce. Nakrętka na końcu się odkręca.
 
 </div></section>
 
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Dłoń w rękawicy na chwycie bocznym karabinka"></div>
+
 <section class="band fog"><div class="in">
 
 ## Dodatki
