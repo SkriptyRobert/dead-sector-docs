@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Strony
-description: Wszyscy noszą rzeczy z jednej szafy.
+description: Black ops, PMC i piraci.
 ---
 
 <section class="band steel"><div class="in">
 
 # Trzy strony, jeden ładunek
 
-<p class="lead">Wszyscy noszą rzeczy z jednej szafy. Hełm, kamizelkę lub plecak można zdjąć z poległego i założyć, a na tobie wyglądają tak samo jak na nim.</p>
+<p class="lead">Hełm, kamizelkę i plecak poległego możesz zabrać i założyć, niezależnie od strony.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Wszyscy noszą rzeczy z jednej szafy.
 
 Czarny mundur, kominiarka z naszym własnym rysunkiem szczęki, nośnik płyt, noktowizor czterotubusowy, tłumik.
 
-**Pierwsi widzą, pierwsi strzelają.** Mało amunicji i sprzęt, którego strata boli.
+Najlepsze noktowizory i tłumiki. Mało amunicji, drogi sprzęt.
 
 <p class="dim">Grają: gracze</p>
 <div class="nums"><div><b>17,8 kg</b>Sprzęt na sobie</div><div><b>5,52 m/s</b>Sprint</div><div><b>0,94× zwykłej</b>Głośność kroków</div><div><b>3 700 kredytów</b>Cena zestawu</div></div>
@@ -35,7 +35,7 @@ Czarny mundur, kominiarka z naszym własnym rysunkiem szczęki, nośnik płyt, n
 
 Kamuflaż, nośnik płyt z ładownicami, radio, słuchawki, noktowizor dwutubusowy.
 
-**Wytrzymają więcej i mają czym odpowiedzieć.** Najciężsi i najgłośniejsi na mapie.
+Najmocniejsze płyty i najwięcej amunicji. Najciężsi i najgłośniejsi.
 
 <p class="dim">Grają: gracze</p>
 <div class="nums"><div><b>18,9 kg</b>Sprzęt na sobie</div><div><b>5,47 m/s</b>Sprint</div><div><b>0,97× zwykłej</b>Głośność kroków</div><div><b>1 800 kredytów</b>Cena zestawu</div></div>
@@ -50,7 +50,7 @@ Kamuflaż, nośnik płyt z ładownicami, radio, słuchawki, noktowizor dwutubuso
 
 Wyblakła koszula robocza, łatane spodnie, chusta, płócienny chest rig, zużyta broń.
 
-**Cichsi, szybsi i znają skróty.** Bez płyt i bez noktowizora.
+Lekcy, szybcy i cichsi. Bez płyt i bez noktowizora.
 
 <p class="dim">Grają: AI i gracze, którym skończyły się pieniądze</p>
 <div class="nums"><div><b>8,2 kg</b>Sprzęt na sobie</div><div><b>6,06 m/s</b>Sprint</div><div><b>0,66× zwykłej</b>Głośność kroków</div><div><b>za darmo</b>Cena zestawu</div></div>
@@ -61,7 +61,7 @@ Wyblakła koszula robocza, łatane spodnie, chusta, płócienny chest rig, zuży
 
 ## Co daje ci strona
 
-<p class="lead">Strona zmienia to, jak grasz i na czym zarabiasz. Nikt nie ma więcej zdrowia ani silniejszych pocisków.</p>
+<p class="lead">Zdrowie i siła pocisków są takie same dla wszystkich stron.</p>
 
 <div class="cards">
 
@@ -103,7 +103,7 @@ W skrzyniach częściej znajdują rzadkie rzeczy. Sprzęt skradziony na morzu ma
 
 </div><div class="lead">
 
-Każdy kilogram kosztuje szybkość, oddech, zwinność i ciszę. Liczby opierają się na badaniach nad noszeniem obciążenia przez żołnierzy i policjantów. Pirat, który założy zdobyczne płyty, przestaje być cichy.
+Cięższy sprzęt spowalnia, bardziej męczy i robi więcej hałasu. Wartości opierają się na badaniach nad obciążeniem żołnierzy i policjantów.
 
 </div></div>
 

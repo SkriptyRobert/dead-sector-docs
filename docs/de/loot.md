@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Beute
-description: Zu Beginn eines Matches verteilt der Server Wert, keine festen Gegenstände.
+description: Was du im Hafen finden und hinausbringen kannst.
 ---
 
 <section class="band steel"><div class="in">
 
 # Was du hinaustragen kannst
 
-<p class="lead">Zu Beginn eines Matches verteilt der Server Wert, keine festen Gegenstände. Jede Landung ist anders und gleich reich. Einer der fünf Orte bekommt das Doppelte und verrät sich durch Licht oder Geräusch.</p>
+<p class="lead">Die Beute liegt in jedem Match anders. Einer der fünf Orte hat doppelt so viel, erkennbar an Licht oder Geräusch.</p>
 
 </div></section>
 
@@ -22,7 +22,7 @@ description: Zu Beginn eines Matches verteilt der Server Wert, keine festen Gege
 
 ## Hinter Schloss
 
-<p class="lead">Tresore, ein Teil der Schränke und zwei Container im Hafen sind verschlossen, und wo diese beiden stehen, verrät das Spiel nicht. Darin liegt das Bessere: Waffen mit montierten Anbauteilen und gesicherte Dokumente, die es sonst nirgends gibt.</p>
+<p class="lead">Verschlossen sind Tresore, ein Teil der Schränke und zwei im Hafen versteckte Container. Darin liegen Waffen mit Anbauteilen und gesicherte Dokumente.</p>
 
 <div class="cards four">
 
@@ -54,7 +54,7 @@ Es bricht ein gewöhnliches Schloss auf. Das dauert sieben Sekunden, du darfst d
 
 ### Waffenbuch
 
-Jede Waffe hat drei Stufen. Sie zählen von selbst, neben allem anderen.
+Drei Aufträge zu jeder Waffe. Sie laufen neben den anderen.
 
 </div>
 
@@ -66,11 +66,11 @@ Jede Waffe hat drei Stufen. Sie zählen von selbst, neben allem anderen.
 
 <div class="two"><div>
 
-## Ein Versteck, das wächst
+## Versteck
 
 </div><div class="lead">
 
-Schrauben, Kabel, Batterien und Medizin sind nicht nur zum Verkaufen da. Du baust daraus Regale, eine Werkstatt, eine Krankenstation, einen Funkraum und ein Warenlager. Das bringt mehr Platz und bessere Preise, nie ein stärkeres Geschoss.
+Aus Schrauben, Kabeln, Batterien und Medizin baust du Regale, Werkstatt, Krankenstation, Funkraum und Warenlager. Sie bringen Platz und senken Preise.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Schrauben, Kabel, Batterien und Medizin sind nicht nur zum Verkaufen da. Du baus
 
 </div><div class="lead">
 
-Du verlierst alles, was du trägst, auch die montierten Teile. Eine sichere Tasche für zwei Gegenstände bleibt. Das Grundgewehr ist kostenlos, du steckst also nie fest.
+Du verlierst alles, was du trägst, auch montierte Teile. Eine sichere Tasche für zwei Gegenstände bleibt. Das Grundgewehr ist kostenlos.
 
 </div></div>
 
@@ -94,7 +94,7 @@ Du verlierst alles, was du trägst, auch die montierten Teile. Eine sichere Tasc
 
 ## Was dir bleibt
 
-<p class="lead">Erfahrung gibt es aus jedem Match, auch aus einem verlorenen. Sie öffnet, was der Laden verkauft, nie stärkere Geschosse. In den schnellen Modi verlierst du nichts Eigenes, und ein gefundenes Anbauteil darfst du als Trophäe behalten.</p>
+<p class="lead">Jedes Match bringt Erfahrung und schaltet Waren im Laden frei. In den schnellen Modi behältst du deine Ausrüstung und ein gefundenes Teil.</p>
 
 <div class="cards four">
 
@@ -102,7 +102,7 @@ Du verlierst alles, was du trägst, auch die montierten Teile. Eine sichere Tasc
 
 ### Uhr und Kompass
 
-Auf dem Bildschirm gibt es weder Karte noch Countdown. Du schaust auf dein Handgelenk. Die Dienstuhr hat jeder, eine zerkratzte Taucheruhr musst du dir verdienen.
+Die Dienstuhr hat jeder, die Taucheruhr wird freigeschaltet.
 
 </div>
 
@@ -126,7 +126,7 @@ Eine Küstenlinie für alle, die jeden Winkel des Hafens kennen. Die Nummer 17 f
 
 ### Abgenutzte Waffe
 
-Der Lack geht dort ab, wo die Hand sie hält. Daran erkennst du einen Veteranen, nicht an einem leuchtenden Gewehr.
+Der Lack nutzt sich mit der Zeit dort ab, wo du die Waffe hältst.
 
 </div>
 
@@ -144,7 +144,7 @@ Der Lack geht dort ab, wo die Hand sie hält. Daran erkennst du einen Veteranen,
 
 </div><div class="lead">
 
-Eine Zufallsbelohnung wird nie für echtes Geld verkauft. Die Chancen stehen im Spiel, Aufträge haben keine Tagesfrist, und etwa die Hälfte des Fortschritts ist sicher.
+Zufallsbelohnungen werden nicht für echtes Geld verkauft. Die Chancen stehen im Spiel.
 
 </div></div>
 

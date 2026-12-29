@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Přístav Sever-17
-description: Tři souběžné cesty, tři patra lodi a střecha s dírou.
+description: Kontejnerový terminál s lodí a celnicí.
 ---
 
 <section class="band steel"><div class="in">
 
 # Přístav Sever-17
 
-<p class="lead">Tři souběžné cesty, tři patra lodi a střecha s dírou. Přejít mapu trvá 75 vteřin a na každé místo vedou aspoň dvě cesty.</p>
+<p class="lead">Kontejnerový terminál s lodí a celnicí. Přejít ho trvá 75 vteřin.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Tři souběžné cesty, tři patra lodi a střecha s dírou.
 
 </div><div>
 
-Žádný radar ani šipka nad spoluhráčem. Vojáci si tuhle mapu nesou s sebou, pirát si ji vezme z nástěnky nebo ze stolu. Na rozložení jsou potřeba obě ruce, zbraň jde mezitím stranou, a ve tmě se neobejde bez světla. Je jen orientační: nemá měřítko, neukazuje, kde stojíš, a co se od té doby posunulo, do ní nikdo nedokreslil. Nejlepší mapa bude ta, kterou si uděláš.
+Ve hře není radar ani značky nad spoluhráči. Papírovou mapu nosí vojáci u sebe, pirát ji najde na nástěnce nebo na stole. Rozkládá se oběma rukama, ve tmě si na ni musíš posvítit. Tvoji polohu neukazuje.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Odsud vycházejí piráti. Nouzové světlo, zábradlí kolem motoru a dvě scho
 
 ### Můstek
 
-Nejlepší výhled na molo. Kdo na něm rozsvítí, toho vidí celé molo taky.
+Výhled na celé molo.
 
 </div>
 

@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Wunden
-description: "Jeder Treffer kostet etwas: im Kampf Zeit, danach Geld."
+description: Arten von Verletzungen, Behandlung und Wirkung der Granate.
 ---
 
 <section class="band steel"><div class="in">
 
-# Jeder Treffer kostet etwas
+# Verletzungen und Heilung
 
-<p class="lead">Im Kampf Zeit und freie Hände, nach einer Landung Geld. Das Spiel sagt dir immer, was dir fehlt und was hilft.</p>
+<p class="lead">Sechs Arten von Verletzungen, jede braucht eine andere Behandlung. Das Spiel zeigt, was dir fehlt und was du brauchst.</p>
 
 </div></section>
 

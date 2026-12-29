@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Loot
-description: At the start of a match the server deals out value, not fixed objects.
+description: What you can find in the harbour and carry out.
 ---
 
 <section class="band steel"><div class="in">
 
 # What you can carry out
 
-<p class="lead">At the start of a match the server deals out value, not fixed objects. Every landing is different and equally rich. One of the five places gets double and gives itself away by light or sound.</p>
+<p class="lead">Loot is placed differently in every match. One of the five places holds double, marked by light or sound.</p>
 
 </div></section>
 
@@ -22,7 +22,7 @@ description: At the start of a match the server deals out value, not fixed objec
 
 ## Behind a lock
 
-<p class="lead">Safes, some of the cabinets and two containers in the harbour are locked, and the game does not tell you where those two stand. They hold the better things: weapons with parts already fitted and secured documents, which lie nowhere else.</p>
+<p class="lead">Safes, some cabinets and two containers hidden in the harbour are locked. Inside are weapons with parts and secured documents.</p>
 
 <div class="cards four">
 
@@ -54,7 +54,7 @@ They force an ordinary lock. It takes seven seconds, you must not move, and ever
 
 ### Weapon book
 
-Every weapon has three steps. They count by themselves, next to everything else.
+Three tasks for every weapon. They run alongside the others.
 
 </div>
 
@@ -66,11 +66,11 @@ Every weapon has three steps. They count by themselves, next to everything else.
 
 <div class="two"><div>
 
-## A hideout that grows
+## Hideout
 
 </div><div class="lead">
 
-Bolts, cables, batteries and medicine are not only for sale. They pay for shelves, a workshop, an infirmary, a radio room and a goods store. You get more room and better prices, never a stronger bullet.
+Bolts, cables, batteries and medicine build shelves, a workshop, an infirmary, a radio room and a goods store. They add space and lower prices.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Bolts, cables, batteries and medicine are not only for sale. They pay for shelve
 
 </div><div class="lead">
 
-You lose everything you carry, fitted parts included. A safe pocket for two items stays. The basic rifle is free, so you never get stuck.
+You lose everything you carry, fitted parts included. A safe pocket for two items stays. The basic rifle is free.
 
 </div></div>
 
@@ -94,7 +94,7 @@ You lose everything you carry, fitted parts included. A safe pocket for two item
 
 ## What stays with you
 
-<p class="lead">Experience comes from every match, also a lost one. It opens what the shop sells, never stronger bullets. In the quick modes nothing of yours is lost, and you may keep one found part as a trophy.</p>
+<p class="lead">Every match gives experience, which unlocks goods in the shop. In the quick modes you keep your gear and one part you found.</p>
 
 <div class="cards four">
 
@@ -102,7 +102,7 @@ You lose everything you carry, fitted parts included. A safe pocket for two item
 
 ### Watch and compass
 
-The screen has no map and no countdown. You look at your wrist. Everyone has the service ones, a scratched diver's watch has to be earned.
+Everyone has the service watch, the diver's watch is unlocked.
 
 </div>
 
@@ -126,7 +126,7 @@ A coastline for those who know every corner of the harbour. Number 17 for those 
 
 ### Worn weapon
 
-The paint wears off where the hand holds it. You recognise a veteran by that, not by a glowing gun.
+The paint wears off over time where you hold the weapon.
 
 </div>
 
@@ -144,7 +144,7 @@ The paint wears off where the hand holds it. You recognise a veteran by that, no
 
 </div><div class="lead">
 
-A random reward is never sold for real money. The odds are written in the game, tasks have no daily deadline and about half of the progress is certain.
+Random rewards are not sold for real money. The odds are shown in the game.
 
 </div></div>
 

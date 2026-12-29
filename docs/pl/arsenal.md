@@ -26,7 +26,7 @@ Karabinek z szynami z czterech stron. Każdy od niego zaczyna i mieści najwięc
 
 ## Pistolet maszynowy Skarv V9
 
-Krótki pistolet maszynowy o najszybszym ogniu. W przejściach między kontenerami nie ma sobie równych, wobec płyty jest bezradny.
+Krótki pistolet maszynowy o najwyższej szybkostrzelności. Słaby na płyty.
 
 </Gun>
 
@@ -34,7 +34,7 @@ Krótki pistolet maszynowy o najszybszym ogniu. W przejściach między kontenera
 
 ## Zużyty karabin 7,62
 
-Karabin piratów. Zniszczone drewno, sznurek na kolbie, mocny odrzut i nabój, który boli.
+Karabin piratów z drewnianą kolbą i silnym odrzutem.
 
 </Gun>
 
@@ -42,7 +42,7 @@ Karabin piratów. Zniszczone drewno, sznurek na kolbie, mocny odrzut i nabój, k
 
 ## Strzelba Skarv 12
 
-Strzelba typu pump-action z nabojami na boku. Z bliska rozstrzyga jeden strzał, na dystans pomaga breneka.
+Strzelba pump-action z nabojami na boku. Strzela śrutem i breneką.
 
 </Gun>
 
@@ -58,7 +58,7 @@ Karabin powtarzalny ze składaną kolbą. Jedyny, który pewnie przebija ciężk
 
 ## Pistolet Skarv P9
 
-Ostatnia rzecz, jaka zostaje, gdy w karabinie zabraknie nabojów. Lekki, szybko w dłoni, przyjmie tłumik. Płyty nie przebije.
+Broń boczna, przyjmie tłumik. Nie przebija płyty.
 
 </Gun>
 
@@ -66,13 +66,11 @@ Ostatnia rzecz, jaka zostaje, gdy w karabinie zabraknie nabojów. Lekki, szybko 
 
 ## Granatnik rakietowy RT-40
 
-Granatnik rakietowy. Rzadki, głośny i jedyny, który otwiera ścianę. Nowe wejście słyszy cała mapa.
+Rzadki. Jako jedyny przebija ścianę.
 
 </Gun>
 
 </div></section>
-
-<div class="shot"><img src="/img/grip_hold.jpg" alt="Dłoń w rękawicy na chwycie bocznym karabinka"></div>
 
 <section class="band deep"><div class="in">
 
@@ -84,27 +82,25 @@ Granatnik rakietowy. Rzadki, głośny i jedyny, który otwiera ścianę. Nowe we
 
 Siedzi na dolnej szynie i jest pochylony o 45 stopni w lewo. Nadgarstek pozostaje prosty, a dłoń nie zawadza o magazynek.
 
-W grze zmniejsza boczny odrzut o jedną szóstą i trochę ułatwia prowadzenie broni. Pasuje do karabinka, pistoletu maszynowego i karabinu wyborowego.
+Rzadkie znalezisko, sklep go nie sprzedaje. Zmniejsza boczny odrzut o jedną szóstą i pasuje do karabinka, pistoletu maszynowego i karabinu wyborowego.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Chwyt boczny pod łożem"></div><div>
 
-### Radełkowany, żeby mokra rękawica się nie ślizgała
+### Radełkowanie
 
-Wokół całego chwytu biegnie pięć pól drobnych piramidek, a między nimi są rowki na palce. Radełkowaną nakrętkę na końcu otwiera się monetą.
+Pięć radełkowanych pól i rowki na palce. Nakrętka na końcu się odkręca.
 
 </div></div>
 
 </div></section>
 
-<div class="shot"><img src="/img/grip_eye.jpg" alt="Ten sam chwyt oczami strzelca"></div>
-
 <section class="band fog"><div class="in">
 
 ## Dodatki
 
-<p class="lead">Zmienia się je przed desantem albo w środku walki. Trwa to tyle, ile potrzebują dłonie, i obie są wtedy zajęte. Co przeciwnik ma na broni, to przy nim znajdziesz.</p>
+<p class="lead">Zakładasz je przed meczem albo w jego trakcie. Dodatki ze zdobytej broni możesz zabrać.</p>
 
 <Parts />
 

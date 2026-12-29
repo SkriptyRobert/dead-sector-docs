@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Deník vývoje
-description: Jeden vývojář, umělá inteligence jako spolupracovník a skripty místo ruční práce.
+description: Postupy a nástroje, kterými hra vzniká.
 ---
 
 <section class="band steel"><div class="in">
 
 # Jak hra vzniká
 
-<p class="lead">Jeden vývojář, umělá inteligence jako spolupracovník a skripty místo ruční práce. Tady je vidět, co čím vzniklo.</p>
+<p class="lead">Hru dělá jeden vývojář s pomocí AI. Tady jsou postupy a nástroje.</p>
 
 </div></section>
 
@@ -82,7 +82,7 @@ Náš doplněk na postavy: kostra, váhy, výstroj ve slotech a úrovně detailu
 
 ### [Claude Code](https://claude.com/claude-code)
 
-Umělá inteligence od Anthropic. Píše skripty, modeluje jimi, kontroluje výsledky a dělá chyby, které pak spolu opravujeme.
+Umělá inteligence od Anthropic. Píše skripty pro hru, modely i kontroly.
 
 </div>
 

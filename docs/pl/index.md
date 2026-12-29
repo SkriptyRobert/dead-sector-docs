@@ -21,7 +21,7 @@ description: Lądujesz w opuszczonym porcie podczas sztormu. Wyniesiesz tyle, il
 
 <div class="two"><div>
 
-## Sztorm to nie dekoracja
+## Pogoda i światło
 
 </div><div class="list">
 
@@ -29,7 +29,7 @@ description: Lądujesz w opuszczonym porcie podczas sztormu. Wyniesiesz tyle, il
 
 ### Błyskawica
 
-Na chwilę pokazuje wszystkich. Kto czeka w cieniu, widzi pierwszy.
+Oświetla całe nabrzeże. Noktowizor na chwilę traci obraz.
 
 </div>
 
@@ -37,7 +37,7 @@ Na chwilę pokazuje wszystkich. Kto czeka w cieniu, widzi pierwszy.
 
 ### Grzmot
 
-Przychodzi z opóźnieniem zależnym od odległości i zagłusza strzał. Doświadczony gracz strzela w grzmot.
+Opóźnienie zależy od odległości błyskawicy. Strzał podczas grzmotu słyszy mniej osób.
 
 </div>
 
@@ -45,7 +45,7 @@ Przychodzi z opóźnieniem zależnym od odległości i zagłusza strzał. Doświ
 
 ### Deszcz
 
-Ukrywa kroki na betonie. Na blasze i w kałuży nadal je słychać.
+Tłumi kroki na betonie. Blacha i kałuże pozostają głośne.
 
 </div>
 
@@ -53,7 +53,7 @@ Ukrywa kroki na betonie. Na blasze i w kałuży nadal je słychać.
 
 ### Śmigłowiec
 
-Patroluje nabrzeże. Kto stoi w snopie światła, tego zdradza światło, a nie ikona.
+Krąży nad nabrzeżem z reflektorem.
 
 </div>
 
@@ -61,7 +61,7 @@ Patroluje nabrzeże. Kto stoi w snopie światła, tego zdradza światło, a nie 
 
 ### Twoje własne światło
 
-Latarka i laser pomagają celować i zarazem cię zdradzają. Błyskawica oślepia każdego, kto nosi noktowizor.
+Latarka i laser na broni, widzialne i podczerwone. Promień widzą też inni.
 
 </div>
 
@@ -79,7 +79,7 @@ Latarka i laser pomagają celować i zarazem cię zdradzają. Błyskawica oślep
 
 </div><div class="lead">
 
-Kolegę z drużyny poznasz po sylwetce, głosie i podczerwonym stroboskopie na hełmie. Widzi go tylko jego własna strona i tylko przez noktowizor. Hełm zdjęty z poległego miga dalej starym kodem, więc musisz sprawdzić, kto go nosi.
+Kolegów poznasz po sylwetce, głosie i podczerwonym stroboskopie na hełmie. Widać go tylko w noktowizorze i tylko po własnej stronie. Zdobyty hełm miga dalej kodem poprzedniej strony.
 
 </div></div>
 
@@ -93,7 +93,7 @@ Kolegę z drużyny poznasz po sylwetce, głosie i podczerwonym stroboskopie na h
 
 </div><div class="lead">
 
-Trafienia z karabinu nikt po prostu nie otrząśnie. Bez płyty zwykle wystarczą dwa celne strzały. Płyta kupuje ci jedno starcie, nie cały mecz. A czasem pocisk ześlizgnie się po hełmie i dostajesz sekundę, na którą nie zasłużyłeś.
+Bez płyty zwykle wystarczą dwa trafienia z karabinu w pierś. Płyta wytrzyma kilka strzałów, potem pęka. Hełm może odbić pocisk lecący pod kątem.
 
 </div></div>
 
@@ -103,7 +103,7 @@ Trafienia z karabinu nikt po prostu nie otrząśnie. Bez płyty zwykle wystarcz�
 
 ## Jedna wojna, cztery sposoby walki
 
-<p class="lead">Każdy mecz toczy się o ten sam sektor. Różni je to, na co akurat jest czas. W każdym znajdziesz sprzęt i zabierzesz go poległym: celownik, tłumik, hełm i płyty, w których są już dziury.</p>
+<p class="lead">Wszystkie tryby rozgrywają się w porcie Sever-17. W każdym możesz zabrać poległym celownik, tłumik, hełm i płyty.</p>
 
 <div class="cards four">
 
@@ -135,12 +135,12 @@ Klient chce czystego nabrzeża, zanim przyjedzie. Czteroosobowa drużyna przeciw
 
 ### Bez kontraktu
 
-Kontrakty wygasły, a w łodzi jest jedno miejsce. Każdy sam za siebie, 8 minut.
+Każdy sam za siebie, 8 graczy, 8 minut.
 
 </div>
 
 </div>
 
-<p class="key dim">Zasady są napisane i przetestowane, w grze jeszcze nie działają.</p>
+<p class="key dim">We wszystkie cztery tryby można grać z botami. Gra sieciowa jest testowana.</p>
 
 </div></section>

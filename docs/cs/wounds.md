@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Zranění
-description: "Každý zásah něco stojí: v boji čas, po něm peníze."
+description: Druhy zranění, léčení a účinek granátu.
 ---
 
 <section class="band steel"><div class="in">
 
-# Každý zásah něco stojí
+# Zranění a léčení
 
-<p class="lead">V boji čas a volné ruce, po Výsadku peníze. Hra ti vždycky řekne, co ti je a co pomůže.</p>
+<p class="lead">Šest druhů zranění, každé se léčí něčím jiným. Hra ukáže, co ti je a čím se ošetřit.</p>
 
 </div></section>
 

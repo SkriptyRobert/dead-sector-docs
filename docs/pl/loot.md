@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Łupy
-description: Na początku meczu serwer rozdziela wartość, a nie stałe przedmioty.
+description: Co można znaleźć w porcie i wynieść.
 ---
 
 <section class="band steel"><div class="in">
 
 # Co można wynieść
 
-<p class="lead">Na początku meczu serwer rozdziela wartość, a nie stałe przedmioty. Każdy desant jest inny i równie bogaty. Jedno z pięciu miejsc dostaje podwójną wartość i zdradza je światło lub dźwięk.</p>
+<p class="lead">Rozmieszczenie łupów zmienia się w każdym meczu. Jedno z pięciu miejsc ma ich dwa razy więcej, poznasz je po świetle lub dźwięku.</p>
 
 </div></section>
 
@@ -22,7 +22,7 @@ description: Na początku meczu serwer rozdziela wartość, a nie stałe przedmi
 
 ## Za zamkiem
 
-<p class="lead">Sejfy, część szaf i dwa kontenery w porcie są zamknięte, a gra nie zdradza, gdzie stoją. Leżą w nich lepsze rzeczy: broń z założonymi dodatkami i zabezpieczone dokumenty, których nie ma nigdzie indziej.</p>
+<p class="lead">Zamknięte są sejfy, część szaf i dwa kontenery ukryte w porcie. W środku jest broń z dodatkami i zabezpieczone dokumenty.</p>
 
 <div class="cards four">
 
@@ -54,7 +54,7 @@ Wyłamią zwykły zamek. Trwa to siedem sekund, nie wolno się ruszyć i słyszy
 
 ### Książka broni
 
-Każda broń ma trzy stopnie. Liczą się same, obok wszystkiego innego.
+Trzy zadania do każdej broni. Biegną równolegle z pozostałymi.
 
 </div>
 
@@ -66,11 +66,11 @@ Każda broń ma trzy stopnie. Liczą się same, obok wszystkiego innego.
 
 <div class="two"><div>
 
-## Kryjówka, która rośnie
+## Kryjówka
 
 </div><div class="lead">
 
-Śruby, kable, baterie i leki są nie tylko na sprzedaż. Zbudujesz z nich regały, warsztat, punkt medyczny, radiostację i magazyn towaru. Masz więcej miejsca i lepsze ceny, nigdy mocniejszy pocisk.
+Ze śrub, kabli, baterii i leków zbudujesz regały, warsztat, punkt medyczny, radiostację i magazyn towaru. Dają miejsce i niższe ceny.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Każda broń ma trzy stopnie. Liczą się same, obok wszystkiego innego.
 
 </div><div class="lead">
 
-Tracisz wszystko, co niesiesz, razem z założonymi dodatkami. Zostaje bezpieczna kieszeń na dwa przedmioty. Podstawowy karabin jest darmowy, więc nigdy nie utkniesz.
+Tracisz wszystko, co niesiesz, razem z dodatkami. Zostaje bezpieczna kieszeń na dwa przedmioty. Podstawowy karabin jest darmowy.
 
 </div></div>
 
@@ -94,7 +94,7 @@ Tracisz wszystko, co niesiesz, razem z założonymi dodatkami. Zostaje bezpieczn
 
 ## Co ci zostaje
 
-<p class="lead">Doświadczenie masz z każdego meczu, także przegranego. Otwiera to, co sprzedaje sklep, nigdy mocniejszych pocisków. W szybkich trybach nie tracisz swoich rzeczy, a jeden znaleziony dodatek możesz zatrzymać jako trofeum.</p>
+<p class="lead">Każdy mecz daje doświadczenie, które odblokowuje towar w sklepie. W szybkich trybach zachowujesz sprzęt i jeden znaleziony dodatek.</p>
 
 <div class="cards four">
 
@@ -102,7 +102,7 @@ Tracisz wszystko, co niesiesz, razem z założonymi dodatkami. Zostaje bezpieczn
 
 ### Zegarek i kompas
 
-Na ekranie nie ma mapy ani odliczania. Patrzysz na nadgarstek. Służbowe ma każdy, na porysowany zegarek nurka trzeba zasłużyć.
+Zegarek służbowy ma każdy, zegarek nurka się odblokowuje.
 
 </div>
 
@@ -126,7 +126,7 @@ Linia wybrzeża dla tych, którzy znają każdy kąt portu. Numer 17 dla tych, k
 
 ### Zużyta broń
 
-Lakier ściera się tam, gdzie trzyma ją dłoń. Po tym poznasz weterana, nie po świecącym karabinie.
+Lakier z czasem ściera się tam, gdzie trzymasz broń.
 
 </div>
 
@@ -144,7 +144,7 @@ Lakier ściera się tam, gdzie trzyma ją dłoń. Po tym poznasz weterana, nie p
 
 </div><div class="lead">
 
-Losowej nagrody nigdy nie sprzedajemy za prawdziwe pieniądze. Szanse są podane w grze, zadania nie mają dziennego terminu, a mniej więcej połowa postępu jest pewna.
+Losowych nagród nie sprzedajemy za prawdziwe pieniądze. Szanse są podane w grze.
 
 </div></div>
 

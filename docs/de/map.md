@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Hafen Sever-17
-description: Drei parallele Wege, drei Decks eines Schiffs und ein Dach mit einem Loch.
+description: Ein Containerterminal mit Schiff und Zollhaus.
 ---
 
 <section class="band steel"><div class="in">
 
 # Hafen Sever-17
 
-<p class="lead">Drei parallele Wege, drei Decks eines Schiffs und ein Dach mit einem Loch. Die Karte zu durchqueren dauert 75 Sekunden, und zu jedem Ort führen mindestens zwei Wege.</p>
+<p class="lead">Ein Containerterminal mit Schiff und Zollhaus. Ihn zu durchqueren dauert 75 Sekunden.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Drei parallele Wege, drei Decks eines Schiffs und ein Dach mit eine
 
 </div><div>
 
-Kein Radar und kein Pfeil über den Mitspielern. Soldaten bringen diese Karte mit, ein Pirat nimmt sie von einer Pinnwand oder vom Tisch. Zum Auffalten braucht man beide Hände, die Waffe ist so lange weg, und im Dunkeln liest man sie nur mit Licht. Sie dient nur der Orientierung: kein Maßstab, kein Standort, und was sich seitdem verschoben hat, hat niemand eingezeichnet. Die beste Karte ist die, die du selbst machst.
+Im Spiel gibt es kein Radar und keine Markierungen über Mitspielern. Soldaten tragen eine Papierkarte, ein Pirat findet sie an einer Pinnwand oder auf einem Tisch. Man braucht beide Hände und im Dunkeln Licht. Deinen Standort zeigt sie nicht.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Von hier kommen die Piraten. Notlicht, Geländer um den Motor und zwei Treppen.
 
 ### Brücke
 
-Der beste Blick auf den Kai. Mach Licht an, und der ganze Kai sieht auch dich.
+Blick über den ganzen Kai.
 
 </div>
 

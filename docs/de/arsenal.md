@@ -26,7 +26,7 @@ Ein Karabiner mit Schienen auf vier Seiten. Jeder beginnt mit ihm, und er trägt
 
 ## Maschinenpistole Skarv V9
 
-Eine kurze Maschinenpistole mit der höchsten Feuerrate. In den Gassen zwischen den Containern unerreicht, gegen eine Platte machtlos.
+Kurze Maschinenpistole mit der höchsten Feuerrate. Schwach gegen Platten.
 
 </Gun>
 
@@ -34,7 +34,7 @@ Eine kurze Maschinenpistole mit der höchsten Feuerrate. In den Gassen zwischen 
 
 ## Abgenutztes Gewehr 7,62
 
-Das Gewehr der Piraten. Abgegriffenes Holz, Schnur am Schaft, harter Rückstoß und eine Patrone, die wehtut.
+Das Gewehr der Piraten mit Holzschaft und starkem Rückstoß.
 
 </Gun>
 
@@ -42,7 +42,7 @@ Das Gewehr der Piraten. Abgegriffenes Holz, Schnur am Schaft, harter Rückstoß 
 
 ## Vorderschaftflinte Skarv 12
 
-Eine Repetierflinte mit Patronen an der Seite. Aus der Nähe entscheidet ein Schuss, auf Distanz hilft ein Flintenlaufgeschoss.
+Repetierflinte mit Patronen an der Seite. Für Schrot und Flintenlaufgeschosse.
 
 </Gun>
 
@@ -58,7 +58,7 @@ Ein Repetiergewehr mit Klappschaft. Das einzige, das zuverlässig durch eine sch
 
 ## Pistole Skarv P9
 
-Das Letzte, was bleibt, wenn das Gewehr leer ist. Leicht, schnell in der Hand, nimmt einen Schalldämpfer. Eine Platte durchschlägt sie nicht.
+Zweitwaffe, nimmt einen Schalldämpfer. Durchschlägt keine Platte.
 
 </Gun>
 
@@ -66,13 +66,11 @@ Das Letzte, was bleibt, wenn das Gewehr leer ist. Leicht, schnell in der Hand, n
 
 ## Raketenwerfer RT-40
 
-Ein Raketenwerfer. Selten, laut und das Einzige, was eine Wand öffnet. Den neuen Zugang hört die ganze Karte.
+Selten. Die einzige Waffe, die eine Wand durchbricht.
 
 </Gun>
 
 </div></section>
-
-<div class="shot"><img src="/img/grip_hold.jpg" alt="Hand im Handschuh am Seitengriff des Karabiners"></div>
 
 <section class="band deep"><div class="in">
 
@@ -84,27 +82,25 @@ Ein Raketenwerfer. Selten, laut und das Einzige, was eine Wand öffnet. Den neue
 
 Er sitzt an der unteren Schiene und ist 45 Grad nach links geneigt. Das Handgelenk bleibt gerade, und die Hand kommt dem Magazin nicht in die Quere.
 
-Im Spiel nimmt er dem seitlichen Rückstoß ein Sechstel, und die Waffe lässt sich etwas leichter führen. Er passt an Karabiner, Maschinenpistole und Scharfschützengewehr.
+Ein seltener Fund, im Laden gibt es ihn nicht. Er nimmt ein Sechstel des seitlichen Rückstoßes und passt an Karabiner, Maschinenpistole und Scharfschützengewehr.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Seitengriff unter dem Vorderschaft"></div><div>
 
-### Geriffelt, damit ein nasser Handschuh nicht rutscht
+### Riffelung
 
-Fünf Felder kleiner Pyramiden laufen um den ganzen Griff, dazwischen liegen Rillen für die Finger. Die gerändelte Kappe am Ende öffnet man mit einer Münze.
+Fünf geriffelte Felder mit Fingerrillen. Die Endkappe lässt sich abschrauben.
 
 </div></div>
 
 </div></section>
 
-<div class="shot"><img src="/img/grip_eye.jpg" alt="Derselbe Griff aus Sicht des Schützen"></div>
-
 <section class="band fog"><div class="in">
 
 ## Anbauteile
 
-<p class="lead">Gewechselt wird vor der Landung oder mitten im Gefecht. Es dauert so lange, wie die Hände brauchen, und beide sind beschäftigt. Was der Gegner an der Waffe trägt, findest du bei ihm.</p>
+<p class="lead">Du montierst sie vor dem Match oder währenddessen. Teile von erbeuteten Waffen kannst du nehmen.</p>
 
 <Parts />
 

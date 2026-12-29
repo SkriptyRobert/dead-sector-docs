@@ -10,7 +10,7 @@ description: "Obrázky ze spuštěné hry: noční vidění, optika, světlo a k
 
 # Gameplay
 
-<p class="lead">Všechny obrázky na téhle stránce jsou ze spuštěné hry.</p>
+<p class="lead">Snímky a video ze hry.</p>
 
 </div></section>
 
@@ -18,7 +18,7 @@ description: "Obrázky ze spuštěné hry: noční vidění, optika, světlo a k
 
 ## V ruce
 
-<p class="lead">Šest zbraní a nůž, natočeno ve spuštěné hře a zrychleno.</p>
+<p class="lead">Šest zbraní a nůž, zrychleno 1,5×.</p>
 
 <video class="loop" src="/video/weapons_loop.mp4" poster="/img/weapons_loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="V ruce"></video>
 
@@ -28,25 +28,25 @@ description: "Obrázky ze spuštěné hry: noční vidění, optika, světlo a k
 
 ## V zápase
 
-<p class="lead">Osm míst. Volná obsadí boti: poslouchají, hledají krytí, ošetřují se a prohledávají padlé.</p>
+<p class="lead">Až 8 hráčů. Volná místa doplní boti.</p>
 
 <div class="cards">
 
 <div><img src="/img/match_stairs.jpg" alt="Čtyři z PMC u brány">
 
-### Čtyři z PMC u brány
+### Severní brána
 
 </div>
 
 <div><img src="/img/match_team.jpg" alt="Dva míří dopředu, dva hlídají záda">
 
-### Dva míří dopředu, dva hlídají záda
+### Pod jeřábem
 
 </div>
 
 <div><img src="/img/match_sniper.jpg" alt="Odstřelovač u jeřábu">
 
-### Odstřelovač u jeřábu
+### Odstřelovačka Ulv 308
 
 </div>
 
@@ -62,7 +62,7 @@ description: "Obrázky ze spuštěné hry: noční vidění, optika, světlo a k
 
 </div><div class="lead">
 
-Brýle se dvěma tubusy ukážou úzký zelený obraz, který v hluboké tmě zrní. Čtyři tubusy pokryjí skoro celý výhled a obraz zůstane čistý. Potáhni čárou a porovnej je.
+Dva tubusy: užší obraz a víc šumu. Čtyři tubusy: široký a čistý obraz. Potáhni čárou.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Brýle se dvěma tubusy ukážou úzký zelený obraz, který v hluboké tmě zr
 
 ## Infračervené světlo
 
-Bez brýlí tu neuvidíš nic. S nimi ti infračervená svítilna a laser osvětlí cestu a spoluhráče poznáš podle blikačky na helmě. Nepřítel s nočním viděním ale vidí totéž.
+Infračervená svítilna, laser a blikačky na helmách. Bez nočního vidění je nevidíš.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Bez brýlí tu neuvidíš nic. S nimi ti infračervená svítilna a laser osvět
 
 ## Svítilna a laser
 
-Obojí je připevněné ke zbrani a míří tam, kam hlaveň. Když běžíš se skloněnou zbraní, svítíš si pod nohy. Podle paprsku každý pozná, kde stojíš.
+Vycházejí přímo ze svítilny a laseru na zbrani a hýbou se s ní.
 
 </div></div>
 
@@ -100,7 +100,7 @@ Obojí je připevněné ke zbrani a míří tam, kam hlaveň. Když běžíš se
 
 ### Kolimátor
 
-Na krátkou vzdálenost. Míříš s oběma očima otevřenýma a neztratíš přehled o okolí.
+Bez zvětšení, na krátkou vzdálenost.
 
 </div>
 
@@ -108,7 +108,7 @@ Na krátkou vzdálenost. Míříš s oběma očima otevřenýma a neztratíš p�
 
 ### Puškohled
 
-Přibližuje 3× až 10×. Zvětší se jen obraz v dalekohledu, takže pořád vidíš, co se hýbe vedle něj.
+Zvětšení 3× až 10×. Okolí tubusu zůstává v původní velikosti.
 
 </div>
 
@@ -126,17 +126,17 @@ Přibližuje 3× až 10×. Zvětší se jen obraz v dalekohledu, takže pořád 
 
 </div><div class="lead">
 
-Vytáhneš ho klávesou 3. Je tichý, lehký a nikdy mu nedojdou náboje. Ve chvíli klidu si s ním můžeš zatočit nebo si ho prohlédnout.
+Klávesa 3 vytáhne nůž, T spustí trik.
 
-Levým tlačítkem sekneš, pravým bodneš.
+Levé tlačítko sekne, pravé bodne.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/glove_knife.jpg" alt="Rukavice a nůž"></div><div>
 
-### Každý prst leží na rukojeti
+### Rukavice zblízka
 
-Ruce jsme skládali podle skutečného tvaru rukojeti, kloub po kloubu. Chrániče kloubů, švy i síťovina na hřbetu rukavice jsou vymodelované, ne namalované.
+Chrániče kloubů, švy i síťovina na hřbetu jsou vymodelované.
 
 </div></div>
 
@@ -150,7 +150,7 @@ Ruce jsme skládali podle skutečného tvaru rukojeti, kloub po kloubu. Chráni�
 
 ## Střelba skrz stěny
 
-Puškový náboj projde prkny, plechem i sádrokartonem a vyletí slabší. Od oceli se může odrazit. Kolik síly kde ztratí, ukazuje tabulka.
+Puškový náboj projde prkny, plechem i sádrokartonem a ztratí část síly. Od oceli se může odrazit.
 
 </div><div>
 
@@ -170,7 +170,7 @@ Puškový náboj projde prkny, plechem i sádrokartonem a vyletí slabší. Od o
 
 </div><div class="lead">
 
-Výbuch utrhne lampy ze stropu. Houpou se na kabelu, stíny se houpou s nimi a některé lampy zhasnou nadobro.
+Výbuch lampy rozhoupe a některé rozbije.
 
 </div></div>
 

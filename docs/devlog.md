@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Devlog
-description: One developer, an AI as a colleague and scripts instead of manual work.
+description: The methods and tools behind the game.
 ---
 
 <section class="band steel"><div class="in">
 
 # How the game is made
 
-<p class="lead">One developer, an AI as a colleague and scripts instead of manual work. Here you can see what was made with what.</p>
+<p class="lead">One developer makes the game with the help of AI. These are the methods and tools.</p>
 
 </div></section>
 
@@ -82,7 +82,7 @@ Our add-on for characters: skeleton, weights, gear in slots and levels of detail
 
 ### [Claude Code](https://claude.com/claude-code)
 
-The AI by Anthropic. It writes the scripts, models with them, checks the results and makes mistakes that we then fix together.
+The AI by Anthropic. It writes the scripts for the game, the models and the checks.
 
 </div>
 

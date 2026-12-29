@@ -88,7 +88,7 @@ Generator działa. Kto zgasi lampę przy rozdzielni, ten rano ją zapali. Jeśli
 
 </div>
 
-<p class="lead key">Nikt nie zna całej prawdy. Każda strona ma w zadaniach tylko swoją część i składa ją z tego, co znajdzie. Kto gra tylko jedną, pozna jedną trzecią.</p>
+<p class="lead key">Zadania każdej strony odkrywają inną część historii.</p>
 
 </div></section>
 
@@ -96,7 +96,7 @@ Generator działa. Kto zgasi lampę przy rozdzielni, ten rano ją zapali. Jeśli
 
 ## Sever-17 to początek
 
-<p class="lead">Numer w nazwie to obietnica. W sektorze stoją kolejne porty, a to, co w nich zginęło, przeszło w końcu tędy. Historia idzie rozdziałami: każdy najpierw zmienia miejsce, które znasz, a potem otwiera nowe.</p>
+<p class="lead">W sektorze są kolejne porty. Historia toczy się dalej w rozdziałach i na nowych mapach.</p>
 
 <div class="cards four">
 

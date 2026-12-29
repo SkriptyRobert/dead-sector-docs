@@ -21,7 +21,7 @@ description: Du landest im Sturm in einem verlassenen Hafen. Du trägst hinaus, 
 
 <div class="two"><div>
 
-## Der Sturm ist keine Kulisse
+## Wetter und Licht
 
 </div><div class="list">
 
@@ -29,7 +29,7 @@ description: Du landest im Sturm in einem verlassenen Hafen. Du trägst hinaus, 
 
 ### Blitz
 
-Zeigt für einen Moment alle. Wer im Schatten wartet, sieht zuerst.
+Erhellt den ganzen Kai. Nachtsichtgeräte sind kurz blind.
 
 </div>
 
@@ -37,7 +37,7 @@ Zeigt für einen Moment alle. Wer im Schatten wartet, sieht zuerst.
 
 ### Donner
 
-Kommt je nach Entfernung verspätet und übertönt einen Schuss. Erfahrene Spieler schießen in den Donner.
+Die Verzögerung richtet sich nach der Entfernung des Blitzes. Einen Schuss im Donner hören weniger Leute.
 
 </div>
 
@@ -45,7 +45,7 @@ Kommt je nach Entfernung verspätet und übertönt einen Schuss. Erfahrene Spiel
 
 ### Regen
 
-Verbirgt Schritte auf Beton. Auf Blech und in Pfützen hört man sie weiterhin.
+Dämpft Schritte auf Beton. Blech und Pfützen bleiben laut.
 
 </div>
 
@@ -53,7 +53,7 @@ Verbirgt Schritte auf Beton. Auf Blech und in Pfützen hört man sie weiterhin.
 
 ### Hubschrauber
 
-Patrouilliert über dem Kai. Wer im Lichtkegel steht, den verrät das Licht und kein Symbol.
+Kreist mit einem Suchscheinwerfer über dem Kai.
 
 </div>
 
@@ -61,7 +61,7 @@ Patrouilliert über dem Kai. Wer im Lichtkegel steht, den verrät das Licht und 
 
 ### Dein eigenes Licht
 
-Lampe und Laser helfen beim Zielen und verraten dich. Ein Blitz blendet jeden, der ein Nachtsichtgerät trägt.
+Lampe und Laser an der Waffe, sichtbar oder infrarot. Den Strahl sehen auch andere.
 
 </div>
 
@@ -79,7 +79,7 @@ Lampe und Laser helfen beim Zielen und verraten dich. Ein Blitz blendet jeden, d
 
 </div><div class="lead">
 
-Einen Mitspieler erkennst du an Umriss, Stimme und dem Infrarotblinker am Helm. Ihn sieht nur die eigene Seite und nur durch ein Nachtsichtgerät. Ein Helm, der einem Gefallenen abgenommen wurde, blinkt weiter im alten Code. Prüfe also, wer ihn trägt.
+Mitspieler erkennst du an Umriss, Stimme und Infrarotblinker am Helm. Er ist nur mit Nachtsicht und nur für die eigene Seite sichtbar. Ein erbeuteter Helm blinkt weiter im Code der alten Seite.
 
 </div></div>
 
@@ -93,7 +93,7 @@ Einen Mitspieler erkennst du an Umriss, Stimme und dem Infrarotblinker am Helm. 
 
 </div><div class="lead">
 
-Einen Gewehrtreffer steckt niemand einfach weg. Ohne Platte reichen meist zwei genaue Treffer. Eine Platte kauft dir ein Gefecht, nicht das ganze Match. Und manchmal gleitet ein Geschoss am Helm ab und du bekommst eine Sekunde, die du nicht verdient hast.
+Ohne Platte reichen meist zwei Gewehrtreffer in die Brust. Eine Platte hält einige Schüsse aus, dann bricht sie. Ein Helm kann ein schräg auftreffendes Geschoss ablenken.
 
 </div></div>
 
@@ -103,7 +103,7 @@ Einen Gewehrtreffer steckt niemand einfach weg. Ohne Platte reichen meist zwei g
 
 ## Ein Krieg, vier Arten zu kämpfen
 
-<p class="lead">In jedem Match geht es um denselben Sektor. Verschieden ist, wofür gerade Zeit bleibt. Überall findest du Ausrüstung und nimmst sie den Gefallenen ab: Visier, Schalldämpfer, Helm und Platten, die schon Löcher haben.</p>
+<p class="lead">Alle Modi spielen im Hafen Sever-17. In jedem kannst du Gefallenen Visier, Schalldämpfer, Helm und Platten abnehmen.</p>
 
 <div class="cards four">
 
@@ -135,12 +135,12 @@ Der Auftraggeber will einen sauberen Kai, bevor er kommt. Ein Trupp von vier geg
 
 ### Ohne Vertrag
 
-Die Verträge sind abgelaufen und im Boot ist ein Platz frei. Jeder für sich, 8 Minuten.
+Jeder für sich, 8 Spieler, 8 Minuten.
 
 </div>
 
 </div>
 
-<p class="key dim">Die Regeln sind geschrieben und getestet, im Spiel sind sie noch nicht eingebaut.</p>
+<p class="key dim">Alle vier Modi lassen sich mit Bots spielen. Das Online-Spiel wird getestet.</p>
 
 </div></section>

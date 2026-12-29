@@ -88,7 +88,7 @@ Der Generator läuft. Wer die Lampe am Schaltschrank ausmacht, macht sie am Morg
 
 </div>
 
-<p class="lead key">Niemand kennt die ganze Wahrheit. Jede Seite hat in ihren Aufträgen nur ihren Teil und setzt ihn aus dem zusammen, was sie findet. Wer nur eine Seite spielt, erfährt ein Drittel.</p>
+<p class="lead key">Die Aufträge jeder Seite decken einen anderen Teil der Geschichte auf.</p>
 
 </div></section>
 
@@ -96,7 +96,7 @@ Der Generator läuft. Wer die Lampe am Schaltschrank ausmacht, macht sie am Morg
 
 ## Sever-17 ist der Anfang
 
-<p class="lead">Die Nummer im Namen ist ein Versprechen. Im Sektor liegen weitere Häfen, und was in ihnen verschwand, kam am Ende hier durch. Die Geschichte läuft in Kapiteln: Jedes verändert zuerst einen Ort, den du kennst, und öffnet dann einen neuen.</p>
+<p class="lead">Im Sektor liegen weitere Häfen. Die Geschichte geht in Kapiteln und auf neuen Karten weiter.</p>
 
 <div class="cards four">
 

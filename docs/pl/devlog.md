@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Dziennik prac
-description: Jeden twórca, sztuczna inteligencja jako współpracownik i skrypty zamiast pracy ręcznej.
+description: Metody i narzędzia, którymi powstaje gra.
 ---
 
 <section class="band steel"><div class="in">
 
 # Jak powstaje gra
 
-<p class="lead">Jeden twórca, sztuczna inteligencja jako współpracownik i skrypty zamiast pracy ręcznej. Tutaj widać, co czym powstało.</p>
+<p class="lead">Grę robi jeden twórca z pomocą AI. Oto metody i narzędzia.</p>
 
 </div></section>
 
@@ -82,7 +82,7 @@ Nasz dodatek do postaci: szkielet, wagi, wyposażenie w slotach i poziomy szczeg
 
 ### [Claude Code](https://claude.com/claude-code)
 
-Sztuczna inteligencja firmy Anthropic. Pisze skrypty, modeluje nimi, sprawdza wyniki i popełnia błędy, które potem razem naprawiamy.
+Sztuczna inteligencja firmy Anthropic. Pisze skrypty gry, modeli i testów.
 
 </div>
 

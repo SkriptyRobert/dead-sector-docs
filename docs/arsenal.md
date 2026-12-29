@@ -26,7 +26,7 @@ A carbine with rails on four sides. Everyone starts with it and it carries the m
 
 ## Skarv V9 SMG
 
-A short submachine gun with the fastest fire. Unmatched in the alleys between containers, helpless against a plate.
+Short submachine gun with the highest rate of fire. Weak against plates.
 
 </Gun>
 
@@ -34,7 +34,7 @@ A short submachine gun with the fastest fire. Unmatched in the alleys between co
 
 ## Worn 7.62 rifle
 
-The rifle of the pirates. Worn wood, cord on the stock, a hard kick and a round that hurts.
+The pirates' rifle with a wooden stock and strong recoil.
 
 </Gun>
 
@@ -42,7 +42,7 @@ The rifle of the pirates. Worn wood, cord on the stock, a hard kick and a round 
 
 ## Skarv 12 pump shotgun
 
-A pump shotgun with shells on its side. One shot decides up close, a slug helps at a distance.
+Pump shotgun with shells on its side. Takes buckshot and slugs.
 
 </Gun>
 
@@ -58,7 +58,7 @@ A bolt action rifle with a folding stock. The only one that reliably goes throug
 
 ## Pistol Skarv P9
 
-The last thing left when the rifle runs dry. Light, quick to draw, takes a suppressor. It will not get through a plate.
+Sidearm that takes a suppressor. Does not get through a plate.
 
 </Gun>
 
@@ -66,13 +66,11 @@ The last thing left when the rifle runs dry. Light, quick to draw, takes a suppr
 
 ## RT-40 rocket launcher
 
-A rocket launcher. Rare, loud and the only thing that opens a wall. The whole map hears the new way in.
+Rare. The only weapon that breaks through a wall.
 
 </Gun>
 
 </div></section>
-
-<div class="shot"><img src="/img/grip_hold.jpg" alt="Hand in a glove on the side grip of the carbine"></div>
 
 <section class="band deep"><div class="in">
 
@@ -84,27 +82,25 @@ A rocket launcher. Rare, loud and the only thing that opens a wall. The whole ma
 
 It clamps to the bottom rail and leans 45 degrees to the left. The wrist stays straight and the hand keeps clear of the magazine.
 
-In the game it takes a sixth off the sideways kick and makes the weapon a little easier to handle. It fits the carbine, the submachine gun and the sniper rifle.
+A rare find, the shop does not sell it. It takes off a sixth of the side recoil and fits the carbine, the submachine gun and the sniper rifle.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Side grip under the forend"></div><div>
 
-### Checkered, so a wet glove does not slip
+### Checkering
 
-Five fields of small pyramids run around the whole post, with a groove between them for each finger. The knurled cap at the end opens with a coin.
+Five checkered fields with finger grooves. The end cap screws off.
 
 </div></div>
 
 </div></section>
 
-<div class="shot"><img src="/img/grip_eye.jpg" alt="The same grip seen by the shooter"></div>
-
 <section class="band fog"><div class="in">
 
 ## Parts
 
-<p class="lead">They are changed before the landing or in the middle of a fight. It takes as long as the hands need, and both are busy. What your enemy carries on the weapon, you find on them.</p>
+<p class="lead">Fit them before the match or during it. You can take parts from captured weapons.</p>
 
 <Parts />
 

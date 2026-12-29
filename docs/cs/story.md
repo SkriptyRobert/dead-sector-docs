@@ -88,7 +88,7 @@ Generátor běží. Kdo zhasne lampu u rozvaděče, ten ji ráno rozsvítí. Jes
 
 </div>
 
-<p class="lead key">Nikdo nezná celou pravdu. Každá strana má v úkolech jen svou část a skládá si ji z toho, co najde. Kdo hraje jen za jednu, dozví se třetinu.</p>
+<p class="lead key">Úkoly každé strany odkrývají jinou část příběhu.</p>
 
 </div></section>
 
@@ -96,7 +96,7 @@ Generátor běží. Kdo zhasne lampu u rozvaděče, ten ji ráno rozsvítí. Jes
 
 ## Sever-17 je začátek
 
-<p class="lead">Číslo v názvu je slib. V sektoru stojí další přístavy a co se v nich ztratilo, prošlo nakonec tudy. Příběh jde po kapitolách: každá nejdřív změní místo, které znáš, a pak otevře nové.</p>
+<p class="lead">V sektoru stojí další přístavy. Příběh pokračuje po kapitolách a novými mapami.</p>
 
 <div class="cards four">
 

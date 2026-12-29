@@ -21,7 +21,7 @@ description: V bouři se vyloďuješ na opuštěném přístavišti. Vyneseš, c
 
 <div class="two"><div>
 
-## Bouře není kulisa
+## Počasí a světlo
 
 </div><div class="list">
 
@@ -29,7 +29,7 @@ description: V bouři se vyloďuješ na opuštěném přístavišti. Vyneseš, c
 
 ### Blesk
 
-Na okamžik ukáže všechny. Kdo počká ve stínu, vidí první.
+Osvětlí celé molo. Nočnímu vidění na chvíli vypne obraz.
 
 </div>
 
@@ -37,7 +37,7 @@ Na okamžik ukáže všechny. Kdo počká ve stínu, vidí první.
 
 ### Hrom
 
-Přijde se zpožděním podle vzdálenosti a přehluší výstřel. Zkušený hráč střílí do hromu.
+Zpoždění odpovídá vzdálenosti blesku. Výstřel během hromu slyší méně lidí.
 
 </div>
 
@@ -45,7 +45,7 @@ Přijde se zpožděním podle vzdálenosti a přehluší výstřel. Zkušený hr
 
 ### Déšť
 
-Schová kroky na betonu. Na plechu a v kaluži jsou slyšet dál.
+Tlumí kroky na betonu. Na plechu a v kaluži jsou slyšet dál.
 
 </div>
 
@@ -53,7 +53,7 @@ Schová kroky na betonu. Na plechu a v kaluži jsou slyšet dál.
 
 ### Vrtulník
 
-Hlídkuje nad molem. Koho chytí do kužele, toho označí světlo, ne značka na obrazovce.
+Létá nad molem a hledá světlometem.
 
 </div>
 
@@ -61,7 +61,7 @@ Hlídkuje nad molem. Koho chytí do kužele, toho označí světlo, ne značka n
 
 ### Tvoje světlo
 
-Baterka a laser pomáhají mířit a zároveň prozradí. Blesk oslepí toho, kdo má noční vidění.
+Baterka a laser na zbrani, viditelné i infračervené. Paprsek vidí i ostatní.
 
 </div>
 
@@ -79,7 +79,7 @@ Baterka a laser pomáhají mířit a zároveň prozradí. Blesk oslepí toho, kd
 
 </div><div class="lead">
 
-Spoluhráče poznáš podle siluety, hlasu a infračervené blikačky na helmě. Vidí ji jen jeho vlastní strana a jen v nočním vidění. Helma sebraná padlému bliká dál starým kódem, takže kdo ji má na hlavě, si musíš ověřit.
+Spoluhráče poznáš podle siluety, hlasu a infračervené blikačky na helmě. Je vidět jen v nočním vidění a jen vlastní straně. Sebraná helma bliká dál kódem původní strany.
 
 </div></div>
 
@@ -93,7 +93,7 @@ Spoluhráče poznáš podle siluety, hlasu a infračervené blikačky na helmě.
 
 </div><div class="lead">
 
-Ránu z pušky nikdo jen tak nesetřese. Bez plátu obvykle stačí dva přesné zásahy. Plát ti koupí jeden střet, ne celý zápas. A občas se střela sveze po helmě a ty dostaneš vteřinu, kterou sis nezasloužil.
+Bez plátu stačí z pušky většinou dva zásahy do hrudi. Plát vydrží několik ran a pak praskne. Helma může šikmou střelu odrazit.
 
 </div></div>
 
@@ -103,7 +103,7 @@ Ránu z pušky nikdo jen tak nesetřese. Bez plátu obvykle stačí dva přesné
 
 ## Jedna válka, čtyři způsoby boje
 
-<p class="lead">Každý zápas je o tentýž sektor. Liší se tím, na co je zrovna čas. V každém najdeš výstroj a vezmeš si ji od padlých: optiku, tlumič, helmu i pláty, ve kterých už jsou díry.</p>
+<p class="lead">Všechny režimy se hrají v přístavu Sever-17. Optiku, tlumič, helmu i pláty můžeš v každém z nich vzít padlým.</p>
 
 <div class="cards four">
 
@@ -135,12 +135,12 @@ Klient chce čisté molo, než přijede. Čtyřčlenné družstvo proti pěti vl
 
 ### Bez smlouvy
 
-Smlouvy vypršely a v člunu je jedno místo. Každý sám za sebe, 8 minut.
+Každý sám za sebe, 8 hráčů, 8 minut.
 
 </div>
 
 </div>
 
-<p class="key dim">Pravidla jsou napsaná a otestovaná, ve hře ještě zapojená nejsou.</p>
+<p class="key dim">Všechny čtyři režimy jde hrát s boty. Hra po síti se testuje.</p>
 
 </div></section>

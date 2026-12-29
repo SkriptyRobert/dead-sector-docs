@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Port Sever-17
-description: Trzy równoległe drogi, trzy poziomy statku i dach z dziurą.
+description: Terminal kontenerowy ze statkiem i urzędem celnym.
 ---
 
 <section class="band steel"><div class="in">
 
 # Port Sever-17
 
-<p class="lead">Trzy równoległe drogi, trzy poziomy statku i dach z dziurą. Przejście mapy trwa 75 sekund, a do każdego miejsca prowadzą co najmniej dwie drogi.</p>
+<p class="lead">Terminal kontenerowy ze statkiem i urzędem celnym. Przejście trwa 75 sekund.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Trzy równoległe drogi, trzy poziomy statku i dach z dziurą.
 
 </div><div>
 
-Bez radaru i bez strzałki nad kolegą z drużyny. Żołnierze mają tę mapę przy sobie, pirat bierze ją z tablicy albo z biurka. Do rozłożenia potrzebne są obie ręce, więc broń jest odłożona, a w ciemności bez światła nic nie widać. Służy tylko do orientacji: nie ma skali, nie pokazuje, gdzie jesteś, a tego, co się od tamtej pory przesunęło, nikt nie dorysował. Najlepsza mapa to ta, którą zrobisz sam.
+W grze nie ma radaru ani znaczników nad kolegami. Żołnierze noszą papierową mapę, pirat znajdzie ją na tablicy albo na biurku. Rozkłada się ją oburącz, a w ciemności trzeba ją oświetlić. Nie pokazuje twojej pozycji.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Stąd wychodzą piraci. Światło awaryjne, barierki wokół silnika i dwie klat
 
 ### Mostek
 
-Najlepszy widok na nabrzeże. Zapal światło, a całe nabrzeże zobaczy też ciebie.
+Widok na całe nabrzeże.
 
 </div>
 

@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Kořist
-description: Na začátku zápasu server rozdělí hodnotu, ne pevné předměty.
+description: Co se dá v přístavu najít a vynést.
 ---
 
 <section class="band steel"><div class="in">
 
 # Co se dá vynést
 
-<p class="lead">Na začátku zápasu server rozdělí hodnotu, ne pevné předměty. Každý výsadek je jiný a stejně bohatý. Jedno z pěti míst dostane dvojnásobek a prozradí ho světlo nebo zvuk.</p>
+<p class="lead">Rozmístění kořisti se v každém zápase mění. Jedno z pěti míst má dvojnásobek, poznáš ho podle světla nebo zvuku.</p>
 
 </div></section>
 
@@ -22,7 +22,7 @@ description: Na začátku zápasu server rozdělí hodnotu, ne pevné předměty
 
 ## Za zámkem
 
-<p class="lead">Trezory, část skříní a dva kontejnery v přístavu jsou zamčené, a kde ty dva stojí, ti hra neprozradí. Je v nich to lepší: zbraně s nasazenými doplňky a zajištěné dokumenty, které jinde nenajdeš.</p>
+<p class="lead">Zamčené jsou trezory, část skříní a dva kontejnery ukryté v přístavu. Jsou v nich zbraně s doplňky a zajištěné dokumenty.</p>
 
 <div class="cards four">
 
@@ -54,7 +54,7 @@ Vypáčí obyčejný zámek. Trvá to sedm vteřin, nesmíš se hnout a slyší 
 
 ### Zbrojní knížka
 
-Každá zbraň má tři stupně. Počítají se samy, vedle všeho ostatního.
+Tři úkoly ke každé zbrani. Běží souběžně s ostatními.
 
 </div>
 
@@ -66,11 +66,11 @@ Každá zbraň má tři stupně. Počítají se samy, vedle všeho ostatního.
 
 <div class="two"><div>
 
-## Skrýš, která roste
+## Skrýš
 
 </div><div class="lead">
 
-Šrouby, kabely, baterie a léky nejsou jen na prodej. Postavíš z nich regály, dílnu, ošetřovnu, vysílačku a sklad zboží. Máš víc místa a lepší ceny, nikdy silnější střelu.
+Ze šroubů, kabelů, baterií a léků postavíš regály, dílnu, ošetřovnu, vysílačku a sklad zboží. Přidávají místo a snižují ceny.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Každá zbraň má tři stupně. Počítají se samy, vedle všeho ostatního.
 
 </div><div class="lead">
 
-Ztratíš vše, co neseš, i nasazené doplňky. Zůstane bezpečná kapsa na dva předměty. Základní puška je zdarma, takže nikdy neuvázneš.
+Ztratíš vše, co neseš, i nasazené doplňky. Zůstane bezpečná kapsa na dva předměty. Základní puška je zdarma.
 
 </div></div>
 
@@ -94,7 +94,7 @@ Ztratíš vše, co neseš, i nasazené doplňky. Zůstane bezpečná kapsa na dv
 
 ## Co ti zůstane
 
-<p class="lead">Zkušenosti máš z každého zápasu, i z prohraného. Otevírají, co prodává obchod, nikdy silnější střely. V rychlých režimech o svoje věci nepřijdeš a jeden nalezený doplněk si smíš nechat jako trofej.</p>
+<p class="lead">Zkušenosti dostaneš za každý zápas a odemykají zboží v obchodě. V rychlých režimech o výstroj nepřijdeš a jeden nalezený doplněk si necháš.</p>
 
 <div class="cards four">
 
@@ -102,7 +102,7 @@ Ztratíš vše, co neseš, i nasazené doplňky. Zůstane bezpečná kapsa na dv
 
 ### Hodinky a kompas
 
-Na obrazovce není mapa ani odpočet. Podíváš se na zápěstí. Služební má každý, odřené potápěčské si musíš zasloužit.
+Služební hodinky má každý, potápěčské se odemknou.
 
 </div>
 
@@ -126,7 +126,7 @@ Pobřeží pro toho, kdo zná každý kout přístavu. Číslo 17 pro toho, kdo 
 
 ### Odřená zbraň
 
-Lak se sedře tam, kde ji ruka drží. Podle toho poznáš veterána, ne podle svítící pušky.
+Lak se časem odře v místech, kde zbraň držíš.
 
 </div>
 
@@ -144,7 +144,7 @@ Lak se sedře tam, kde ji ruka drží. Podle toho poznáš veterána, ne podle s
 
 </div><div class="lead">
 
-Náhodná odměna se nikdy neprodává za skutečné peníze. Šance jsou napsané ve hře, úkoly nemají denní termín a zhruba polovina postupu je jistá.
+Náhodné odměny se neprodávají za skutečné peníze. Šance jsou napsané ve hře.
 
 </div></div>
 

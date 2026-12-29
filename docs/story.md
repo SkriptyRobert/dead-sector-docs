@@ -88,7 +88,7 @@ The generator runs. Whoever puts out the lamp by the switchboard lights it again
 
 </div>
 
-<p class="lead key">Nobody knows the whole truth. Each side holds only its own part of it in its tasks and pieces it together from what it finds. Play one side only and you learn a third.</p>
+<p class="lead key">The tasks of each side uncover a different part of the story.</p>
 
 </div></section>
 
@@ -96,7 +96,7 @@ The generator runs. Whoever puts out the lamp by the switchboard lights it again
 
 ## Sever-17 is the beginning
 
-<p class="lead">The number in the name is a promise. The sector holds more harbours, and what went missing in them came through here in the end. The story moves in chapters: each one first changes a place you know, then opens a new one.</p>
+<p class="lead">There are more harbours in the sector. The story goes on in chapters and new maps.</p>
 
 <div class="cards four">
 

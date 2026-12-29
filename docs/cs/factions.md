@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Strany
-description: Všichni nosí věci z jedné skříně.
+description: Black ops, PMC a piráti.
 ---
 
 <section class="band steel"><div class="in">
 
 # Tři strany, jeden náklad
 
-<p class="lead">Všichni nosí věci z jedné skříně. Helma, vesta nebo batoh se dají sebrat padlému a obléct, vypadají pak na tobě stejně jako na něm.</p>
+<p class="lead">Helmu, vestu i batoh padlého si můžeš vzít a obléct, bez ohledu na stranu.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Všichni nosí věci z jedné skříně.
 
 Černá uniforma, kukla s vlastní kresbou čelisti, nosič plátů, čtyřtubusové noční vidění, tlumič.
 
-**První vidí, první střílí.** Málo munice a výstroj, kterou bolí ztratit.
+Nejlepší noční vidění a tlumiče. Málo munice, drahá výstroj.
 
 <p class="dim">Hrají za ně: hráči</p>
 <div class="nums"><div><b>17,8 kg</b>Výstroj na těle</div><div><b>5,52 m/s</b>Sprint</div><div><b>0,94× běžná</b>Hlasitost kroků</div><div><b>3 700 kreditů</b>Cena sady</div></div>
@@ -35,7 +35,7 @@ description: Všichni nosí věci z jedné skříně.
 
 Kamufláž, nosič plátů se sumkami, vysílačka, sluchátka, dvoutubusové noční vidění.
 
-**Vydrží víc a má čím střílet.** Nejtěžší a nejhlučnější na mapě.
+Nejsilnější pláty a nejvíc munice. Nejtěžší a nejhlučnější.
 
 <p class="dim">Hrají za ně: hráči</p>
 <div class="nums"><div><b>18,9 kg</b>Výstroj na těle</div><div><b>5,47 m/s</b>Sprint</div><div><b>0,97× běžná</b>Hlasitost kroků</div><div><b>1 800 kreditů</b>Cena sady</div></div>
@@ -50,7 +50,7 @@ Kamufláž, nosič plátů se sumkami, vysílačka, sluchátka, dvoutubusové no
 
 Vybledlá pracovní košile, záplatované kalhoty, šátek, plátěný chest rig, opotřebená zbraň.
 
-**Tišší, rychlejší a znají zkratky.** Bez plátů a bez nočního vidění.
+Lehcí, rychlí a tišší. Bez plátů a bez nočního vidění.
 
 <p class="dim">Hrají za ně: AI a hráči, kterým došly peníze</p>
 <div class="nums"><div><b>8,2 kg</b>Výstroj na těle</div><div><b>6,06 m/s</b>Sprint</div><div><b>0,66× běžná</b>Hlasitost kroků</div><div><b>zdarma</b>Cena sady</div></div>
@@ -61,7 +61,7 @@ Vybledlá pracovní košile, záplatované kalhoty, šátek, plátěný chest ri
 
 ## Co ti strana dá
 
-<p class="lead">Strana mění, jak hraješ a na čem vyděláváš. Nikdo nemá víc zdraví ani silnější střely.</p>
+<p class="lead">Zdraví a síla střel jsou u všech stran stejné.</p>
 
 <div class="cards">
 
@@ -103,7 +103,7 @@ V bednách nacházejí vzácné věci častěji. Výstroj ukradenou na moři maj
 
 </div><div class="lead">
 
-Každý kilogram ubírá rychlost, dech, obratnost i ticho. Čísla vycházejí ze studií o nošení zátěže u vojáků a policistů. Pirát, který si oblékne sebrané pláty, přestane být tichý.
+Těžší výstroj zpomaluje, víc unavuje a dělá víc hluku. Hodnoty vycházejí ze studií o nošení zátěže u vojáků a policistů.
 
 </div></div>
 

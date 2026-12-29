@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Sever-17 harbour
-description: Three parallel lanes, three decks of a ship and a roof with a hole in it.
+description: A container terminal with a ship and a customs house.
 ---
 
 <section class="band steel"><div class="in">
 
 # Sever-17 harbour
 
-<p class="lead">Three parallel lanes, three decks of a ship and a roof with a hole in it. Crossing the map takes 75 seconds and every place has at least two ways in.</p>
+<p class="lead">A container terminal with a ship and a customs house. Crossing it takes 75 seconds.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Three parallel lanes, three decks of a ship and a roof with a hole 
 
 </div><div>
 
-There is no radar and no arrow over a teammate. Soldiers bring this map with them, a pirate takes one from a notice board or a desk. Unfolding it needs both hands, so the weapon is away, and in the dark it has to be lit to be read. It only gives a rough idea: no scale, no position, and nobody has drawn in what has moved since. The best map is the one you make yourself.
+The game has no radar and no markers over teammates. Soldiers carry a paper map, a pirate finds one on a notice board or a desk. It takes both hands, and light in the dark. It does not show where you are.
 
 </div></div>
 
@@ -76,7 +76,7 @@ This is where the pirates come from. Emergency light, railings around the engine
 
 ### Bridge
 
-The best view of the quay. Switch on a light and the whole quay sees you too.
+A view of the whole quay.
 
 </div>
 

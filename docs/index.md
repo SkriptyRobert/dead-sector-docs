@@ -21,7 +21,7 @@ description: You land at an abandoned harbour in a storm. You carry out what you
 
 <div class="two"><div>
 
-## The storm is not a backdrop
+## Weather and light
 
 </div><div class="list">
 
@@ -29,7 +29,7 @@ description: You land at an abandoned harbour in a storm. You carry out what you
 
 ### Lightning
 
-Shows everyone for a moment. Whoever waits in the shadow sees first.
+Lights up the whole quay. Night vision goes blind for a moment.
 
 </div>
 
@@ -37,7 +37,7 @@ Shows everyone for a moment. Whoever waits in the shadow sees first.
 
 ### Thunder
 
-Comes late, by the distance, and drowns a shot. Experienced players fire into the thunder.
+The delay follows the distance of the lightning. A shot during thunder is heard by fewer people.
 
 </div>
 
@@ -45,7 +45,7 @@ Comes late, by the distance, and drowns a shot. Experienced players fire into th
 
 ### Rain
 
-Hides steps on concrete. On sheet metal and in puddles they still carry.
+Dampens steps on concrete. Sheet metal and puddles stay loud.
 
 </div>
 
@@ -53,7 +53,7 @@ Hides steps on concrete. On sheet metal and in puddles they still carry.
 
 ### Helicopter
 
-Patrols above the quay. Whoever stands in its beam is marked by light, not by an icon.
+Circles above the quay with a searchlight.
 
 </div>
 
@@ -61,7 +61,7 @@ Patrols above the quay. Whoever stands in its beam is marked by light, not by an
 
 ### Your own light
 
-Torch and laser help you aim and give you away. Lightning blinds whoever wears night vision.
+Torch and laser on the weapon, visible or infrared. Others see the beam too.
 
 </div>
 
@@ -79,7 +79,7 @@ Torch and laser help you aim and give you away. Lightning blinds whoever wears n
 
 </div><div class="lead">
 
-You know a teammate by outline, voice and the infrared strobe on the helmet. Only the wearer's own side sees it, and only through night vision. A helmet taken from the fallen keeps blinking its old code, so you have to check who wears it.
+You know teammates by outline, voice and the infrared strobe on the helmet. It shows only in night vision and only to its own side. A captured helmet keeps the code of its old side.
 
 </div></div>
 
@@ -93,7 +93,7 @@ You know a teammate by outline, voice and the infrared strobe on the helmet. Onl
 
 </div><div class="lead">
 
-Nobody shrugs off a rifle round. Without a plate two accurate hits are usually enough. A plate buys you one fight, not the whole match. Now and then a round glances off the helmet and you get a second you did not deserve.
+Without a plate, two rifle hits to the chest are usually enough. A plate takes a few rounds, then it breaks. A helmet can deflect a round that comes in at an angle.
 
 </div></div>
 
@@ -103,7 +103,7 @@ Nobody shrugs off a rifle round. Without a plate two accurate hits are usually e
 
 ## One war, four ways to fight it
 
-<p class="lead">Every match is about the same sector. What changes is what there is time for. In each of them you find gear and take it from the fallen: a sight, a silencer, a helmet, plates with the holes already in them.</p>
+<p class="lead">All modes are played in the harbour Sever-17. In each of them you can take sights, suppressors, helmets and plates from the fallen.</p>
 
 <div class="cards four">
 
@@ -135,12 +135,12 @@ The client wants a clean pier before arriving. A squad of four against five wave
 
 ### No Contract
 
-The contracts have run out and the boat has one seat. Everyone alone, 8 minutes.
+Everyone alone, 8 players, 8 minutes.
 
 </div>
 
 </div>
 
-<p class="key dim">The rules are written and tested, they are not connected in the game yet.</p>
+<p class="key dim">All four modes can be played with bots. Online play is being tested.</p>
 
 </div></section>

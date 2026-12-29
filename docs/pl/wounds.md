@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Rany
-description: "Każde trafienie coś kosztuje: w walce czas, po niej pieniądze."
+description: Rodzaje ran, leczenie i działanie granatu.
 ---
 
 <section class="band steel"><div class="in">
 
-# Każde trafienie coś kosztuje
+# Rany i leczenie
 
-<p class="lead">W walce czas i wolne ręce, po Desancie pieniądze. Gra zawsze mówi, co ci jest i co pomoże.</p>
+<p class="lead">Sześć rodzajów ran, każda wymaga innego leczenia. Gra pokazuje, co ci jest i czego użyć.</p>
 
 </div></section>
 

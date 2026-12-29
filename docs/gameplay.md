@@ -10,7 +10,7 @@ description: "Pictures from the running game: night vision, optics, light and bu
 
 # Gameplay
 
-<p class="lead">Every picture on this page comes from the running game.</p>
+<p class="lead">Pictures and video from the game.</p>
 
 </div></section>
 
@@ -18,7 +18,7 @@ description: "Pictures from the running game: night vision, optics, light and bu
 
 ## In your hands
 
-<p class="lead">Six weapons and the knife, recorded in the running game and sped up.</p>
+<p class="lead">Six weapons and the knife at 1.5× speed.</p>
 
 <video class="loop" src="/video/weapons_loop.mp4" poster="/img/weapons_loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="In your hands"></video>
 
@@ -28,25 +28,25 @@ description: "Pictures from the running game: night vision, optics, light and bu
 
 ## In a match
 
-<p class="lead">Eight seats. Bots take the empty ones: they listen, look for cover, bandage themselves and search the dead.</p>
+<p class="lead">Up to 8 players. Bots fill the empty seats.</p>
 
 <div class="cards">
 
 <div><img src="/img/match_stairs.jpg" alt="Four contractors by the gate">
 
-### Four contractors by the gate
+### North gate
 
 </div>
 
 <div><img src="/img/match_team.jpg" alt="Two aim ahead, two watch the back">
 
-### Two aim ahead, two watch the back
+### Under the crane
 
 </div>
 
 <div><img src="/img/match_sniper.jpg" alt="A sniper by the crane">
 
-### A sniper by the crane
+### Ulv 308 sniper rifle
 
 </div>
 
@@ -62,7 +62,7 @@ description: "Pictures from the running game: night vision, optics, light and bu
 
 </div><div class="lead">
 
-Goggles with two tubes show a narrow green picture that gets grainy in deep dark. Four tubes cover almost the whole view and stay clean. Drag the line to compare them.
+Two tubes: a narrower picture and more noise. Four tubes: wide and clean. Drag the line.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Goggles with two tubes show a narrow green picture that gets grainy in deep dark
 
 ## Infrared light
 
-Without goggles you see nothing here. Put them on and the infrared lamp and laser light the way, and team mates blink with a strobe on the helmet. Enemies with goggles see the same.
+Infrared lamp, laser and helmet strobes. Invisible without night vision.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Without goggles you see nothing here. Put them on and the infrared lamp and lase
 
 ## Lamp and laser
 
-Both sit on the weapon and follow the barrel. When you run with the weapon lowered, they light the ground. The beam tells everybody where you are.
+They come straight from the devices on the weapon and move with it.
 
 </div></div>
 
@@ -100,7 +100,7 @@ Both sit on the weapon and follow the barrel. When you run with the weapon lower
 
 ### Red dot
 
-For close range. You aim with both eyes open and keep the view around you.
+No magnification, for close range.
 
 </div>
 
@@ -108,7 +108,7 @@ For close range. You aim with both eyes open and keep the view around you.
 
 ### Rifle scope
 
-Magnifies 3 to 10 times. Only the picture in the scope gets closer, so you still see what moves beside it.
+3× to 10× magnification. The view around the tube keeps its size.
 
 </div>
 
@@ -126,17 +126,17 @@ Magnifies 3 to 10 times. Only the picture in the scope gets closer, so you still
 
 </div><div class="lead">
 
-Key 3 puts it in your hand. It is silent, light and never runs dry. In quiet moments you can spin it or look it over.
+Key 3 draws the knife, T plays a trick.
 
-The left button cuts, the right one stabs.
+Left button cuts, right button stabs.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/glove_knife.jpg" alt="Glove and knife"></div><div>
 
-### Every finger lies on the grip
+### The gloves up close
 
-The hands were posed on the real shape of the handle, joint by joint. Knuckle guards, seams and the mesh on the back of the glove are modelled, not painted on.
+Knuckle guards, seams and the mesh on the back are modelled.
 
 </div></div>
 
@@ -150,7 +150,7 @@ The hands were posed on the real shape of the handle, joint by joint. Knuckle gu
 
 ## Shooting through walls
 
-A rifle round goes through boards, sheet metal and plasterboard, and comes out weaker. Steel can throw it back. The table shows how much of its strength it loses.
+A rifle round goes through boards, sheet metal and plasterboard and loses some of its energy. Steel can deflect it.
 
 </div><div>
 
@@ -170,7 +170,7 @@ A rifle round goes through boards, sheet metal and plasterboard, and comes out w
 
 </div><div class="lead">
 
-The blast tears lamps off the ceiling. They swing on the cable, the shadows swing with them, and some go out for good.
+The blast sets lamps swinging and breaks some of them.
 
 </div></div>
 

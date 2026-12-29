@@ -10,7 +10,7 @@ description: "Obrazy z uruchomionej gry: noktowizja, optyka, światło i pociski
 
 # Rozgrywka
 
-<p class="lead">Wszystkie obrazy na tej stronie pochodzą z uruchomionej gry.</p>
+<p class="lead">Zdjęcia i wideo z gry.</p>
 
 </div></section>
 
@@ -18,7 +18,7 @@ description: "Obrazy z uruchomionej gry: noktowizja, optyka, światło i pociski
 
 ## W rękach
 
-<p class="lead">Sześć broni i nóż, nagrane w działającej grze i przyspieszone.</p>
+<p class="lead">Sześć broni i nóż, przyspieszone 1,5×.</p>
 
 <video class="loop" src="/video/weapons_loop.mp4" poster="/img/weapons_loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="W rękach"></video>
 
@@ -28,25 +28,25 @@ description: "Obrazy z uruchomionej gry: noktowizja, optyka, światło i pociski
 
 ## W meczu
 
-<p class="lead">Osiem miejsc. Wolne zajmują boty: nasłuchują, szukają osłony, opatrują rany i przeszukują poległych.</p>
+<p class="lead">Do 8 graczy. Wolne miejsca zajmują boty.</p>
 
 <div class="cards">
 
 <div><img src="/img/match_stairs.jpg" alt="Czterech z PMC przy bramie">
 
-### Czterech z PMC przy bramie
+### Brama północna
 
 </div>
 
 <div><img src="/img/match_team.jpg" alt="Dwóch celuje do przodu, dwóch pilnuje tyłu">
 
-### Dwóch celuje do przodu, dwóch pilnuje tyłu
+### Pod dźwigiem
 
 </div>
 
 <div><img src="/img/match_sniper.jpg" alt="Snajper przy dźwigu">
 
-### Snajper przy dźwigu
+### Karabin wyborowy Ulv 308
 
 </div>
 
@@ -62,7 +62,7 @@ description: "Obrazy z uruchomionej gry: noktowizja, optyka, światło i pociski
 
 </div><div class="lead">
 
-Gogle z dwoma tubusami dają wąski zielony obraz, który w głębokiej ciemności ziarni. Cztery tubusy obejmują prawie całe pole widzenia i obraz pozostaje czysty. Przeciągnij linię, żeby je porównać.
+Dwa tubusy: węższy obraz i więcej szumu. Cztery tubusy: szeroki i czysty obraz. Przeciągnij linię.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Gogle z dwoma tubusami dają wąski zielony obraz, który w głębokiej ciemnoś
 
 ## Światło podczerwone
 
-Bez gogli nic tu nie zobaczysz. Z nimi latarka i laser na podczerwień oświetlą drogę, a kolegów z drużyny poznasz po migaczu na hełmie. Wróg z noktowizorem widzi to samo.
+Podczerwona latarka, laser i stroboskopy na hełmach. Bez noktowizora niewidoczne.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Bez gogli nic tu nie zobaczysz. Z nimi latarka i laser na podczerwień oświetl�
 
 ## Latarka i laser
 
-Są przymocowane do broni i celują tam, gdzie lufa. Gdy biegniesz z opuszczoną bronią, świecisz sobie pod nogi. Po promieniu każdy pozna, gdzie stoisz.
+Wychodzą prosto z urządzeń na broni i poruszają się razem z nią.
 
 </div></div>
 
@@ -100,7 +100,7 @@ Są przymocowane do broni i celują tam, gdzie lufa. Gdy biegniesz z opuszczoną
 
 ### Kolimator
 
-Na krótki dystans. Celujesz z otwartymi oczami i nie tracisz widoku na otoczenie.
+Bez powiększenia, na krótki dystans.
 
 </div>
 
@@ -108,7 +108,7 @@ Na krótki dystans. Celujesz z otwartymi oczami i nie tracisz widoku na otoczeni
 
 ### Luneta
 
-Przybliża od 3 do 10 razy. Powiększa się tylko obraz w lunecie, więc nadal widzisz, co rusza się obok.
+Powiększenie od 3× do 10×. Widok wokół tubusu pozostaje bez zmian.
 
 </div>
 
@@ -126,17 +126,17 @@ Przybliża od 3 do 10 razy. Powiększa się tylko obraz w lunecie, więc nadal w
 
 </div><div class="lead">
 
-Wyciągasz go klawiszem 3. Jest cichy, lekki i nigdy nie kończy się w nim amunicja. W spokojnej chwili możesz nim zakręcić albo go obejrzeć.
+Klawisz 3 wyciąga nóż, T uruchamia sztuczkę.
 
-Lewy przycisk to cięcie, prawy to pchnięcie.
+Lewy przycisk tnie, prawy dźga.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/glove_knife.jpg" alt="Rękawica i nóż"></div><div>
 
-### Każdy palec leży na rękojeści
+### Rękawice z bliska
 
-Dłonie ułożyliśmy według prawdziwego kształtu rękojeści, staw po stawie. Ochraniacze kostek, szwy i siatka na grzbiecie rękawicy są wymodelowane, a nie namalowane.
+Ochraniacze kostek, szwy i siatka na grzbiecie są wymodelowane.
 
 </div></div>
 
@@ -150,7 +150,7 @@ Dłonie ułożyliśmy według prawdziwego kształtu rękojeści, staw po stawie.
 
 ## Strzały przez ściany
 
-Pocisk karabinowy przebija deski, blachę i płytę gipsową i wylatuje słabszy. Od stali może się odbić. Ile siły traci, pokazuje tabela.
+Pocisk karabinowy przebija deski, blachę i płytę gipsową, tracąc część energii. Od stali może się odbić.
 
 </div><div>
 
@@ -170,7 +170,7 @@ Pocisk karabinowy przebija deski, blachę i płytę gipsową i wylatuje słabszy
 
 </div><div class="lead">
 
-Wybuch zrywa lampy z sufitu. Kołyszą się na kablu, cienie razem z nimi, a niektóre gasną na dobre.
+Wybuch rozkołysze lampy, a niektóre rozbije.
 
 </div></div>
 

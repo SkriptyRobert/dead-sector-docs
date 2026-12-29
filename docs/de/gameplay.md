@@ -10,7 +10,7 @@ description: "Bilder aus dem laufenden Spiel: Nachtsicht, Optik, Licht und Kugel
 
 # Gameplay
 
-<p class="lead">Alle Bilder auf dieser Seite stammen aus dem laufenden Spiel.</p>
+<p class="lead">Bilder und Video aus dem Spiel.</p>
 
 </div></section>
 
@@ -18,7 +18,7 @@ description: "Bilder aus dem laufenden Spiel: Nachtsicht, Optik, Licht und Kugel
 
 ## In der Hand
 
-<p class="lead">Sechs Waffen und das Messer, im laufenden Spiel aufgenommen und beschleunigt.</p>
+<p class="lead">Sechs Waffen und das Messer, 1,5-fach beschleunigt.</p>
 
 <video class="loop" src="/video/weapons_loop.mp4" poster="/img/weapons_loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="In der Hand"></video>
 
@@ -28,25 +28,25 @@ description: "Bilder aus dem laufenden Spiel: Nachtsicht, Optik, Licht und Kugel
 
 ## Im Match
 
-<p class="lead">Acht Plätze. Freie besetzen Bots: Sie horchen, suchen Deckung, verbinden sich und durchsuchen Gefallene.</p>
+<p class="lead">Bis zu 8 Spieler. Freie Plätze füllen Bots.</p>
 
 <div class="cards">
 
 <div><img src="/img/match_stairs.jpg" alt="Vier PMC am Tor">
 
-### Vier PMC am Tor
+### Nordtor
 
 </div>
 
 <div><img src="/img/match_team.jpg" alt="Zwei zielen nach vorn, zwei sichern hinten">
 
-### Zwei zielen nach vorn, zwei sichern hinten
+### Unter dem Kran
 
 </div>
 
 <div><img src="/img/match_sniper.jpg" alt="Ein Scharfschütze am Kran">
 
-### Ein Scharfschütze am Kran
+### Scharfschützengewehr Ulv 308
 
 </div>
 
@@ -62,7 +62,7 @@ description: "Bilder aus dem laufenden Spiel: Nachtsicht, Optik, Licht und Kugel
 
 </div><div class="lead">
 
-Eine Brille mit zwei Röhren zeigt ein schmales grünes Bild, das bei tiefer Dunkelheit rauscht. Vier Röhren decken fast das ganze Blickfeld ab und bleiben klar. Zieh an der Linie, um sie zu vergleichen.
+Zwei Röhren: schmaleres Bild und mehr Rauschen. Vier Röhren: breit und klar. Zieh an der Linie.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Eine Brille mit zwei Röhren zeigt ein schmales grünes Bild, das bei tiefer Dun
 
 ## Infrarotlicht
 
-Ohne Brille siehst du hier nichts. Mit ihr leuchten dir Infrarotlampe und Laser den Weg, und Mitspieler erkennst du am Blinklicht auf dem Helm. Gegner mit Nachtsicht sehen dasselbe.
+Infrarotlampe, Laser und Helmblinker. Ohne Nachtsichtgerät unsichtbar.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Ohne Brille siehst du hier nichts. Mit ihr leuchten dir Infrarotlampe und Laser 
 
 ## Lampe und Laser
 
-Beide sitzen an der Waffe und folgen dem Lauf. Rennst du mit gesenkter Waffe, leuchten sie auf den Boden. Der Strahl zeigt jedem, wo du stehst.
+Sie kommen direkt aus den Geräten an der Waffe und bewegen sich mit ihr.
 
 </div></div>
 
@@ -100,7 +100,7 @@ Beide sitzen an der Waffe und folgen dem Lauf. Rennst du mit gesenkter Waffe, le
 
 ### Rotpunktvisier
 
-Für kurze Entfernung. Du zielst mit beiden Augen offen und behältst die Umgebung im Blick.
+Ohne Vergrößerung, für kurze Entfernung.
 
 </div>
 
@@ -108,7 +108,7 @@ Für kurze Entfernung. Du zielst mit beiden Augen offen und behältst die Umgebu
 
 ### Zielfernrohr
 
-Vergrößert 3- bis 10-fach. Nur das Bild im Fernrohr kommt näher, du siehst also weiter, was sich daneben bewegt.
+3- bis 10-fache Vergrößerung. Der Blick neben dem Rohr bleibt unverändert.
 
 </div>
 
@@ -126,17 +126,17 @@ Vergrößert 3- bis 10-fach. Nur das Bild im Fernrohr kommt näher, du siehst al
 
 </div><div class="lead">
 
-Mit der Taste 3 nimmst du es in die Hand. Es ist leise, leicht und braucht keine Munition. In ruhigen Momenten kannst du es drehen oder dir ansehen.
+Taste 3 zieht das Messer, T startet einen Trick.
 
-Die linke Taste schneidet, die rechte sticht zu.
+Linke Taste schneidet, rechte sticht.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/glove_knife.jpg" alt="Handschuh und Messer"></div><div>
 
-### Jeder Finger liegt am Griff
+### Die Handschuhe aus der Nähe
 
-Die Hände sind nach der echten Form des Griffs gestellt, Gelenk für Gelenk. Knöchelschutz, Nähte und das Netz auf dem Handrücken sind modelliert, nicht aufgemalt.
+Knöchelschutz, Nähte und das Netz auf dem Rücken sind modelliert.
 
 </div></div>
 
@@ -150,7 +150,7 @@ Die Hände sind nach der echten Form des Griffs gestellt, Gelenk für Gelenk. Kn
 
 ## Schüsse durch Wände
 
-Eine Gewehrkugel geht durch Bretter, Blech und Gipskarton und kommt schwächer heraus. Von Stahl kann sie abprallen. Die Tabelle zeigt, wie viel Kraft sie verliert.
+Eine Gewehrkugel durchschlägt Bretter, Blech und Gipskarton und verliert dabei Energie. Von Stahl kann sie abprallen.
 
 </div><div>
 
@@ -170,7 +170,7 @@ Eine Gewehrkugel geht durch Bretter, Blech und Gipskarton und kommt schwächer h
 
 </div><div class="lead">
 
-Die Explosion reißt Lampen von der Decke. Sie schwingen am Kabel, die Schatten schwingen mit, und manche gehen für immer aus.
+Die Explosion bringt Lampen zum Schwingen und zerstört einige.
 
 </div></div>
 

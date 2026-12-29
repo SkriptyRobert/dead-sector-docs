@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Wounds
-description: "Every hit costs something: time in the fight, money after it."
+description: Kinds of wounds, treatment and the effect of a grenade.
 ---
 
 <section class="band steel"><div class="in">
 
-# Every hit costs something
+# Wounds and healing
 
-<p class="lead">In the fight it costs time and free hands, after a Landing it costs money. The game always tells you what is wrong and what helps.</p>
+<p class="lead">Six kinds of wounds, each needs a different treatment. The game shows what is wrong and what to use.</p>
 
 </div></section>
 

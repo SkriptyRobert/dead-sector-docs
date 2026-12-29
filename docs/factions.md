@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Factions
-description: Everyone wears things from one wardrobe.
+description: Black ops, PMC and pirates.
 ---
 
 <section class="band steel"><div class="in">
 
 # Three sides, one cargo
 
-<p class="lead">Everyone wears things from one wardrobe. A helmet, a vest or a pack can be taken from the fallen and put on, and it looks on you as it did on them.</p>
+<p class="lead">You can take and wear the helmet, vest and pack of anyone who falls, whatever the side.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Everyone wears things from one wardrobe.
 
 Black uniform, balaclava with our own drawing of a jaw, plate carrier, four tube night vision, silencer.
 
-**Sees first, shoots first.** Little ammunition and gear that hurts to lose.
+The best night vision and suppressors. Little ammunition, expensive gear.
 
 <p class="dim">Played by: players</p>
 <div class="nums"><div><b>17.8 kg</b>Gear carried</div><div><b>5.52 m/s</b>Sprint</div><div><b>0.94× usual</b>Loudness of steps</div><div><b>3 700 credits</b>Price of the kit</div></div>
@@ -35,7 +35,7 @@ Black uniform, balaclava with our own drawing of a jaw, plate carrier, four tube
 
 Camouflage, plate carrier with pouches, radio, headset, two tube night vision.
 
-**Takes more and has the rounds to answer.** The heaviest and loudest on the map.
+The strongest plates and the most ammunition. The heaviest and the loudest.
 
 <p class="dim">Played by: players</p>
 <div class="nums"><div><b>18.9 kg</b>Gear carried</div><div><b>5.47 m/s</b>Sprint</div><div><b>0.97× usual</b>Loudness of steps</div><div><b>1 800 credits</b>Price of the kit</div></div>
@@ -50,7 +50,7 @@ Camouflage, plate carrier with pouches, radio, headset, two tube night vision.
 
 Faded work shirt, patched trousers, scarf, canvas chest rig, a worn weapon.
 
-**Quieter, faster and know the shortcuts.** No plates and no night vision.
+Light, fast and quieter. No plates and no night vision.
 
 <p class="dim">Played by: AI and players who ran out of money</p>
 <div class="nums"><div><b>8.2 kg</b>Gear carried</div><div><b>6.06 m/s</b>Sprint</div><div><b>0.66× usual</b>Loudness of steps</div><div><b>free</b>Price of the kit</div></div>
@@ -61,7 +61,7 @@ Faded work shirt, patched trousers, scarf, canvas chest rig, a worn weapon.
 
 ## What your side gives you
 
-<p class="lead">A side changes how you play and what you earn on. Nobody gets more health or stronger bullets.</p>
+<p class="lead">Health and bullet damage are the same for all sides.</p>
 
 <div class="cards">
 
@@ -103,7 +103,7 @@ Crates give them rare things more often. Gear stolen at sea is a quarter cheaper
 
 </div><div class="lead">
 
-Every kilogram costs speed, breath, agility and silence. The numbers start from studies of load carriage by soldiers and police. A pirate who puts on stolen plates stops being quiet.
+Heavier gear slows you down, tires you sooner and makes more noise. The values are based on studies of load carriage by soldiers and police.
 
 </div></div>
 

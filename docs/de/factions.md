@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Fraktionen
-description: Alle tragen Sachen aus einem Schrank.
+description: Black Ops, PMC und Piraten.
 ---
 
 <section class="band steel"><div class="in">
 
 # Drei Seiten, eine Ladung
 
-<p class="lead">Alle tragen Sachen aus einem Schrank. Helm, Weste oder Rucksack kann man einem Gefallenen abnehmen und anziehen, und an dir sehen sie genauso aus wie an ihm.</p>
+<p class="lead">Helm, Weste und Rucksack eines Gefallenen kannst du nehmen und anlegen, egal von welcher Seite.</p>
 
 </div></section>
 
@@ -20,7 +20,7 @@ description: Alle tragen Sachen aus einem Schrank.
 
 Schwarze Uniform, Sturmhaube mit eigener Zeichnung eines Kiefers, Plattenträger, Nachtsichtgerät mit vier Röhren, Schalldämpfer.
 
-**Sehen zuerst, schießen zuerst.** Wenig Munition und Ausrüstung, deren Verlust wehtut.
+Die beste Nachtsicht und Schalldämpfer. Wenig Munition, teure Ausrüstung.
 
 <p class="dim">Gespielt von: Spielern</p>
 <div class="nums"><div><b>17,8 kg</b>Getragene Ausrüstung</div><div><b>5,52 m/s</b>Sprint</div><div><b>0,94× normal</b>Lautstärke der Schritte</div><div><b>3 700 Credits</b>Preis des Sets</div></div>
@@ -35,7 +35,7 @@ Schwarze Uniform, Sturmhaube mit eigener Zeichnung eines Kiefers, Plattenträger
 
 Tarnung, Plattenträger mit Taschen, Funkgerät, Headset, Nachtsichtgerät mit zwei Röhren.
 
-**Halten mehr aus und haben genug Munition für eine Antwort.** Die Schwersten und Lautesten auf der Karte.
+Die stärksten Platten und die meiste Munition. Am schwersten und am lautesten.
 
 <p class="dim">Gespielt von: Spielern</p>
 <div class="nums"><div><b>18,9 kg</b>Getragene Ausrüstung</div><div><b>5,47 m/s</b>Sprint</div><div><b>0,97× normal</b>Lautstärke der Schritte</div><div><b>1 800 Credits</b>Preis des Sets</div></div>
@@ -50,7 +50,7 @@ Tarnung, Plattenträger mit Taschen, Funkgerät, Headset, Nachtsichtgerät mit z
 
 Verblichenes Arbeitshemd, geflickte Hose, Tuch, Brustgeschirr aus Segeltuch, eine abgenutzte Waffe.
 
-**Leiser, schneller und kennen die Abkürzungen.** Keine Platten und kein Nachtsichtgerät.
+Leicht, schnell und leiser. Keine Platten und kein Nachtsichtgerät.
 
 <p class="dim">Gespielt von: KI und Spielern, denen das Geld ausging</p>
 <div class="nums"><div><b>8,2 kg</b>Getragene Ausrüstung</div><div><b>6,06 m/s</b>Sprint</div><div><b>0,66× normal</b>Lautstärke der Schritte</div><div><b>kostenlos</b>Preis des Sets</div></div>
@@ -61,7 +61,7 @@ Verblichenes Arbeitshemd, geflickte Hose, Tuch, Brustgeschirr aus Segeltuch, ein
 
 ## Was dir deine Fraktion gibt
 
-<p class="lead">Die Fraktion ändert, wie du spielst und womit du verdienst. Niemand hat mehr Gesundheit oder stärkere Geschosse.</p>
+<p class="lead">Gesundheit und Geschosswirkung sind bei allen Seiten gleich.</p>
 
 <div class="cards">
 
@@ -103,7 +103,7 @@ In Kisten finden sie öfter seltene Dinge. Auf See gestohlene Ausrüstung bekomm
 
 </div><div class="lead">
 
-Jedes Kilogramm kostet Tempo, Atem, Wendigkeit und Stille. Die Zahlen gehen von Studien über Traglasten bei Soldaten und Polizisten aus. Ein Pirat, der erbeutete Platten anlegt, ist nicht mehr leise.
+Schwerere Ausrüstung macht langsamer, ermüdet schneller und ist lauter. Die Werte beruhen auf Studien über Traglasten bei Soldaten und Polizisten.
 
 </div></div>
 

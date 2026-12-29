@@ -26,7 +26,7 @@ Karabina s lištami na čtyřech stranách. Začíná s ní každý a unese nejv
 
 ## Samopal Skarv V9
 
-Krátký samopal s nejrychlejší střelbou. V uličkách mezi kontejnery nemá soupeře, přes plát se ale neprokouše.
+Krátký samopal s nejvyšší kadencí. Na pláty je slabý.
 
 </Gun>
 
@@ -34,7 +34,7 @@ Krátký samopal s nejrychlejší střelbou. V uličkách mezi kontejnery nemá 
 
 ## Ošoupaná puška 7,62
 
-Puška pirátů. Ošoupané dřevo, provázek na pažbě, velký ráz a náboj, který bolí.
+Puška pirátů s dřevěnou pažbou a silným zpětným rázem.
 
 </Gun>
 
@@ -42,7 +42,7 @@ Puška pirátů. Ošoupané dřevo, provázek na pažbě, velký ráz a náboj, 
 
 ## Brokovnice Skarv 12
 
-Pumpovací brokovnice s náboji na boku. Zblízka rozhodne jedna rána, na dálku pomůže jednotná střela.
+Pumpovací brokovnice s náboji na boku. Bere broky i jednotnou střelu.
 
 </Gun>
 
@@ -58,7 +58,7 @@ Opakovací odstřelovačka se skládací pažbou. Jediná se spolehlivě dostane
 
 ## Pistole Skarv P9
 
-To poslední, co zbude, když v pušce dojde. Lehká, rychle v ruce, sedne na ni tlumič. Plát neprorazí.
+Záložní zbraň s možností tlumiče. Plát neprorazí.
 
 </Gun>
 
@@ -66,13 +66,11 @@ To poslední, co zbude, když v pušce dojde. Lehká, rychle v ruce, sedne na ni
 
 ## Raketomet RT-40
 
-Raketomet. Vzácný, hlasitý a jediný, co otevře zeď. Novou cestu pak slyší celá mapa.
+Vzácný. Jako jediný prorazí zeď.
 
 </Gun>
 
 </div></section>
-
-<div class="shot"><img src="/img/grip_hold.jpg" alt="Ruka v rukavici na boční rukojeti karabiny"></div>
 
 <section class="band deep"><div class="in">
 
@@ -84,27 +82,25 @@ Raketomet. Vzácný, hlasitý a jediný, co otevře zeď. Novou cestu pak slyš�
 
 Drží na spodní liště a je nakloněná o 45 stupňů doleva. Zápěstí zůstane rovné a ruka nepřekáží zásobníku.
 
-Ve hře ubere šestinu bočního rázu a se zbraní se o něco líp zachází. Jde nasadit na karabinu, samopal a odstřelovačku.
+Vzácný nález, v obchodě není. Ubere šestinu bočního rázu a sedne na karabinu, samopal i odstřelovačku.
 
 </div></div>
 
 <div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Boční rukojeť pod předpažbím"></div><div>
 
-### Vroubkovaná, aby mokrá rukavice neklouzala
+### Vroubkování
 
-Kolem celé rukojeti běží pět polí drobných jehlanů a mezi nimi jsou drážky pro prsty. Vroubkované víčko na konci se otevírá mincí.
+Pět vroubkovaných polí a drážky pro prsty. Víčko na konci se dá odšroubovat.
 
 </div></div>
 
 </div></section>
 
-<div class="shot"><img src="/img/grip_eye.jpg" alt="Stejný úchop z pohledu střelce"></div>
-
 <section class="band fog"><div class="in">
 
 ## Doplňky
 
-<p class="lead">Mění se v přípravě i uprostřed boje. Výměna trvá tak dlouho, jak dlouho trvá rukám, a obě jsou při ní zaměstnané. Co má na zbrani soupeř, to u něj najdeš.</p>
+<p class="lead">Nasazují se v přípravě i během zápasu. Doplňky z cizí zbraně si můžeš vzít.</p>
 
 <Parts />
 

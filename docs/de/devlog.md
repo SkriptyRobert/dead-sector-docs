@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Entwicklertagebuch
-description: Ein Entwickler, eine KI als Kollege und Skripte statt Handarbeit.
+description: Methoden und Werkzeuge hinter dem Spiel.
 ---
 
 <section class="band steel"><div class="in">
 
 # Wie das Spiel entsteht
 
-<p class="lead">Ein Entwickler, eine KI als Kollege und Skripte statt Handarbeit. Hier siehst du, was womit entstanden ist.</p>
+<p class="lead">Ein Entwickler macht das Spiel mit Hilfe von KI. Das sind die Methoden und Werkzeuge.</p>
 
 </div></section>
 
@@ -82,7 +82,7 @@ Unser Add-on für Figuren: Skelett, Gewichte, Ausrüstung in Slots und Detailstu
 
 ### [Claude Code](https://claude.com/claude-code)
 
-Die KI von Anthropic. Sie schreibt die Skripte, modelliert damit, prüft die Ergebnisse und macht Fehler, die wir dann gemeinsam beheben.
+Die KI von Anthropic. Sie schreibt die Skripte für Spiel, Modelle und Prüfungen.
 
 </div>
 
