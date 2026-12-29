@@ -28,7 +28,7 @@ description: "Fehler melden und Kontakt zu uns."
 
 ## Unterstützen und mitmachen {#support}
 
-<p class="lead">Dieses Spiel macht ein einziger Mensch mit Hilfe von KI. Server und Werkzeuge kosten Geld.</p>
+<p class="lead">Ein einzelner Entwickler baut dieses Spiel mit Hilfe von KI. Werkzeuge, Infrastruktur und Server kosten Geld.</p>
 
 <div class="cards">
 
@@ -36,7 +36,7 @@ description: "Fehler melden und Kontakt zu uns."
 
 ### Das Spiel unterstützen
 
-Mehr Geld heißt ein stärkerer Server und ein schnellerer Weg zur nächsten Karte. Beiträge nehmen wir noch nicht an, der Link steht hier, sobald es so weit ist. Heute hilft am meisten: spielen, Fehler melden und Freunden davon erzählen.
+Mehr Unterstützung bedeutet stärkere Server und schnellere Fortschritte bei der nächsten Karte. Spenden nehmen wir noch nicht an – sobald es so weit ist, findest du den Link hier. Im Moment hilfst du am meisten, wenn du spielst, Fehler meldest und Freunden davon erzählst.
 
 </div>
 
@@ -44,7 +44,7 @@ Mehr Geld heißt ein stärkerer Server und ein schnellerer Weg zur nächsten Kar
 
 ### Mitentwickeln
 
-Wir können Leute für Karten, Modelle, Animation, Ton, Stimmen, C# und Tests brauchen. Schreib, was du kannst und woran du arbeiten möchtest.
+Wir entwickeln das Spiel mit Code, skriptgesteuerten Blender- und Unity-Pipelines sowie KI-gestützten Workflows. Willkommen sind alle, die Lust auf Testing, Feedback, C#, 3D-Modelle, Animation, Sound, Sprachaufnahmen oder Map-Design haben. Schreib uns auf GitHub, was du kannst und woran du mitarbeiten möchtest.
 
 </div>
 

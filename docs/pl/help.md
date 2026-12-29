@@ -28,7 +28,7 @@ description: "Zgłoś błąd i sprawdź, jak się z nami skontaktować."
 
 ## Wsparcie i współpraca {#support}
 
-<p class="lead">Tę grę robi jedna osoba z pomocą AI. Serwery i narzędzia kosztują.</p>
+<p class="lead">Grę tworzy jeden autor przy wsparciu AI. Narzędzia, infrastruktura i serwery kosztują.</p>
 
 <div class="cards">
 
@@ -36,7 +36,7 @@ description: "Zgłoś błąd i sprawdź, jak się z nami skontaktować."
 
 ### Wesprzyj grę
 
-Więcej pieniędzy to mocniejszy serwer i szybsza droga do następnej mapy. Na razie nie zbieramy wpłat, link pojawi się tutaj, gdy to ruszy. Dziś najbardziej pomaga, gdy zagrasz, zgłosisz błąd i powiesz o grze znajomym.
+Większe wsparcie to mocniejsze serwery i szybsze prace nad kolejną mapą. Na razie nie zbieramy wpłat — gdy to ruszy, link pojawi się tutaj. Teraz najbardziej pomożesz, grając, zgłaszając błędy i polecając grę znajomym.
 
 </div>
 
@@ -44,7 +44,7 @@ Więcej pieniędzy to mocniejszy serwer i szybsza droga do następnej mapy. Na r
 
 ### Twórz z nami
 
-Przydadzą się ludzie od map, modeli, animacji, dźwięku, głosów, C# i testów. Napisz, co umiesz i czym chcesz się zająć.
+Budujemy grę w oparciu o kod, skrypty w Blenderze i Unity oraz narzędzia AI. Zapraszamy osoby chętne do testów, feedbacku, C#, modeli 3D, animacji, dźwięku, dubbingu i projektowania map. Napisz na GitHubie, co potrafisz i czym chciałbyś się zająć.
 
 </div>
 

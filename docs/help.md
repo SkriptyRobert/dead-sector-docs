@@ -28,7 +28,7 @@ description: "Report a bug and find out how to reach us."
 
 ## Support and join in {#support}
 
-<p class="lead">One person makes this game, with the help of AI. Servers and tools cost money.</p>
+<p class="lead">One developer is building this game with the help of AI. Tools, infrastructure, and servers all cost money.</p>
 
 <div class="cards">
 
@@ -36,7 +36,7 @@ description: "Report a bug and find out how to reach us."
 
 ### Support the game
 
-More money means a stronger server and a faster way to the next map. We do not take contributions yet, the link will be here once we do. What helps most today: try the game, report a bug and tell your friends.
+Better backing means stronger servers and faster progress toward the next map. We aren't taking contributions yet—when we do, the link will be right here. Right now, the biggest help is playing the game, reporting bugs, and spreading the word.
 
 </div>
 
@@ -44,7 +44,7 @@ More money means a stronger server and a faster way to the next map. We do not t
 
 ### Build it with us
 
-We can use people for maps, models, animation, sound, voices, C# and testing. Write what you can do and what you would like to work on.
+We build the game through code, scripted Blender and Unity pipelines, and AI-assisted workflows. We welcome anyone interested in testing, feedback, C#, 3D models, animation, sound, voice acting, or level design. Reach out on GitHub and tell us what you do and what you'd like to tackle.
 
 </div>
 

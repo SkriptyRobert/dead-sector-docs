@@ -28,7 +28,7 @@ description: "Nahlas chybu a zjisti, jak se s námi spojit."
 
 ## Podpora a vývoj {#support}
 
-<p class="lead">Hru dělá jeden člověk s pomocí AI. Servery i nástroje něco stojí.</p>
+<p class="lead">Hru vyvíjí jeden autor ve spolupráci s AI. Vývoj, nástroje i běh serverů něco stojí.</p>
 
 <div class="cards">
 
@@ -36,7 +36,7 @@ description: "Nahlas chybu a zjisti, jak se s námi spojit."
 
 ### Podpoř hru
 
-Víc peněz znamená silnější server a rychlejší cestu k další mapě. Příspěvky zatím nevybíráme, až to půjde, najdeš odkaz tady. Dnes nejvíc pomůže, když hru zkusíš, nahlásíš chybu a řekneš o ní kamarádům.
+Silnější zázemí znamená lepší servery a rychlejší práci na dalších mapách. Finanční příspěvky zatím nevybíráme — jakmile to bude možné, odkaz najdeš tady. Nejvíc teď pomůžeš tím, že si hru zahraješ, nahlásíš chyby a dáš o ní vědět dál.
 
 </div>
 
@@ -44,7 +44,7 @@ Víc peněz znamená silnější server a rychlejší cestu k další mapě. Př
 
 ### Vyvíjej s námi
 
-Hodí se nám lidé na mapy, modely, animace, zvuk, dabing, C# i testování. Napiš, co umíš a co bys chtěl dělat.
+Projekt stavíme kombinací kódu, skriptů v Blenderu a Unity a práce s AI. Uvítáme nadšence na testování, zpětnou vazbu, C#, 3D modely, animace, zvuk, dabing i tvorbu map. Napiš nám přes GitHub, co umíš a do čeho by ses chtěl zapojit.
 
 </div>
 
