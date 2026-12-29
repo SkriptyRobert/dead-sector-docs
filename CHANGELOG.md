@@ -1,3 +1,9 @@
+## [1.1.3](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.1.2...v1.1.3) (2026-12-29)
+
+### Texts
+
+* refine help and join-in copy across all languages ([8f239bd](https://github.com/SkriptyRobert/dead-sector-docs/commit/8f239bdbc9468e3c4d5ca04b9eb6f06d9e8281a5))
+
 ## [1.1.2](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.1.1...v1.1.2) (2026-12-29)
 
 ### Fixed
