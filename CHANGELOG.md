@@ -1,3 +1,9 @@
+## [1.1.2](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.1.1...v1.1.2) (2026-12-29)
+
+### Fixed
+
+* new pictures of the laser, gloved hand on the side grip is back ([8dba5e8](https://github.com/SkriptyRobert/dead-sector-docs/commit/8dba5e8ce5b948ab627de33fbc705af046c22782))
+
 ## [1.1.1](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.1.0...v1.1.1) (2026-12-29)
 
 ### Fixed
