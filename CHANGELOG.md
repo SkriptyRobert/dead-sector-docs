@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/SkriptyRobert/dead-sector-docs/compare/v1.0.0...v1.1.0) (2026-12-29)
+
+### New
+
+* roadmap with chapters, maps and what comes beyond them ([ca87334](https://github.com/SkriptyRobert/dead-sector-docs/commit/ca87334fc9c38fce91b90f8233cbb3c3ca5e3856))
+
 ## 1.0.0 (2026-12-29)
 
 ### New
