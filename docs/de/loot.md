@@ -18,6 +18,64 @@ description: Zu Beginn eines Matches verteilt der Server Wert, keine festen Gege
 
 </div></section>
 
+<section class="band steel"><div class="in">
+
+## Hinter Schloss
+
+<p class="lead">Tresore, ein Teil der Schränke und zwei Container im Hafen sind verschlossen, und wo diese beiden stehen, verrät das Spiel nicht. Darin liegt das Bessere: Waffen mit montierten Anbauteilen und gesicherte Dokumente, die es sonst nirgends gibt.</p>
+
+<div class="cards four">
+
+<div>
+
+### Schlüssel
+
+Er reicht für fünf Schlösser. Du findest ihn, kaufst ihn oder nimmst ihn einem Gefallenen ab. Den der Waffenkammer trägt der Anführer der Piraten.
+
+</div>
+
+<div>
+
+### Werkzeug
+
+Es bricht ein gewöhnliches Schloss auf. Das dauert sieben Sekunden, du darfst dich nicht bewegen, und jeder in der Nähe hört es. Tresore und die beiden Container öffnet nur ein Schlüssel.
+
+</div>
+
+<div>
+
+### Aufträge
+
+23 für jede Seite und eine Geschichte, die weitergeht. Du liest Notizen vor Ort, bringst Dokumente hinaus und triffst die beiden anderen Seiten.
+
+</div>
+
+<div>
+
+### Waffenbuch
+
+Jede Waffe hat drei Stufen. Sie zählen von selbst, neben allem anderen.
+
+</div>
+
+</div>
+
+</div></section>
+
+<section class="band "><div class="in">
+
+<div class="two"><div>
+
+## Ein Versteck, das wächst
+
+</div><div class="lead">
+
+Schrauben, Kabel, Batterien und Medizin sind nicht nur zum Verkaufen da. Du baust daraus Regale, eine Werkstatt, eine Krankenstation, einen Funkraum und ein Warenlager. Das bringt mehr Platz und bessere Preise, nie ein stärkeres Geschoss.
+
+</div></div>
+
+</div></section>
+
 <section class="band "><div class="in">
 
 <div class="two"><div>

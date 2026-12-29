@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Arzenál
-description: Šest zbraní vlastní výroby s vyměnitelnými díly.
+description: Sedm zbraní vlastní výroby s vyměnitelnými díly.
 ---
 
 <section class="band steel"><div class="in">
 
 # Arzenál
 
-<p class="lead">Šest zbraní vlastní výroby s vyměnitelnými díly. Modely jsou hotové, do hry přijdou, jakmile projdou kontrolou úchopů.</p>
+<p class="lead">Sedm zbraní vlastní výroby s vyměnitelnými díly. Všech sedm už je ve hře, každá má vlastní zpětný ráz, zvuk i způsob nabíjení.</p>
 
 </div></section>
 
@@ -54,6 +54,14 @@ Opakovací odstřelovačka se skládací pažbou. Jediná se spolehlivě dostane
 
 </Gun>
 
+<Gun id="pistol">
+
+## Pistole Skarv P9
+
+To poslední, co zbude, když v pušce dojde. Lehká, rychle v ruce, sedne na ni tlumič. Plát neprorazí.
+
+</Gun>
+
 <Gun id="rpg">
 
 ## Raketomet RT-40
@@ -63,6 +71,34 @@ Raketomet. Vzácný, hlasitý a jediný, co otevře zeď. Novou cestu pak slyš�
 </Gun>
 
 </div></section>
+
+<div class="shot"><img src="/img/grip_hold.jpg" alt="Ruka v rukavici na boční rukojeti karabiny"></div>
+
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Boční rukojeť
+
+</div><div class="lead">
+
+Drží na spodní liště a je nakloněná o 45 stupňů doleva. Zápěstí zůstane rovné a ruka nepřekáží zásobníku.
+
+Ve hře ubere šestinu bočního rázu a se zbraní se o něco líp zachází. Jde nasadit na karabinu, samopal a odstřelovačku.
+
+</div></div>
+
+<div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Boční rukojeť pod předpažbím"></div><div>
+
+### Vroubkovaná, aby mokrá rukavice neklouzala
+
+Kolem celé rukojeti běží pět polí drobných jehlanů a mezi nimi jsou drážky pro prsty. Vroubkované víčko na konci se otevírá mincí.
+
+</div></div>
+
+</div></section>
+
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Stejný úchop z pohledu střelce"></div>
 
 <section class="band fog"><div class="in">
 

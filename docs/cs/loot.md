@@ -18,6 +18,64 @@ description: Na začátku zápasu server rozdělí hodnotu, ne pevné předměty
 
 </div></section>
 
+<section class="band steel"><div class="in">
+
+## Za zámkem
+
+<p class="lead">Trezory, část skříní a dva kontejnery v přístavu jsou zamčené, a kde ty dva stojí, ti hra neprozradí. Je v nich to lepší: zbraně s nasazenými doplňky a zajištěné dokumenty, které jinde nenajdeš.</p>
+
+<div class="cards four">
+
+<div>
+
+### Klíč
+
+Vydrží na pět zámků. Najdeš ho, koupíš, nebo vezmeš padlému. Ten od zbrojnice nosí velitel pirátů.
+
+</div>
+
+<div>
+
+### Nářadí
+
+Vypáčí obyčejný zámek. Trvá to sedm vteřin, nesmíš se hnout a slyší to každý v okolí. Trezory a oba kontejnery otevře jen klíč.
+
+</div>
+
+<div>
+
+### Úkoly
+
+23 pro každou stranu a příběh, který pokračuje. Čteš zápisky přímo na místě, vynášíš dokumenty a potkáváš zbylé dvě strany.
+
+</div>
+
+<div>
+
+### Zbrojní knížka
+
+Každá zbraň má tři stupně. Počítají se samy, vedle všeho ostatního.
+
+</div>
+
+</div>
+
+</div></section>
+
+<section class="band "><div class="in">
+
+<div class="two"><div>
+
+## Skrýš, která roste
+
+</div><div class="lead">
+
+Šrouby, kabely, baterie a léky nejsou jen na prodej. Postavíš z nich regály, dílnu, ošetřovnu, vysílačku a sklad zboží. Máš víc místa a lepší ceny, nikdy silnější střelu.
+
+</div></div>
+
+</div></section>
+
 <section class="band "><div class="in">
 
 <div class="two"><div>

@@ -41,16 +41,16 @@
   },
   {
    "id": "pistol",
-   "cs": "Pistole 1911 9 mm",
-   "en": "1911 9 mm pistol",
+   "cs": "Pistole Skarv P9",
+   "en": "Skarv P9 pistol",
    "calibre": "9x19",
    "rpm": 420,
    "moa": 4.2,
    "sound": 230,
-   "kg": 1.0,
+   "kg": 0.8,
    "level": 1,
-   "pl": "Pistolet 1911 9 mm",
-   "de": "Pistole 1911 9 mm"
+   "pl": "Pistolet Skarv P9",
+   "de": "Pistole Skarv P9"
   },
   {
    "id": "shotgun",
@@ -261,6 +261,13 @@
      "pl": "Ogranicznik dłoni",
      "de": "Handstopp",
      "id": "grip_stop"
+    },
+    {
+     "cs": "Boční rukojeť",
+     "en": "Side grip",
+     "pl": "Chwyt boczny",
+     "de": "Seitengriff",
+     "id": "grip_side"
     }
    ],
    "pl": "Przedni chwyt",
@@ -554,6 +561,14 @@
      "pl": "Klucz do archiwum",
      "de": "Archivschlüssel",
      "id": "key_office"
+    },
+    {
+     "cs": "Klíč od zbrojnice",
+     "en": "Armoury key",
+     "rarity": 1,
+     "pl": "Klucz do zbrojowni",
+     "de": "Schlüssel der Waffenkammer",
+     "id": "key_arms"
     }
    ],
    "pl": "Kontenery na nabrzeżu",
@@ -660,6 +675,14 @@
      "pl": "Karta na mostek",
      "de": "Brückenkarte",
      "id": "key_bridge"
+    },
+    {
+     "cs": "Zajištěné dokumenty",
+     "en": "Secured documents",
+     "rarity": 2,
+     "pl": "Zabezpieczone dokumenty",
+     "de": "Gesicherte Dokumente",
+     "id": "dossier"
     }
    ],
    "pl": "Urząd celny",
@@ -766,6 +789,14 @@
      "pl": "Karta na mostek",
      "de": "Brückenkarte",
      "id": "key_bridge"
+    },
+    {
+     "cs": "Klíč od zbrojnice",
+     "en": "Armoury key",
+     "rarity": 1,
+     "pl": "Klucz do zbrojowni",
+     "de": "Schlüssel der Waffenkammer",
+     "id": "key_arms"
     }
    ],
    "pl": "Ładownia i maszynownia",
@@ -848,6 +879,14 @@
      "pl": "Księga rachunkowa Skarvena",
      "de": "Rechnungsbuch der Skarven",
      "id": "ledger"
+    },
+    {
+     "cs": "Zajištěné dokumenty",
+     "en": "Secured documents",
+     "rarity": 2,
+     "pl": "Zabezpieczone dokumenty",
+     "de": "Gesicherte Dokumente",
+     "id": "dossier"
     }
    ],
    "pl": "Mostek",
@@ -922,6 +961,14 @@
      "pl": "Zapieczętowany futerał",
      "de": "Versiegelter Koffer",
      "id": "prototype"
+    },
+    {
+     "cs": "Klíč od zbrojnice",
+     "en": "Armoury key",
+     "rarity": 1,
+     "pl": "Klucz do zbrojowni",
+     "de": "Schlüssel der Waffenkammer",
+     "id": "key_arms"
     }
    ],
    "pl": "Suwnica",

@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Arsenał
-description: Sześć własnych broni z wymiennymi częściami.
+description: Siedem własnych broni z wymiennymi częściami.
 ---
 
 <section class="band steel"><div class="in">
 
 # Arsenał
 
-<p class="lead">Sześć własnych broni z wymiennymi częściami. Modele są gotowe i trafią do gry, gdy sprawdzimy chwyty dłoni.</p>
+<p class="lead">Siedem własnych broni z wymiennymi częściami. Wszystkie siedem jest już w grze, każda ma własny odrzut, dźwięk i sposób ładowania.</p>
 
 </div></section>
 
@@ -54,6 +54,14 @@ Karabin powtarzalny ze składaną kolbą. Jedyny, który pewnie przebija ciężk
 
 </Gun>
 
+<Gun id="pistol">
+
+## Pistolet Skarv P9
+
+Ostatnia rzecz, jaka zostaje, gdy w karabinie zabraknie nabojów. Lekki, szybko w dłoni, przyjmie tłumik. Płyty nie przebije.
+
+</Gun>
+
 <Gun id="rpg">
 
 ## Granatnik rakietowy RT-40
@@ -63,6 +71,34 @@ Granatnik rakietowy. Rzadki, głośny i jedyny, który otwiera ścianę. Nowe we
 </Gun>
 
 </div></section>
+
+<div class="shot"><img src="/img/grip_hold.jpg" alt="Dłoń w rękawicy na chwycie bocznym karabinka"></div>
+
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Chwyt boczny
+
+</div><div class="lead">
+
+Siedzi na dolnej szynie i jest pochylony o 45 stopni w lewo. Nadgarstek pozostaje prosty, a dłoń nie zawadza o magazynek.
+
+W grze zmniejsza boczny odrzut o jedną szóstą i trochę ułatwia prowadzenie broni. Pasuje do karabinka, pistoletu maszynowego i karabinu wyborowego.
+
+</div></div>
+
+<div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Chwyt boczny pod łożem"></div><div>
+
+### Radełkowany, żeby mokra rękawica się nie ślizgała
+
+Wokół całego chwytu biegnie pięć pól drobnych piramidek, a między nimi są rowki na palce. Radełkowaną nakrętkę na końcu otwiera się monetą.
+
+</div></div>
+
+</div></section>
+
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Ten sam chwyt oczami strzelca"></div>
 
 <section class="band fog"><div class="in">
 

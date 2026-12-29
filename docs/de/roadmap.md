@@ -21,10 +21,15 @@ description: Keine Termine.
 - Hafenkarte mit dem Schiff, seinen Unterdecks und dem Zollhaus
 - Sturm: Blitze, verspäteter Donner, Regen, Wellen, Hubschrauber
 - Geschossflug, Platten, die verschleißen, Helme, die ein Geschoss ablenken können, 20 Munitionsarten
-- Regeln von vier Modi, ohne Netzwerk getestet
 - Gewicht der Ausrüstung und seine Wirkung auf Bewegung und Lärm
 - Zerstörbare Gegenstände, Glas und Wände, die nur eine Rakete öffnet
 - Menü auf Tschechisch, Englisch und Deutsch
+- Sieben eigene Waffen mit Anbauteilen und richtigen Griffen, dazu ein Messer
+- Figuren der drei Seiten aus austauschbaren Teilen
+- Vier Modi im Spiel, mit Bots, die Deckung suchen, umgehen und lauschen
+- Beute, Lager, Laden und Teilewechsel mitten im Match
+- 23 Aufträge für jede Seite, Tages- und Wochenaufträge, ein Versteck, das wächst
+- Verschlossene Schränke und Container, für Schlüssel oder Werkzeug
 
 </section>
 
@@ -32,10 +37,10 @@ description: Keine Termine.
 
 ## In Arbeit
 
-- Neue Figuren der drei Seiten aus austauschbaren Teilen
-- Sechs eigene Waffen mit Anbauteilen und richtigen Griffen
-- Granate, Vorderschaft und Verschluss in den Händen des Spielers
-- Die Modi im Spiel mit KI, Ausrüstung der Gefallenen, Inventar, Lager und Laden
+- Netzwerk und eigener Server: er läuft, jetzt braucht er Matches mit echten Menschen
+- Balance von Preisen, Aufträgen und Waffen
+- Leistung auf schwächeren Rechnern
+- Stimmen der Figuren
 
 </section>
 
@@ -43,8 +48,6 @@ description: Keine Termine.
 
 ## Danach
 
-- Netzwerk für acht Spieler und ein eigener Server
-- Beute, Level und Aufträge der Seiten
 - Szenarien der Landungen und Ereignisse des Sturms
 - Uhr, Kompass, Tätowierungen und andere Zeichen der Erfahrung
 - Ebbe: der Hafen nach dem Sturm, dann die Werft Sever-11

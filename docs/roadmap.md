@@ -21,10 +21,15 @@ description: No dates.
 - Harbour map with the ship, its lower decks and the customs house
 - Storm: lightning, late thunder, rain, waves, helicopter
 - Bullet flight, plates that wear out, helmets that can throw a round off, 20 kinds of rounds
-- Rules of four modes, tested without the network
 - Weight of the gear and its effect on movement and noise
 - Breakable objects, glass, and walls that only a rocket opens
 - Menu in Czech, English and German
+- Seven weapons of our own with parts, proper holds and a knife
+- Characters of the three sides from exchangeable parts
+- Four modes in the game, with bots that take cover, flank and listen
+- Loot, stash, shop and changing parts in the middle of a match
+- 23 tasks for each side, daily and weekly contracts, a hideout that grows
+- Locked cabinets and containers, for a key or for tools
 
 </section>
 
@@ -32,10 +37,10 @@ description: No dates.
 
 ## In progress
 
-- New characters of the three sides from exchangeable parts
-- Six weapons of our own with parts and proper holds
-- Grenade, pump and bolt in the hands of the player
-- The modes in the game with AI, taking gear from the fallen, inventory, stash and shop
+- Network and our own server: it runs, now it needs matches with real people
+- Balance of prices, tasks and weapons
+- Performance on weaker computers
+- Voices of the characters
 
 </section>
 
@@ -43,8 +48,6 @@ description: No dates.
 
 ## After that
 
-- Network for eight players and our own server
-- Loot, levels and tasks of the sides
 - Scenarios of the landings and events of the storm
 - Watch, compass, tattoos and other marks of experience
 - Ebb: the harbour after the storm, then the shipyard Sever-11

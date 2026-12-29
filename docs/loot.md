@@ -18,6 +18,64 @@ description: At the start of a match the server deals out value, not fixed objec
 
 </div></section>
 
+<section class="band steel"><div class="in">
+
+## Behind a lock
+
+<p class="lead">Safes, some of the cabinets and two containers in the harbour are locked, and the game does not tell you where those two stand. They hold the better things: weapons with parts already fitted and secured documents, which lie nowhere else.</p>
+
+<div class="cards four">
+
+<div>
+
+### Key
+
+It lasts for five locks. You find it, buy it or take it from the fallen. The commander of the pirates carries the one for the armoury.
+
+</div>
+
+<div>
+
+### Tools
+
+They force an ordinary lock. It takes seven seconds, you must not move, and everybody nearby hears it. Safes and the two containers open only with a key.
+
+</div>
+
+<div>
+
+### Tasks
+
+23 for each side, with a story that goes on. You read notes on the spot, bring documents home and meet the other two sides.
+
+</div>
+
+<div>
+
+### Weapon book
+
+Every weapon has three steps. They count by themselves, next to everything else.
+
+</div>
+
+</div>
+
+</div></section>
+
+<section class="band "><div class="in">
+
+<div class="two"><div>
+
+## A hideout that grows
+
+</div><div class="lead">
+
+Bolts, cables, batteries and medicine are not only for sale. They pay for shelves, a workshop, an infirmary, a radio room and a goods store. You get more room and better prices, never a stronger bullet.
+
+</div></div>
+
+</div></section>
+
 <section class="band "><div class="in">
 
 <div class="two"><div>

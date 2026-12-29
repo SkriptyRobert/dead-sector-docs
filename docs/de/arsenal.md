@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Arsenal
-description: Sechs eigene Waffen mit austauschbaren Teilen.
+description: Sieben eigene Waffen mit austauschbaren Teilen.
 ---
 
 <section class="band steel"><div class="in">
 
 # Arsenal
 
-<p class="lead">Sechs eigene Waffen mit austauschbaren Teilen. Die Modelle sind fertig und kommen ins Spiel, sobald die Griffe der Hände geprüft sind.</p>
+<p class="lead">Sieben eigene Waffen mit austauschbaren Teilen. Alle sieben sind im Spiel, jede mit eigenem Rückstoß, eigenem Klang und eigener Art zu laden.</p>
 
 </div></section>
 
@@ -54,6 +54,14 @@ Ein Repetiergewehr mit Klappschaft. Das einzige, das zuverlässig durch eine sch
 
 </Gun>
 
+<Gun id="pistol">
+
+## Pistole Skarv P9
+
+Das Letzte, was bleibt, wenn das Gewehr leer ist. Leicht, schnell in der Hand, nimmt einen Schalldämpfer. Eine Platte durchschlägt sie nicht.
+
+</Gun>
+
 <Gun id="rpg">
 
 ## Raketenwerfer RT-40
@@ -63,6 +71,34 @@ Ein Raketenwerfer. Selten, laut und das Einzige, was eine Wand öffnet. Den neue
 </Gun>
 
 </div></section>
+
+<div class="shot"><img src="/img/grip_hold.jpg" alt="Hand im Handschuh am Seitengriff des Karabiners"></div>
+
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Seitengriff
+
+</div><div class="lead">
+
+Er sitzt an der unteren Schiene und ist 45 Grad nach links geneigt. Das Handgelenk bleibt gerade, und die Hand kommt dem Magazin nicht in die Quere.
+
+Im Spiel nimmt er dem seitlichen Rückstoß ein Sechstel, und die Waffe lässt sich etwas leichter führen. Er passt an Karabiner, Maschinenpistole und Scharfschützengewehr.
+
+</div></div>
+
+<div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Seitengriff unter dem Vorderschaft"></div><div>
+
+### Geriffelt, damit ein nasser Handschuh nicht rutscht
+
+Fünf Felder kleiner Pyramiden laufen um den ganzen Griff, dazwischen liegen Rillen für die Finger. Die gerändelte Kappe am Ende öffnet man mit einer Münze.
+
+</div></div>
+
+</div></section>
+
+<div class="shot"><img src="/img/grip_eye.jpg" alt="Derselbe Griff aus Sicht des Schützen"></div>
 
 <section class="band fog"><div class="in">
 

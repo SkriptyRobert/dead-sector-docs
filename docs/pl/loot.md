@@ -18,6 +18,64 @@ description: Na początku meczu serwer rozdziela wartość, a nie stałe przedmi
 
 </div></section>
 
+<section class="band steel"><div class="in">
+
+## Za zamkiem
+
+<p class="lead">Sejfy, część szaf i dwa kontenery w porcie są zamknięte, a gra nie zdradza, gdzie stoją. Leżą w nich lepsze rzeczy: broń z założonymi dodatkami i zabezpieczone dokumenty, których nie ma nigdzie indziej.</p>
+
+<div class="cards four">
+
+<div>
+
+### Klucz
+
+Wystarcza na pięć zamków. Znajdziesz go, kupisz albo zabierzesz poległemu. Ten od zbrojowni nosi dowódca piratów.
+
+</div>
+
+<div>
+
+### Narzędzia
+
+Wyłamią zwykły zamek. Trwa to siedem sekund, nie wolno się ruszyć i słyszy to każdy w pobliżu. Sejfy i oba kontenery otworzy tylko klucz.
+
+</div>
+
+<div>
+
+### Zadania
+
+23 dla każdej strony i historia, która trwa dalej. Czytasz notatki na miejscu, wynosisz dokumenty i spotykasz dwie pozostałe strony.
+
+</div>
+
+<div>
+
+### Książka broni
+
+Każda broń ma trzy stopnie. Liczą się same, obok wszystkiego innego.
+
+</div>
+
+</div>
+
+</div></section>
+
+<section class="band "><div class="in">
+
+<div class="two"><div>
+
+## Kryjówka, która rośnie
+
+</div><div class="lead">
+
+Śruby, kable, baterie i leki są nie tylko na sprzedaż. Zbudujesz z nich regały, warsztat, punkt medyczny, radiostację i magazyn towaru. Masz więcej miejsca i lepsze ceny, nigdy mocniejszy pocisk.
+
+</div></div>
+
+</div></section>
+
 <section class="band "><div class="in">
 
 <div class="two"><div>

@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Arsenal
-description: Six weapons of our own with exchangeable parts.
+description: Seven weapons of our own with exchangeable parts.
 ---
 
 <section class="band steel"><div class="in">
 
 # Arsenal
 
-<p class="lead">Six weapons of our own with exchangeable parts. The models are finished and enter the game once the holds of the hands have been checked.</p>
+<p class="lead">Seven weapons of our own with exchangeable parts. All seven are in the game, each with its own recoil, its own sound and its own way of loading.</p>
 
 </div></section>
 
@@ -54,6 +54,14 @@ A bolt action rifle with a folding stock. The only one that reliably goes throug
 
 </Gun>
 
+<Gun id="pistol">
+
+## Pistol Skarv P9
+
+The last thing left when the rifle runs dry. Light, quick to draw, takes a suppressor. It will not get through a plate.
+
+</Gun>
+
 <Gun id="rpg">
 
 ## RT-40 rocket launcher
@@ -63,6 +71,34 @@ A rocket launcher. Rare, loud and the only thing that opens a wall. The whole ma
 </Gun>
 
 </div></section>
+
+<div class="shot"><img src="/img/grip_hold.jpg" alt="Hand in a glove on the side grip of the carbine"></div>
+
+<section class="band deep"><div class="in">
+
+<div class="two"><div>
+
+## Side grip
+
+</div><div class="lead">
+
+It clamps to the bottom rail and leans 45 degrees to the left. The wrist stays straight and the hand keeps clear of the magazine.
+
+In the game it takes a sixth off the sideways kick and makes the weapon a little easier to handle. It fits the carbine, the submachine gun and the sniper rifle.
+
+</div></div>
+
+<div class="post"><div class="pic"><img src="/img/grip_side.jpg" alt="Side grip under the forend"></div><div>
+
+### Checkered, so a wet glove does not slip
+
+Five fields of small pyramids run around the whole post, with a groove between them for each finger. The knurled cap at the end opens with a coin.
+
+</div></div>
+
+</div></section>
+
+<div class="shot"><img src="/img/grip_eye.jpg" alt="The same grip seen by the shooter"></div>
 
 <section class="band fog"><div class="in">
 
